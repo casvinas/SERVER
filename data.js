@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-18 17:06",
+ "fetchedAt": "2026-12-18 17:28",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -38,7 +38,7 @@ window.WB_DATA={
   },
   {
    "label": "每周下单金额",
-   "value": 507073.25,
+   "value": 507377.25,
    "note": "当周下单 12.14-12.20 · 每周下单金额表"
   }
  ],
@@ -54,12 +54,6 @@ window.WB_DATA={
    "due": "2026-12-18",
    "dueTime": "18:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=16b4cb3a-b46b-4c9b-90f7-9a643b73a238"
-  },
-  {
-   "summary": "哈萨克正清物流跟进",
-   "due": "2026-12-18",
-   "dueTime": "22:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=2ea374a0-7831-4291-8aa0-a9f004c6cb02"
   },
   {
    "summary": "部门AI进度汇报",
@@ -140,6 +134,12 @@ window.WB_DATA={
    "due": "2026-12-21",
    "dueTime": "21:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=e7b6d1f6-9ed2-4769-a8bf-faaf8139c1eb"
+  },
+  {
+   "summary": "哈萨克正清物流跟进",
+   "due": "2026-12-21",
+   "dueTime": "22:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=74d23715-711d-4c37-953c-4c1ed0f2a8fb"
   }
  ],
  "worklog": [
@@ -259,6 +259,12 @@ window.WB_DATA={
   }
  ],
  "planThis": [
+  {
+   "project": "马来",
+   "amount": 304.0,
+   "date": "12-14",
+   "done": true
+  },
   {
    "project": "墨西哥 (俏贝丽)",
    "amount": 323844.06,
@@ -1096,7 +1102,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18 17:04",
+  "generatedAt": "2026-12-18 17:27",
   "counts": {
    "type4": 13,
    "type1": 10,
@@ -1344,7 +1350,7 @@ window.WB_DATA={
  },
  "news": null,
  "logi": {
-  "fetchedAt": "2026-12-18 17:04",
+  "fetchedAt": "2026-12-18 17:27",
   "today": "2026-12-18",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
@@ -1943,7 +1949,7 @@ window.WB_DATA={
     "马来"
    ],
    "cycle": "月结",
-   "batches": "103",
+   "batches": "104",
    "freight": "351342.34"
   },
   {
