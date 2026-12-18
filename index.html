@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>采购管理 AI 工作台</title>
+<style>
+:root{--purple:#582b82;--purple2:#7545a0;--lav:#eee5f7;--lav2:#f7f2fb;--ink:#453951;--muted:#95879f;--line:#ece4f1;--paper:#fffdfd;--green:#6c987a;--orange:#c58b55;--red:#bd6b78;--shadow:0 8px 24px #4822630b}
+*{box-sizing:border-box}body{margin:0;background:#f8f5fa;color:var(--ink);font-family:"Microsoft YaHei","PingFang SC",Arial,sans-serif}button,input,select,textarea{font:inherit}button{cursor:pointer}
+.app{display:grid;grid-template-columns:205px 1fr;min-height:100vh}.side{background:linear-gradient(180deg,#542578,#40205e);color:#fff;padding:15px 10px;display:flex;flex-direction:column;gap:12px}.brand{display:flex;gap:9px;align-items:center;padding:5px 7px 16px;border-bottom:1px solid #ffffff25}.logo{width:37px;height:37px;border-radius:11px;background:#ffffff20;display:grid;place-items:center;font-size:19px}.brand b{font-size:13px;display:block;letter-spacing:.5px}.brand small{font-size:12px;color:#d7c4e8;letter-spacing:1px}.navlabel{font-size:11px;color:#cbb8dc;padding:3px 10px;letter-spacing:1px}.nav{display:flex;flex-direction:column;gap:3px}.nav button{border:0;background:transparent;color:#e5d9ef;border-radius:8px;padding:9px 10px;text-align:left;display:flex;align-items:center;gap:9px;font-size:12px}.nav button.active{background:#fff;color:#5b2e83;font-weight:bold;box-shadow:0 5px 15px #28133b44}.nav button:hover:not(.active){background:#ffffff16}.ico{width:17px;text-align:center;font-size:14px}.navcount{margin-left:auto;font-size:12px;background:#ffffff22;border-radius:10px;padding:2px 6px}.sidefoot{margin-top:auto;border-top:1px solid #ffffff25;padding:11px 8px;color:#cbb8dc;font-size:12px;line-height:1.8}
+.side{position:sticky;top:0;height:100vh;overflow-y:auto;align-self:start;z-index:5}
+.chip{cursor:pointer;user-select:none}
+.chip.on{outline:2px solid #6f3f9e;outline-offset:-1px;font-weight:bold}
+.flowbox.on{outline:2px solid #6f3f9e;outline-offset:-1px}
+.main{padding:15px 18px 25px;min-width:0;background:linear-gradient(135deg,#fbf9fc,#f7f3fa)}.top{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:12px}.searchtop{display:flex;align-items:center;gap:8px;max-width:440px;flex:1;background:#fff;border:1px solid var(--line);border-radius:22px;padding:8px 12px;color:#9c8eaa}.searchtop input{flex:1;min-width:0;border:0;outline:0;background:transparent;font-size:12px}.topright{display:flex;align-items:center;gap:8px}.pill{border:1px solid var(--line);border-radius:20px;padding:7px 10px;background:#fff;color:#8f8199;font-size:11px}.avatar{width:29px;height:29px;border-radius:50%;background:#e5d5f1;color:#65358a;display:grid;place-items:center;font-size:11px;font-weight:bold}
+.hero{height:105px;border-radius:13px;background:linear-gradient(105deg,#4f216f,#67358c 58%,#8b62aa);position:relative;overflow:hidden;color:#fff;display:flex;align-items:center;padding:18px 22px;margin-bottom:10px;box-shadow:0 8px 24px #4e26741a}.hero:after{content:"";position:absolute;right:7%;top:-105px;width:260px;height:260px;border:1px solid #ffffff30;border-radius:50%;box-shadow:0 0 0 19px #ffffff0d,0 0 0 40px #ffffff0a,0 0 0 62px #ffffff08}.heroText{position:relative;z-index:1}.hero h1{font-size:21px;margin:0 0 6px;letter-spacing:1px}.hero p{font-size:11px;color:#e3d4ef;margin:0}.hero em{font-style:normal;display:inline-block;margin-top:9px;background:#ffffff1c;border:1px solid #ffffff24;padding:4px 9px;border-radius:15px;font-size:12px;color:#f2e8fa}.heroArt{position:absolute;right:15%;bottom:-17px;font-size:68px;opacity:.16}.notice{background:#f4eef9;border:1px solid #e8dcf2;border-radius:8px;color:#806b91;padding:7px 10px;font-size:11px;margin-bottom:10px}
+.kpis{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:9px;margin-bottom:10px}.scrollbox{max-height:210px;overflow-y:auto;padding-right:4px;scrollbar-width:thin}.scrollbox.tall{max-height:300px}.kpi{background:#fff;border:1px solid var(--line);border-radius:10px;padding:10px 12px;min-height:83px;box-shadow:var(--shadow);position:relative;overflow:hidden}.kpi:after{content:"";position:absolute;right:-20px;bottom:-24px;width:70px;height:70px;border-radius:50%;background:var(--tint,#f0e8f7)}.kpihead{display:flex;justify-content:space-between;color:#9889a2;font-size:11px}.kpiicon{color:#8654a7;font-size:14px}.kpivalue{font-size:23px;font-weight:bold;color:#573077;margin:7px 0 2px;position:relative;z-index:1}.kpifoot{font-size:12px;color:#a69bad;position:relative;z-index:1}
+.grid2{display:grid;grid-template-columns:1.1fr .9fr;gap:10px;margin-bottom:10px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-bottom:10px}.panel,.module{background:#fff;border:1px solid var(--line);border-radius:11px;padding:12px 13px;box-shadow:var(--shadow);min-width:0}.phead,.toolbar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:9px}.ptitle{font-size:12px;font-weight:bold;color:#61417c}.link{border:0;background:none;color:#8d64a7;font-size:12px}.taskrow{display:grid;grid-template-columns:15px minmax(0,1fr) 65px 36px;gap:7px;align-items:center;padding:7px 0;border-bottom:1px solid #f2edf5}.taskrow:last-child{border:0}.taskrow input{accent-color:#72439a}.taskname{font-size:11px;color:#665a70;font-weight:600}.sub{font-size:12px;color:#aaa0b2;margin-top:3px}.progress{height:5px;background:#f0eaf4;border-radius:8px;overflow:hidden}.progress span{display:block;height:100%;background:linear-gradient(90deg,#a98ac6,#68408f)}.tiny{font-size:12px;color:#a99db2;text-align:right}.flowgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}.flowbox{background:#faf7fc;border:1px solid #f0e9f5;border-radius:8px;padding:8px;text-align:center}.flowbox b{display:block;font-size:18px;color:#603484}.flowbox small{font-size:12px;color:#9e91a8}.flowbox span{display:block;font-size:12px;color:#aa9db4;margin-top:3px}
+.quickgrid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}.quick{border:1px solid #eee6f3;border-radius:8px;background:#fbf8fd;color:#72528c;padding:8px 3px;font-size:12px}.quick span{display:block;font-size:17px;margin-bottom:4px}.bars{height:95px;display:flex;align-items:flex-end;gap:9px;padding:5px 3px 0;border-bottom:1px solid #eee8f2}.barGroup{height:100%;flex:1;display:flex;align-items:flex-end;justify-content:center;gap:3px;position:relative}.bar{width:11px;border-radius:4px 4px 0 0;background:linear-gradient(#b49acb,#76519a)}.bar.alt{background:linear-gradient(#e5c7a8,#c28a5c)}.barLabel{position:absolute;bottom:-16px;font-size:11px;color:#a99db2}.legend{display:flex;justify-content:center;gap:13px;margin-top:22px;font-size:12px;color:#a397a9}.legend span:before{content:"";display:inline-block;width:7px;height:7px;border-radius:2px;background:#9471b2;margin-right:4px}.legend span+span:before{background:#d2a477}
+.miniList{display:flex;flex-direction:column;gap:1px}.miniRow{display:grid;grid-template-columns:22px minmax(0,1fr) auto;gap:7px;align-items:center;padding:6px 0;border-bottom:1px solid #f2edf5}.miniRow:last-child{border:0}.miniIcon{width:22px;height:22px;border-radius:6px;background:#f1eaf7;color:#8053a1;display:grid;place-items:center;font-size:11px}.miniRow b{font-size:11px;display:block;color:#6b587a}.miniRow small{font-size:12px;color:#a79bab;display:block;margin-top:3px}.tag,.status{font-size:12px;border-radius:5px;padding:4px 6px;background:#eaf2ec;color:#668b70;white-space:nowrap}.tag.gold,.status.gold{background:#fbf1e4;color:#b17e47}.tag.red,.status.red{background:#fae9ed;color:#b86474}.tag.purple,.status.purple{background:#f0e8f7;color:#80539f}
+.donutrow{display:flex;align-items:center;gap:12px;padding:5px 2px}.donut{width:85px;height:85px;border-radius:50%;background:conic-gradient(#75469b 0 45%,#b28ac8 45% 70%,#e0c4a5 70% 88%,#eee8f2 88%);position:relative;flex:none}.donut:after{content:"";position:absolute;inset:17px;background:white;border-radius:50%}.donutcenter{position:absolute;inset:0;z-index:1;display:grid;place-content:center;text-align:center;font-size:15px;font-weight:bold;color:#603484}.donutcenter small{font-size:11px;color:#a69bad;font-weight:normal}.legendList{display:flex;flex-direction:column;gap:7px;flex:1}.legendRow{display:grid;grid-template-columns:7px 1fr auto;gap:6px;align-items:center;font-size:12px;color:#9c90a4}.dot{width:7px;height:7px;border-radius:2px}
+.aiBar{display:grid;grid-template-columns:175px minmax(0,1fr);gap:12px;align-items:center;background:linear-gradient(105deg,#4f226e,#704194 56%,#8c67a9);border-radius:11px;padding:12px 14px;color:#fff}.aiBrand{display:flex;align-items:center;gap:8px}.aiMark{width:35px;height:35px;border-radius:10px;background:#ffffff22;display:grid;place-items:center;font-size:18px}.aiBrand b{font-size:12px;display:block}.aiBrand small{font-size:11px;color:#e3d4ed}.aiInput{display:flex;gap:6px}.aiInput input{min-width:0;flex:1;border:1px solid #e1d3eb;border-radius:6px;padding:8px;background:#fff;color:#5f4c70;font-size:11px}.aiInput button{border:0;border-radius:6px;background:#f0e7f7;color:#603982;padding:0 12px;font-size:12px}.quickprompts{display:flex;gap:5px;flex-wrap:wrap;margin-top:6px}.quickprompts span{font-size:11px;color:#e8dced}.quickprompts button{border:1px solid #b69bc9;background:#ffffff16;color:#fff;border-radius:5px;padding:4px 6px;font-size:11px}
+.toolbar h2{font-size:14px;margin:0;color:#5f3a7b}.actions{display:flex;gap:6px;flex-wrap:wrap}.search{border:1px solid #e9e0ef;border-radius:6px;padding:7px 9px;min-width:160px;font-size:11px;background:#fff}.btn{border:1px solid #e7deed;background:#faf7fc;color:#795b91;border-radius:6px;padding:7px 9px;font-size:12px}.btn.primary{background:#64358a;color:#fff;border-color:#64358a}.btn.danger{background:#fae9ed;color:#ad5f70}.note{background:#f8f4fb;border:1px solid #eee6f4;border-radius:7px;padding:9px 10px;font-size:12px;color:#9889a3;line-height:1.7;margin-bottom:10px}.tablewrap{overflow:auto;border:1px solid #f0eaf4;border-radius:7px}table{width:100%;border-collapse:collapse;min-width:720px}th{background:#f4eef8;color:#806395;font-size:12px;text-align:left;padding:9px;white-space:nowrap}td{font-size:12px;color:#7e7188;padding:8px 9px;border-top:1px solid #f2edf5}tr:nth-child(even) td{background:#fdfbfd}.rowActions{display:flex;gap:4px}.rowActions button{border:0;background:#f0eaf6;color:#795497;border-radius:4px;padding:4px 5px;font-size:11px}.rowActions .del{background:#fae9ed;color:#ad5f70}.empty{text-align:center;padding:26px;color:#a99eb1;font-size:11px}.settings{display:grid;grid-template-columns:repeat(2,1fr);gap:9px}.setting{border:1px solid #eee6f3;background:#fcf9fd;border-radius:8px;padding:12px}.setting h3{font-size:12px;color:#684389;margin:0 0 6px}.setting p{font-size:12px;color:#a093aa;line-height:1.7;margin:0 0 9px}.modalbg{position:fixed;inset:0;background:#29153688;display:none;align-items:center;justify-content:center;padding:16px;z-index:30}.modalbg.show{display:flex}.modal{width:min(650px,100%);max-height:90vh;overflow:auto;background:#fff;border-radius:12px;padding:16px}.modalhead{display:flex;justify-content:space-between;margin-bottom:12px}.modalhead h3{font-size:13px;color:#603a7e;margin:0}.modalhead button{border:0;background:none;font-size:20px;color:#8b7c96}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:9px}.field{display:flex;flex-direction:column;gap:4px}.field.full{grid-column:1/-1}.field label{font-size:12px;color:#988aa2}.field input,.field select,.field textarea{border:1px solid #e9e1ef;border-radius:6px;padding:7px;background:#fff;font-size:11px;color:#5e5268}.field textarea{min-height:55px}.modalactions{display:flex;justify-content:flex-end;gap:6px;margin-top:12px}.toast{position:fixed;right:16px;bottom:16px;background:#573078;color:#fff;border-radius:7px;padding:9px 12px;font-size:11px;opacity:0;transition:.2s;z-index:40}.toast.show{opacity:1}
+@media(max-width:1100px){.grid3{grid-template-columns:1fr 1fr}}@media(max-width:850px){.app{grid-template-columns:60px 1fr}.side{padding:11px 5px}.brand{justify-content:center}.brandcopy,.navlabel,.navtext,.navcount,.sidefoot{display:none}.nav button{justify-content:center;padding:10px 2px}.main{padding:10px}.grid2,.grid3{grid-template-columns:1fr}.aiBar{grid-template-columns:1fr}}@media(max-width:540px){.main{padding:8px}.kpis{grid-template-columns:repeat(2,1fr)}.hero{height:95px;padding:13px}.hero h1{font-size:17px}.heroArt{font-size:45px}.topright .pill{display:none}.settings,.formgrid{grid-template-columns:1fr}.field.full{grid-column:auto}.search{min-width:0;width:100%}.toolbar{align-items:flex-start;flex-direction:column}}
+</style></head>
+<body><div class="app">
+<aside class="side">
+  <div class="brand"><div class="logo">▣</div><div class="brandcopy"><b>采购管理工作台</b><small>PROCUREMENT MANAGEMENT</small></div></div>
+  <div><div class="navlabel">工作任务与采购执行</div><nav class="nav" id="nav">
+    <button class="active" data-view="overview"><span class="ico">⌂</span><span class="navtext">总览首页</span></button>
+    <button data-view="transit"><span class="ico">⇩</span><span class="navtext">在途与在仓</span></button>
+    <button data-view="debt"><span class="ico">￥</span><span class="navtext">供应商欠款</span></button>
+    <button data-view="suppliers"><span class="ico">♙</span><span class="navtext">供应商管理</span></button>
+    <button data-view="logistics"><span class="ico">✈</span><span class="navtext">物流商管理</span></button>
+  </nav></div>
+  <div><div class="navlabel">分析、报表与支持</div><nav class="nav">
+    <button data-view="stats"><span class="ico">◒</span><span class="navtext">数据统计</span></button>
+    <button data-view="reports"><span class="ico">▥</span><span class="navtext">报告中心</span></button>
+    <button data-view="invoices"><span class="ico">▧</span><span class="navtext">发票台账</span></button>
+    <button data-view="reconciliations"><span class="ico">⇄</span><span class="navtext">对账管理</span></button>
+    <button data-view="prices"><span class="ico">↗</span><span class="navtext">价格管理</span></button>
+    <button data-view="knowledge"><span class="ico">▦</span><span class="navtext">采购制度知识库</span></button>
+    <button data-view="settings"><span class="ico">⚙</span><span class="navtext">系统设置</span></button>
+    <button data-refresh="1" style="border:1px solid #ffffff55;border-radius:8px;margin-top:4px" title="重新抓取全部源数据并刷新工作台"><span class="ico">⟳</span><span class="navtext">更新数据</span></button>
+  </nav></div>
+  <div class="sidefoot">需求 · 订单 · 交付 · 付款 · 对账<br>采购流程全链路可追踪</div>
+</aside>
+<main class="main">
+  <header class="top"><div class="searchtop">⌕ <input id="globalSearch" placeholder="搜索采购单、供应商、物料或待办…"></div><div class="topright"><span class="pill" id="dateText"></span><span class="pill">采购中心 · 演示账套</span><div class="avatar">采</div></div></header>
+  <section class="hero"><div class="heroText"><h1 id="heroTitle">采购管理工作台</h1><p id="heroSub">需求、订单、到货、付款、发票、对账一体化采购协同，数据链路清晰可追溯</p><em>✦ 采购全流程 · 供应商协同 · 成本管控</em></div><div class="heroArt">▦</div></section>
+  <div class="notice">ⓘ <b>阶段二已接入飞书真实数据</b>（任务 / 工作日志 / 采购进度 / 在途异常 / 结款计划），数据更新时间：<b id="dataFresh">—</b>；说「刷新工作台数据」即重新拉取。在途日报与报告中心内嵌 casvinas.github.io 自动日报；发票、对账、价格管理保留演示数据。本页面不会自动下单、付款或发送外部请求。</div>
+  <section id="view-overview">
+    <section class="panel" style="margin-bottom:10px"><div class="phead"><div class="ptitle">☑ 今日任务安排</div></div>
+      <div class="grid2" style="margin-bottom:0">
+        <div><div class="sub" style="margin-bottom:5px"><b>自定任务 · 工作日志</b>（【是否完成】：完成 / 部分 / 未）· <a href="https://blcl2026.feishu.cn/sheets/Z0p9skwKLhnBLUt17iacACi6nbc?sheet=2STJoo" target="_blank" style="color:#8d64a7">打开数据源 ›</a></div>
+          <div id="todayLog" class="scrollbox"></div>
+        </div>
+        <div><div class="sub" style="margin-bottom:5px"><b>飞书任务 · 我负责的</b>（今日截止置顶 · 近几日次之）· <a href="https://blcl2026.feishu.cn/task/" target="_blank" style="color:#8d64a7">打开飞书任务 ›</a></div>
+          <div id="todayTasks" class="scrollbox"></div>
+        </div>
+      </div>
+    </section>
+    <section class="panel" style="margin-bottom:10px"><div class="phead"><div class="ptitle">▤ 采购审批进度 · 上周 / 本周（项目-金额-采购日）</div><div><span class="tag red">未完成着重</span> <a class="link" href="https://blcl2026.feishu.cn/base/Ep5tbWRh4ayK8asO3AHco27JnRg?table=tbl4mfr8VR0TnhNY" target="_blank">采购进度表 ›</a></div></div>
+      <div class="note" id="planNote">数据源：飞书【各项目2026年每周下单金额】+ 采购计划表状态 · 口径：按周一周日归属；未完成标红着重显示。</div>
+      <div class="grid2" style="margin-bottom:0">
+        <div><div class="sub" style="margin-bottom:6px"><b>上周 12.07 – 12.13</b></div><div id="planLast" class="scrollbox"></div></div>
+        <div><div class="sub" style="margin-bottom:6px"><b>本周 12.14 – 12.20</b></div><div id="planThis" class="scrollbox"></div></div>
+      </div>
+    </section>
+    <section class="panel" style="margin-bottom:10px"><div class="phead"><div class="ptitle">⚠ 物流进度异常（在途）</div><button class="link" data-goto="transit">完整在途日报 ›</button></div>
+      <div class="note">来源：与日报 <a href="https://casvinas.github.io/feishu-daily-report/" target="_blank" style="color:#8d64a7">feishu-daily-report「异常批次清单」</a> 同口径（超期 + 未装柜）· 快照 <b id="reportGen">—</b> · 共 <b id="anomalyCount">—</b> 条 · 按超出天数降序。</div>
+      <div id="transitAnomaly" class="scrollbox tall"></div>
+    </section>
+    <section class="panel" style="margin-bottom:10px"><div class="phead"><div class="ptitle">￥ 本月结款计划（应付日期在本月 · 项目-金额由多到少）</div><button class="link" data-goto="debt">供应商欠款 ›</button></div>
+      <div class="note">来源：13 张项目下单表 · 应付日期在 2026-12 · 已排除已付款/已支付/已付/取消/已退款（新顺顺不看支付状态全部计入）· 合计 <b id="settleTotal">—</b> 元。</div>
+      <div class="tablewrap"><table><thead><tr><th>排名</th><th>项目</th><th>金额（元）</th><th>笔数</th></tr></thead><tbody id="settlePlan"></tbody></table></div>
+    </section>
+    <section class="panel" style="margin-bottom:10px"><div class="phead"><div class="ptitle">▤ 每日汇总 · 审批 / 资讯</div><span class="tag purple">每日 09:00 自动更新</span></div>
+      <div class="grid2" style="margin-bottom:0">
+        <div><div class="sub" style="margin-bottom:4px"><b>审批每日汇总</b> · <span id="apprDate">—</span></div><div id="apprChips" style="margin-bottom:4px"></div><div class="scrollbox" id="apprBox" style="max-height:190px"></div></div>
+        <div><div class="sub" style="margin-bottom:4px"><b>每日资讯摘要</b> · <span id="newsDate">—</span></div><div class="scrollbox" id="newsBox" style="max-height:190px"></div></div>
+      </div>
+    </section>
+    <section class="panel" style="margin-bottom:10px"><div class="phead"><div class="ptitle">📦 东南亚物流日报 · 俏贝丽四国</div><div><span class="tag" id="logiStatus">—</span><a class="link" href="https://applink.feishu.cn/client/chat/open?openChatId=oc_9aaf5ff7eb9a098f81431eefadb1e393" target="_blank" style="margin-left:6px">打开群聊 ›</a></div></div>
+      <div class="flowgrid" id="logiCards" style="grid-template-columns:repeat(4,1fr);margin-bottom:8px"></div>
+      <div id="logiChips" style="margin-bottom:6px"></div>
+      <div class="scrollbox" id="logiBox" style="max-height:190px"></div>
+    </section>
+    <section class="panel" style="margin-bottom:10px"><div class="phead"><div class="ptitle">▥ 日报 · 万国一件代发 / 墨西哥俏贝丽发货</div><button class="link" data-goto="reports">全部 6 份报告 ›</button></div>
+      <div class="grid2" style="margin-bottom:0">
+        <div><div class="sub" style="margin-bottom:4px"><b>万国一件代发</b>（每日更新）· <a href="https://casvinas.github.io/wanguo-daily-report/" target="_blank" style="color:#8d64a7">新窗口打开</a></div><iframe src="https://casvinas.github.io/wanguo-daily-report/" title="万国一件代发日报" style="width:100%;height:420px;border:1px solid var(--line);border-radius:8px;background:#fff"></iframe></div>
+        <div><div class="sub" style="margin-bottom:4px"><b>墨西哥俏贝丽发货情况</b>（每日更新）· <a href="https://casvinas.github.io/qiaobeili-daily-report/" target="_blank" style="color:#8d64a7">新窗口打开</a></div><iframe src="https://casvinas.github.io/qiaobeili-daily-report/" title="墨西哥俏贝丽发货日报" style="width:100%;height:420px;border:1px solid var(--line);border-radius:8px;background:#fff"></iframe></div>
+      </div>
+    </section>
+    <div class="kpis" id="kpis"></div>
+    <section class="panel"><div class="phead"><div class="ptitle">♙ 非目录供应商下单提示</div><span class="tag gold">近90天下单≥3次</span></div>
+      <div class="empty">暂无提示（接入后自动比对主要供应商表）</div>
+      <div class="sub" style="text-align:center">规则：近 90 天下单 ≥3 次且不在主要供应商表 → 自动提示</div>
+    </section>
+    <section class="aiBar"><div class="aiBrand"><div class="aiMark">✦</div><div><b>采购管理 AI 助手</b><small>采购分析 · 供应商评估 · 风险提醒</small></div></div><div><div class="aiInput"><input id="aiPrompt" placeholder="输入采购管理需求，例如：分析本月采购成本和供应商交付情况…"><button id="copyPrompt">复制指令 →</button></div><div class="quickprompts"><span>快捷指令：</span><button data-prompt="请根据当前采购申请台账生成待审批清单，列出申请部门、预算、紧急程度、审批人和待补资料。">待审批清单</button><button data-prompt="请对采购订单、到货验收和发票进行三单匹配，逐项列出差异，未匹配数据不要自行补齐。">三单匹配</button><button data-prompt="请分析供应商的准时交付率、验收合格率、价格变化和异常记录，并说明数据样本范围。">供应商评估</button><button data-prompt="请比较同一物料在不同供应商的历史报价，统一规格、单位、税费和报价日期后再比较。">价格对比</button><button data-prompt="请根据采购台账生成月度采购分析报告，区分已下单金额、已验收金额、已开票金额和已付款金额。">采购月报</button></div></div></section>
+  </section>
+  <section id="view-transit" style="display:none"><div class="module"><div class="toolbar"><h2>在途与在仓</h2><span class="tag purple">每日 10:00 自动更新</span></div><div class="note">直接内嵌每日日报 feishu-daily-report（在途批次 / 异常清单 / 各仓库存 / SKU 明细），数据每日自动更新。</div>
+    <iframe src="https://casvinas.github.io/feishu-daily-report/" title="采购在途及在仓日报" style="width:100%;height:75vh;border:1px solid var(--line);border-radius:8px;background:#fff"></iframe><div class="sub" style="margin-top:6px">若内嵌无法显示：<a href="https://casvinas.github.io/feishu-daily-report/" target="_blank" style="color:#8d64a7">在新窗口打开日报</a></div></div></section>
+  <section id="view-suppliers" style="display:none"><div class="module"><div class="toolbar"><h2>供应商管理</h2><div class="actions"><span class="tag purple">供应商 <b id="supCount">—</b> 家</span><a class="btn" href="https://blcl2026.feishu.cn/wiki/RUqjwOnj9ixV8zkZfVmcGhXTn5f" target="_blank">打开飞书源表 ›</a></div></div><div class="note">数据源：飞书 wiki【供应商管理】多维表格 · 供应商档案。</div>
+    <section class="panel"><div class="phead"><div class="ptitle">♙ 供应商档案</div></div><div class="tablewrap"><table><thead><tr><th>#</th><th>供应商</th><th>简称</th><th>参与项目</th><th>联系人</th><th>联系方式</th><th>开票</th><th>税点</th><th>结账类型</th></tr></thead><tbody id="supBody"></tbody></table></div></section>
+  </div></section>
+  <section id="view-debt" style="display:none"><div class="module"><div class="toolbar"><h2>供应商欠款</h2><span class="tag purple">每日更新</span></div><div class="note">数据源：统计表【各项目下单表】各自【应付】视图；欠款明细以飞书应付视图为准，本页内嵌每日欠款日报。金额单位：元。</div><iframe src="https://casvinas.github.io/QKTJ/" title="供应商欠款日报" style="width:100%;height:640px;border:1px solid var(--line);border-radius:8px;background:#fff"></iframe><div class="sub" style="margin-top:6px">若内嵌无法显示：<a href="https://casvinas.github.io/QKTJ/" target="_blank" style="color:#8d64a7">在新窗口打开欠款日报</a></div></div></section>
+  <section id="view-logistics" style="display:none"><div class="module"><div class="toolbar"><h2>物流商管理</h2><span class="tag purple">常用物流商 · 共 <b id="carrierCount">—</b> 家</span></div><div class="note">数据源：飞书【在途数据统计表 · 常用物流商】；背调与报价在飞书背调表维护，点右侧按钮直接打开。</div>
+    <div class="toolbar" style="margin-bottom:10px"><div class="actions"><a class="btn" href="https://blcl2026.feishu.cn/base/OVpjbVocKaI5VUsDnkXccORSnxe?table=tblsftfBh6lHYZfm&view=vewEH4vLBf" target="_blank">打开背调表 ›</a><a class="btn" href="https://blcl2026.feishu.cn/base/OVpjbVocKaI5VUsDnkXccORSnxe?table=tblsftfBh6lHYZfm&view=vewEH4vLBf" target="_blank">打开报价表 ›</a><a class="btn" href="https://blcl2026.feishu.cn/base/EAhPbXgP8aMWujsGzZjclNW6nZz?table=tblboSxHAdM9EVyG&view=vewP1VDzoQ" target="_blank">打开飞书源表 ›</a></div></div>
+    <div class="tablewrap"><table><thead><tr><th>#</th><th>简称</th><th>全称</th><th>物流商路线</th><th>现合作路线</th><th>结款周期</th><th>联系方式</th><th>2026发货批次</th><th>2026合计运费</th></tr></thead><tbody id="carrierBody"></tbody></table></div></div></section>
+  <section id="view-stats" style="display:none"><div class="module"><div class="toolbar"><h2>数据统计</h2><span class="tag purple">单位：元</span></div><div class="note">数据源：飞书统计表 8 项核心指标（阶段二接入），口径见统计表【统计数据说明】。金额单位：元。</div><div class="kpis" id="statsKpis"></div><div class="note" style="margin-top:10px">指标清单：① 各项目当月下单金额 ② 当月未交货金额 ③ 当月海外仓收货金额 ④ 当月海外在途金额 ⑤ 2026 年累计欠款总额 ⑥ 当月实际应付 ⑦ 当月付货款金额 ⑧ 每周下单金额。</div></div></section>
+  <section id="view-module" style="display:none"><div class="module"><div class="toolbar"><h2 id="moduleTitle"></h2><div class="actions"><input class="search" id="moduleSearch" placeholder="搜索当前模块…"><button class="btn" id="moduleExport">导出数据</button><button class="btn primary" id="addRecord">＋ 新建记录</button></div></div><div class="note" id="moduleNote"></div><div class="tablewrap"><table><thead id="tableHead"></thead><tbody id="tableBody"></tbody></table></div></div></section>
+  <section id="view-reports" style="display:none"><div class="module"><div class="toolbar"><h2>报告中心</h2><span class="tag purple">页内直接查看</span></div><div class="note">6 份报告由 GitHub Actions 定时生成，点击标签页内直接查看，不跳转新标签。若内嵌无法显示请点「在新窗口打开」。</div><div class="quickgrid" id="reportTabs" style="grid-template-columns:repeat(6,1fr);margin-bottom:10px"></div><iframe id="reportFrame" title="报告" style="width:100%;height:640px;border:1px solid var(--line);border-radius:8px;background:#fff"></iframe><div class="sub" style="margin-top:6px"><a id="reportOpen" href="#" target="_blank" style="color:#8d64a7">在新窗口打开当前报告</a></div></div></section>
+  <section id="view-knowledge" style="display:none"><div class="module"><div class="toolbar"><h2>采购制度知识库</h2></div><div class="settings" id="knowledgeCards"></div></div></section>
+  <section id="view-settings" style="display:none"><div class="module"><div class="toolbar"><h2>数据设置与备份</h2><span class="tag gold">本地演示模式</span></div><div class="settings">
+    <div class="setting"><h3>导出全部数据</h3><p>导出 JSON 备份。请先移除不必要的供应商联系人、员工及其他个人信息。</p><button class="btn primary" id="exportAll">导出全部 JSON</button></div>
+    <div class="setting"><h3>导入数据</h3><p>导入会替换当前浏览器数据，请先备份。</p><input type="file" id="importFile" accept=".json,application/json"></div>
+    <div class="setting"><h3>恢复演示数据</h3><p>清除当前浏览器记录并恢复虚构演示数据。</p><button class="btn danger" id="resetDemo">恢复演示数据</button></div>
+    <div class="setting"><h3>系统能力边界</h3><p>当前页面数据保存在浏览器 localStorage，没有登录权限、云数据库、审计日志、电子签章、银行支付、ERP/POS/API 或自动 WorkBuddy 同步。正式使用需部署安全存储、权限、审计和业务系统接口。</p></div>
+  </div></div></section>
+</main></div>
+<div class="modalbg" id="modalBg"><div class="modal"><div class="modalhead"><h3 id="modalTitle">新建记录</h3><button id="closeModal">×</button></div><form id="recordForm"><div class="formgrid" id="formFields"></div><div class="modalactions"><button type="button" class="btn" id="cancelModal">取消</button><button type="submit" class="btn primary">保存记录</button></div></form></div></div><div class="toast" id="toast"></div>
+<script src="data.js"></script>
+<script>
+const STORE="procurement_ai_workbench_v1";
+const demo={
+requests:[
+{id:"PR-202612-001",date:"2026-12-10",department:"行政部",requester:"申请人A",item:"办公耗材",spec:"A4复印纸 80g",qty:50,unit:"箱",budget:12500,urgency:"普通",status:"待审批",approver:"部门负责人",neededDate:"2026-12-18",notes:"演示需求"},
+{id:"PR-202612-002",date:"2026-12-09",department:"生产部",requester:"申请人B",item:"包装材料",spec:"食品级包装盒",qty:3000,unit:"个",budget:8400,urgency:"紧急",status:"审批中",approver:"采购经理",neededDate:"2026-12-14",notes:"演示需求"},
+{id:"PR-202612-003",date:"2026-12-08",department:"运营部",requester:"申请人C",item:"标签纸",spec:"热敏标签 50×30mm",qty:100,unit:"卷",budget:3200,urgency:"普通",status:"待审批",approver:"部门负责人",neededDate:"2026-12-20",notes:"演示需求"}],
+orders:[
+{id:"PO-202612-031",requestId:"PR-202612-001",supplier:"华东办公用品有限公司",date:"2026-12-08",item:"A4复印纸",spec:"80g/箱",qty:50,unit:"箱",unitPrice:238,amount:11900,deliveryDate:"2026-12-13",status:"待发货",buyer:"采购员A",notes:"演示订单"},
+{id:"PO-202612-032",requestId:"PR-202612-002",supplier:"优选包装材料有限公司",date:"2026-12-09",item:"食品级包装盒",spec:"750ml",qty:3000,unit:"个",unitPrice:2.65,amount:7950,deliveryDate:"2026-12-12",status:"部分到货",buyer:"采购员B",notes:"演示订单"},
+{id:"PO-202612-033",requestId:"PR-202612-004",supplier:"迅达物流设备有限公司",date:"2026-12-06",item:"周转箱",spec:"标准款",qty:80,unit:"个",unitPrice:42,amount:3360,deliveryDate:"2026-12-10",status:"已完成",buyer:"采购员A",notes:"演示订单"}],
+receipts:[
+{id:"GR-001",orderId:"PO-202612-032",supplier:"优选包装材料有限公司",date:"2026-12-10",item:"食品级包装盒",orderedQty:3000,receivedQty:1800,acceptedQty:1780,rejectedQty:20,status:"部分验收",inspector:"仓管A",batch:"DEMO-B01",notes:"演示验收"},
+{id:"GR-002",orderId:"PO-202612-033",supplier:"迅达物流设备有限公司",date:"2026-12-10",item:"周转箱",orderedQty:80,receivedQty:80,acceptedQty:80,rejectedQty:0,status:"验收完成",inspector:"仓管B",batch:"DEMO-B02",notes:"演示验收"}],
+payments:[
+{id:"PAY-001",orderId:"PO-202612-033",supplier:"迅达物流设备有限公司",applyDate:"2026-12-09",amount:3360,method:"银行转账",dueDate:"2026-12-15",status:"待审批",approver:"财务负责人",paidDate:"",notes:"演示付款申请"},
+{id:"PAY-002",orderId:"PO-202612-031",supplier:"华东办公用品有限公司",applyDate:"2026-12-08",amount:5950,method:"银行转账",dueDate:"2026-12-20",status:"审批中",approver:"财务负责人",paidDate:"",notes:"演示付款申请"}],
+invoices:[
+{id:"INV-001",invoiceNo:"DEMO-INV-001",supplier:"迅达物流设备有限公司",orderId:"PO-202612-033",invoiceDate:"2026-12-10",amount:3360,taxRate:"13%",type:"增值税专用发票",status:"已登记",notes:"虚构发票编号"},
+{id:"INV-002",invoiceNo:"DEMO-INV-002",supplier:"优选包装材料有限公司",orderId:"PO-202612-032",invoiceDate:"2026-12-10",amount:4770,taxRate:"13%",type:"增值税专用发票",status:"待核验",notes:"虚构发票编号"}],
+reconciliations:[
+{id:"REC-001",orderId:"PO-202612-033",supplier:"迅达物流设备有限公司",orderAmount:3360,receiptAmount:3360,invoiceAmount:3360,difference:0,status:"匹配",reviewer:"财务A",notes:"演示三单匹配"},
+{id:"REC-002",orderId:"PO-202612-032",supplier:"优选包装材料有限公司",orderAmount:7950,receiptAmount:4717,invoiceAmount:4770,difference:53,status:"存在差异",reviewer:"财务B",notes:"演示差异，需复核验收数量和发票金额"}],
+suppliers:[
+{id:"SUP-001",name:"华东办公用品有限公司",category:"办公用品",region:"华东",contact:"供应商业务窗口",deliveryRate:96,qualityRate:98,rating:4.8,terms:"月结30天",status:"合作中",lastReview:"2026-12-01",notes:"虚构供应商"},
+{id:"SUP-002",name:"优选包装材料有限公司",category:"包装耗材",region:"华东",contact:"供应商业务窗口",deliveryRate:88,qualityRate:94,rating:4.5,terms:"货到月结",status:"合作中",lastReview:"2026-12-01",notes:"虚构供应商"},
+{id:"SUP-003",name:"迅达物流设备有限公司",category:"设备物资",region:"华南",contact:"供应商业务窗口",deliveryRate:92,qualityRate:97,rating:4.6,terms:"预付30%/验收后70%",status:"合作中",lastReview:"2026-11-28",notes:"虚构供应商"},
+{id:"SUP-004",name:"恒信办公科技有限公司",category:"办公用品",region:"华北",contact:"供应商业务窗口",deliveryRate:78,qualityRate:91,rating:4.1,terms:"月结15天",status:"观察中",lastReview:"2026-11-25",notes:"虚构供应商"}],
+costs:[
+{id:"COST-001",date:"2026-12-10",category:"包装耗材",item:"食品级包装盒",amount:7950,budget:8400,type:"已下单",department:"生产部",notes:"演示数据"},
+{id:"COST-002",date:"2026-12-08",category:"办公用品",item:"A4复印纸",amount:11900,budget:12500,type:"已下单",department:"行政部",notes:"演示数据"},
+{id:"COST-003",date:"2026-12-06",category:"设备物资",item:"周转箱",amount:3360,budget:3500,type:"已验收",department:"仓储部",notes:"演示数据"}],
+prices:[
+{id:"PRICE-001",item:"A4复印纸",spec:"80g/箱",supplier:"华东办公用品有限公司",unit:"箱",unitPrice:238,previousPrice:245,date:"2026-12-08",changeRate:-2.86,source:"供应商报价单（演示）",status:"已核验",notes:"演示价格"},
+{id:"PRICE-002",item:"食品级包装盒",spec:"750ml",supplier:"优选包装材料有限公司",unit:"个",unitPrice:2.65,previousPrice:2.5,date:"2026-12-09",changeRate:6,source:"供应商报价单（演示）",status:"待复核",notes:"演示价格"},
+{id:"PRICE-003",item:"周转箱",spec:"标准款",supplier:"迅达物流设备有限公司",unit:"个",unitPrice:42,previousPrice:42,date:"2026-12-06",changeRate:0,source:"历史订单（演示）",status:"已核验",notes:"演示价格"}],
+alerts:[
+{id:"ALT-001",title:"包装材料订单部分到货",type:"交付提醒",relatedId:"PO-202612-032",dueDate:"2026-12-12",owner:"采购员B",status:"待跟进",priority:"高",notes:"核实剩余数量及到货日期"},
+{id:"ALT-002",title:"采购申请等待审批",type:"审批提醒",relatedId:"PR-202612-001",dueDate:"2026-12-11",owner:"部门负责人",status:"待处理",priority:"中",notes:"演示提醒"},
+{id:"ALT-003",title:"发票金额与验收金额存在差异",type:"对账提醒",relatedId:"REC-002",dueDate:"2026-12-11",owner:"财务B",status:"待核实",priority:"高",notes:"完成三单匹配后再进入付款审批"}],
+reports:[
+{id:"REP-001",name:"采购周报",period:"2026-12-04 至 2026-12-10",type:"周报",date:"2026-12-10",owner:"采购经理",status:"待生成",notes:"演示报表任务"},
+{id:"REP-002",name:"供应商履约分析",period:"2026年11月",type:"专项分析",date:"2026-12-01",owner:"采购经理",status:"已完成",notes:"演示报表任务"}]
+};
+let state=load(),view="overview",editing=null;
+function load(){try{return JSON.parse(localStorage.getItem(STORE))||JSON.parse(JSON.stringify(demo))}catch(e){return JSON.parse(JSON.stringify(demo))}}
+function save(){localStorage.setItem(STORE,JSON.stringify(state))}
+function esc(v){return String(v??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function toast(s,ms){let t=document.getElementById("toast");t.textContent=s;t.classList.add("show");setTimeout(()=>t.classList.remove("show"),ms||2100)}
+const cfg={
+requests:{title:"采购计划",note:"数据源：飞书采购计划表【数据表】（阶段二接入），显示规则：未完成优先。计划/申请不等于批准采购；下单前须完成授权审批、预算校验和供应商选择。当前为演示数据。",key:"requests",fields:[["id","申请编号","text"],["date","申请日期","date"],["department","申请部门","text",1],["requester","申请人/岗位","text"],["item","物料名称","text",1],["spec","规格型号","text"],["qty","需求数量","number"],["unit","单位","text"],["budget","预算金额","number"],["urgency","紧急程度","select",0,["紧急","普通","低"]],["status","审批状态","select",0,["待审批","审批中","已批准","已驳回","已撤回"]],["approver","审批人/岗位","text"],["neededDate","需求日期","date"],["notes","备注","textarea"]],cols:[["id","申请编号"],["date","日期"],["department","部门"],["item","物料"],["spec","规格"],["qty","数量"],["budget","预算"],["urgency","紧急度"],["status","审批状态"],["approver","审批人"]]},
+orders:{title:"下单管理",note:"数据源：物流时效表总表【各项目下单表】（只读保护，阶段二接入，不直接修改数据源）。订单应关联已批准的采购需求、合同或有效报价，金额、税费、交付条款可追溯。AI 不代替采购审批或向供应商自动发送订单。当前为演示数据。",key:"orders",fields:[["id","采购订单号","text"],["requestId","关联申请编号","text"],["supplier","供应商","text",1],["date","下单日期","date"],["item","物料名称","text",1],["spec","规格型号","text"],["qty","订购数量","number"],["unit","单位","text"],["unitPrice","含税/未税单价（请注明）","number"],["amount","订单金额","number"],["deliveryDate","预计交付日期","date"],["status","订单状态","select",0,["待审批","待下单","已下单","部分到货","已到货","已完成","已取消","延期"]],["buyer","采购负责人","text"],["notes","备注/合同条款摘要","textarea"]],cols:[["id","订单号"],["requestId","申请编号"],["supplier","供应商"],["date","下单日期"],["item","物料"],["qty","数量"],["unitPrice","单价"],["amount","金额"],["deliveryDate","预计交付"],["status","状态"]]},
+receipts:{title:"到货与验收管理",note:"按采购订单登记实收、合格、拒收数量、批次和验收人员。数量或质量不符时应保留证据并按合同流程处理；AI 不替代实物验收。",key:"receipts",fields:[["id","收货单号","text"],["orderId","采购订单号","text",1],["supplier","供应商","text"],["date","到货日期","date"],["item","物料名称","text"],["orderedQty","订单数量","number"],["receivedQty","实收数量","number"],["acceptedQty","合格数量","number"],["rejectedQty","拒收数量","number"],["status","验收状态","select",0,["待验收","验收中","部分验收","验收完成","拒收","待复核"]],["inspector","验收人/岗位","text"],["batch","批次/批号","text"],["notes","差异及验收备注","textarea"]],cols:[["id","收货单"],["orderId","订单号"],["supplier","供应商"],["date","到货日期"],["item","物料"],["orderedQty","订单数"],["receivedQty","实收"],["acceptedQty","合格"],["rejectedQty","拒收"],["status","状态"]]},
+payments:{title:"付款管理",note:"付款申请需关联采购订单、合同、验收和发票，核对付款条件、已付款金额及审批权限。此模块只登记和跟踪，不执行银行转账或支付。",key:"payments",fields:[["id","付款申请号","text"],["orderId","采购订单号","text",1],["supplier","收款供应商","text",1],["applyDate","申请日期","date"],["amount","申请付款金额","number"],["method","付款方式","select",0,["银行转账","承兑/票据","其他"]],["dueDate","计划付款日期","date"],["status","付款状态","select",0,["待审批","审批中","已批准待支付","已支付","已驳回","已暂停"]],["approver","审批人/岗位","text"],["paidDate","实际付款日期","date"],["notes","付款条件/凭证备注","textarea"]],cols:[["id","付款申请号"],["orderId","订单号"],["supplier","供应商"],["applyDate","申请日期"],["amount","申请金额"],["method","方式"],["dueDate","计划日期"],["status","状态"],["paidDate","付款日期"]]},
+invoices:{title:"发票台账",note:"登记发票号码、供应商、关联订单、日期、金额、税率和核验状态。发票真伪、税务合规及抵扣资格须通过合法税务渠道或财务人员核验。",key:"invoices",fields:[["id","台账编号","text"],["invoiceNo","发票号码","text",1],["supplier","供应商","text",1],["orderId","关联采购订单号","text"],["invoiceDate","开票日期","date"],["amount","发票金额","number"],["taxRate","税率","text"],["type","发票类型","select",0,["增值税专用发票","增值税普通发票","电子发票","其他"]],["status","核验状态","select",0,["待登记","待核验","已核验","异常待处理","已归档"]],["notes","备注","textarea"]],cols:[["id","台账编号"],["invoiceNo","发票号码"],["supplier","供应商"],["orderId","订单号"],["invoiceDate","开票日期"],["amount","发票金额"],["taxRate","税率"],["type","发票类型"],["status","状态"]]},
+reconciliations:{title:"采购对账与三单匹配",note:"对照采购订单、实际收货验收、供应商发票进行匹配。数量、价格、税率、折扣、运费和差异原因应逐项核实；未匹配前不得将差异自动视为可付款。",key:"reconciliations",fields:[["id","对账编号","text"],["orderId","采购订单号","text",1],["supplier","供应商","text"],["orderAmount","订单金额","number"],["receiptAmount","验收金额","number"],["invoiceAmount","发票金额","number"],["difference","差异金额","number"],["status","匹配状态","select",0,["待匹配","匹配","存在差异","待复核","已关闭"]],["reviewer","复核人/岗位","text"],["notes","差异原因及处理记录","textarea"]],cols:[["id","对账编号"],["orderId","订单号"],["supplier","供应商"],["orderAmount","订单金额"],["receiptAmount","验收金额"],["invoiceAmount","发票金额"],["difference","差异"],["status","匹配状态"],["reviewer","复核人"]]},
+costs:{title:"采购成本分析",note:"汇总采购订单、品类、部门和预算差异。请统一含税/未税口径、币种、计量单位、交付条款和统计周期；申请预算、订单金额、验收金额、发票金额和付款金额不可混为一谈。",key:"costs",fields:[["id","成本记录编号","text"],["date","日期","date"],["category","采购品类","text"],["item","物料/项目","text"],["amount","采购金额","number"],["budget","预算金额","number"],["type","记录阶段","select",0,["申请预算","已下单","已验收","已开票","已付款"]],["department","需求部门","text"],["notes","备注","textarea"]],cols:[["id","编号"],["date","日期"],["category","品类"],["item","物料/项目"],["amount","金额"],["budget","预算"],["type","阶段"],["department","部门"]]},
+prices:{title:"采购价格管理",note:"同一物料价格比较前，必须统一规格、品牌/等级、计量单位、含税口径、运费、付款条件、报价有效期和交付地点。历史价格只能作为参考，不能替代当前有效报价。",key:"prices",fields:[["id","价格记录编号","text"],["item","物料名称","text",1],["spec","规格型号","text"],["supplier","供应商","text"],["unit","计价单位","text"],["unitPrice","当前报价单价","number"],["previousPrice","历史参考单价","number"],["date","报价日期","date"],["changeRate","价格变化率(%)","number"],["source","报价来源/文件编号","text"],["status","核验状态","select",0,["待复核","已核验","已过期","异常"]],["notes","备注（税费/运费口径）","textarea"]],cols:[["id","编号"],["item","物料"],["spec","规格"],["supplier","供应商"],["unit","单位"],["unitPrice","当前单价"],["previousPrice","参考单价"],["date","报价日期"],["changeRate","变化率"],["status","状态"]]},
+alerts:{title:"采购待办与风险预警",note:"登记审批超期、订单延期、到货差异、发票异常、付款到期、报价过期等提醒。预警是待核实线索，不代表供应商违约或员工失责。",key:"alerts",fields:[["id","预警编号","text"],["title","预警事项","text",1],["type","预警类型","select",0,["审批提醒","交付提醒","验收提醒","发票提醒","对账提醒","付款提醒","价格提醒","合同提醒","其他"]],["relatedId","关联单据编号","text"],["dueDate","处理期限","date"],["owner","跟进人/岗位","text"],["status","处理状态","select",0,["待处理","待跟进","待核实","处理中","已完成","已关闭"]],["priority","优先级","select",0,["高","中","低"]],["notes","处理记录","textarea"]],cols:[["id","编号"],["title","预警事项"],["type","类型"],["relatedId","关联单据"],["dueDate","期限"],["owner","跟进人"],["priority","优先级"],["status","状态"]]},
+reports:{title:"采购报表任务",note:"登记采购日报、周报、月报、供应商分析和价格分析任务。报表应标明统计期间、币种、数据来源、统计口径和数据完整性。",key:"reports",fields:[["id","报表编号","text"],["name","报表名称","text",1],["period","统计周期","text"],["type","报表类型","select",0,["日报","周报","月报","专项分析"]],["date","计划日期","date"],["owner","负责人","text"],["status","状态","select",0,["待生成","生成中","待复核","已完成","已取消"]],["notes","说明","textarea"]],cols:[["id","编号"],["name","报表名称"],["period","统计周期"],["type","类型"],["date","计划日期"],["owner","负责人"],["status","状态"],["notes","说明"]]}
+};
+function money(n){return "￥"+Number(n||0).toLocaleString("zh-CN",{maximumFractionDigits:2})}
+function setView(v){view=v;document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.view===v));document.querySelectorAll('main > section[id^="view-"]').forEach(s=>s.style.display="none");let isMod=!!cfg[v]&&v!=="reports";let w=isMod?"module":v;let el=document.getElementById("view-"+w);if(el)el.style.display="block";let titles={overview:"总览首页",transit:"在途与在仓",debt:"供应商欠款",suppliers:"供应商管理",logistics:"物流商管理",stats:"数据统计",reports:"报告中心",knowledge:"采购制度知识库",settings:"数据设置与备份"};let subs={overview:"今日任务 · 审批进度 · 物流异常 · 结款计划 · 日报一页掌握",transit:"内嵌每日日报：在途批次 / 异常清单 / 各仓库存",debt:"内嵌 QKTJ 欠款日报",suppliers:"供应商档案 · 合同信息 · 放假时间（飞书源表）",logistics:"常用物流商名录 · 背调 / 报价跳转飞书",stats:"当月下单 / 未交货 / 在途 / 欠款等 8 项指标（单位：元）",reports:"6 份日 / 周 / 月报页内直接查看"};document.getElementById("heroTitle").textContent=isMod?cfg[v].title:(titles[v]||"采购管理工作台");document.getElementById("heroSub").textContent=isMod?cfg[v].note:(subs[v]||"");if(isMod)renderModule();if(v==="overview")renderDash();if(v==="reports")renderReports();if(v==="stats")renderStats();if(v==="suppliers")renderSuppliers();if(v==="logistics")renderLogistics()}
+function statCards(){let demo=[["当月下单金额","各项目当月下单"],["当月未交货金额","当月未交货"],["当月海外仓收货金额","海外仓收货"],["当月海外在途金额","海外在途"],["2026累计欠款总额","累计欠款"],["当月实际应付","当月实际应付"],["当月付货款金额","当月已付货款"],["每周下单金额","当周下单"]];let kpis=(D&&D.kpis&&D.kpis.some(x=>x.value!=null))?D.kpis:demo.map(x=>({label:x[0],value:null,note:x[1]}));return kpis.map(x=>`<div class="kpi" style="--tint:#eee5f7"><div class="kpihead"><span>${esc(x.label)}</span><span class="kpiicon">￥</span></div><div class="kpivalue">${x.value!=null?money(x.value):"—"}</div><div class="kpifoot">${esc(x.note||"")} · 单位：元</div></div>`).join("")}
+const hpDemo={plan:[
+ {w:"last",project:"哈萨克",amount:86400,date:"12-08",done:true},
+ {w:"last",project:"新顺顺",amount:152000,date:"12-09",done:true},
+ {w:"last",project:"俄罗斯",amount:45600,date:"12-11",done:false},
+ {w:"last",project:"墨西哥",amount:68200,date:"12-13",done:true},
+ {w:"this",project:"墨西哥俏贝丽",amount:210500,date:"12-14",done:true},
+ {w:"this",project:"泰国-俏贝丽",amount:97300,date:"12-15",done:false},
+ {w:"this",project:"智利",amount:53800,date:"12-16",done:false},
+ {w:"this",project:"菲律宾-俏贝丽",amount:126000,date:"12-17",done:false}],
+ anomalies:[
+ {batch:"DEMO-B17",project:"墨西哥俏贝丽",carrier:"示例物流A",type:"超出日期",days:6},
+ {batch:"DEMO-B21",project:"泰国-俏贝丽",carrier:"示例物流B",type:"未装柜",days:3},
+ {batch:"DEMO-B24",project:"智利",carrier:"示例物流A",type:"超出日期",days:2}],
+ settle:[
+ {project:"墨西哥俏贝丽",due:"12-25",amount:328000,status:"待付款"},
+ {project:"新顺顺",due:"12-20",amount:215400,status:"待审批"},
+ {project:"菲律宾-俏贝丽",due:"12-28",amount:146700,status:"待付款"},
+ {project:"泰国-俏贝丽",due:"12-26",amount:98200,status:"待付款"},
+ {project:"智利",due:"12-30",amount:52600,status:"待审批"}]};
+const D=(window.WB_DATA&&window.WB_DATA.fetchedAt)?window.WB_DATA:null;
+function planRows(w){
+ let arr,max;
+ if(D){arr=w==="last"?D.planLast:D.planThis;max=Math.max(...D.planLast.concat(D.planThis).map(x=>x.amount),1)}
+ else{arr=hpDemo.plan.filter(x=>x.w===w);max=Math.max(...hpDemo.plan.map(x=>x.amount))}
+ return arr.length?arr.slice().sort((a,b)=>b.amount-a.amount).map(x=>`<div class="taskrow" style="grid-template-columns:118px minmax(0,1fr) 100px"><div><div class="taskname">${esc(x.project)}</div><div class="sub">采购周起 ${esc(x.date)}</div></div><div class="progress"><span style="width:${Math.max(6,Math.round(x.amount/max*100))}%;${x.done?"":"background:#bd6b78"}"></span></div><div class="tiny" style="line-height:1.8">${money(x.amount)}<br>${x.done?'<span class="tag">已完成</span>':'<span class="tag red">未完成</span>'}</div></div>`).join(""):`<div class="empty">该周暂无采购记录</div>`
+}
+function renderTasks(){
+ let lg=document.getElementById("todayLog"),tk=document.getElementById("todayTasks");
+ if(!lg||!tk)return;
+ if(D){
+  lg.innerHTML=D.worklog.length?D.worklog.map(x=>`<div class="taskrow" style="grid-template-columns:15px minmax(0,1fr) 65px 36px"><div>☐</div><div><div class="taskname">${esc(x.content)}</div><div class="sub">${esc(x.when)} · 重要度 ${esc(x.level)}</div></div><span class="tiny">${x.done?esc(x.done):"待标记"}</span><span class="tiny">#${x.seq}</span></div>`).join(""):`<div class="empty">【今日未更新】</div>`;
+  tk.innerHTML=D.tasksToday.length||D.tasksSoon.length
+   ? D.tasksToday.map(t=>`<div class="miniRow"><div class="miniIcon">✓</div><div><b>${esc(t.summary)}</b><small>截止 ${esc(t.due)}${t.dueTime?" "+esc(t.dueTime):""}</small></div><span class="tag red">今日</span></div>`).join("")
+     +D.tasksSoon.map(t=>`<div class="miniRow"><div class="miniIcon">✓</div><div><b>${esc(t.summary)}</b><small>截止 ${esc(t.due)}${t.dueTime?" "+esc(t.dueTime):""}</small></div><span class="tag gold">${esc(t.due.slice(5))}</span></div>`).join("")
+   : `<div class="empty">暂无近几日到期任务</div>`;
+ }else{
+  lg.innerHTML=`<div class="taskrow" style="grid-template-columns:minmax(0,1fr) 70px"><div><div class="taskname">今日工作日志</div><div class="sub">未找到 data.js · 待刷新</div></div><span class="tag gold">今日未更新</span></div>`;
+  tk.innerHTML=`<div class="miniRow"><div class="miniIcon">✓</div><div><b>示例任务（data.js 未加载）</b><small>飞书任务 · 我负责的</small></div><span class="tag gold">待刷新</span></div>`;
+ }
+}
+function renderTasksView(){return}
+function renderTransitView(){return}
+function renderSuppliers(){
+ if(!D)return;
+ let sb=document.getElementById("supBody");
+ if(!sb)return;
+ document.getElementById("supCount").textContent=D.suppliers.length;
+ sb.innerHTML=D.suppliers.map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.name||"—")}</td><td>${esc(x.short||"—")}</td><td>${esc(x.projects||"—")}</td><td>${esc(x.contact||"—")}</td><td>${esc(x.phone||"—")}</td><td>${esc(x.invoice||"—")}</td><td>${esc(x.tax||"—")}</td><td>${esc(x.settle||"—")}</td></tr>`).join("");
+}
+function renderLogistics(){
+ if(!D)return;
+ let b=document.getElementById("carrierBody");
+ if(!b)return;
+ document.getElementById("carrierCount").textContent=D.carriers.length;
+ b.innerHTML=D.carriers.map((x,i)=>`<tr><td>${i+1}</td><td><b>${esc(x.short||"—")}</b></td><td>${esc(x.full||"—")}</td><td>${esc(x.routes||"—")}</td><td>${esc(x.now||"—")}</td><td>${esc(x.cycle||"—")}</td><td>${esc(x.contact||"—")}</td><td>${esc(x.batches||"—")}</td><td>${x.freight!=null&&x.freight!==""?money(x.freight):"—"}</td></tr>`).join("");
+}
+let apprSel="",logiSec="",logiCty="";
+function renderDigest(){
+ let a=D?D.approval:null,n=D?D.news:null;
+ let ad=document.getElementById("apprDate"),ab=document.getElementById("apprBox"),nd=document.getElementById("newsDate"),nb=document.getElementById("newsBox");
+ if(!ab)return;
+ if(ad)ad.textContent=a&&a.date?a.date:"—";
+ if(nd)nd.textContent=n&&n.date?n.date:"—";
+ if(a){
+  let c=a.counts||{};
+  let types=[["类型4","卡在审批中",c.type4,"red"],["类型1","办理处理中",c.type1,"gold"],["类型2","已办有附件",c.type2,"purple"],["类型3","已办无附件",c.type3,""]];
+  let ac=document.getElementById("apprChips");
+  if(ac){
+   let total=(a.items||[]).length;
+   ac.innerHTML=[`<span class="tag chip ${apprSel===""?"on":""}" data-appr="" style="margin:0 4px 4px 0">全部 ${total} 条</span>`]
+    .concat(types.filter(x=>x[2]!=null).map(([k,l,v,cl])=>`<span class="tag ${cl} chip ${apprSel===k?"on":""}" data-appr="${k}" style="margin:0 4px 4px 0">${k} ${l} ${v} 条</span>`))
+    .concat(apprSel? [`<span class="tag chip" data-appr="" style="margin:0 4px 4px 0">✕ 清除</span>`]:[])
+    .join("");
+  }
+  let list=(a.items||[]).filter(x=>!apprSel||String(x.cat||"").indexOf(apprSel)===0);
+  let items=list.map(x=>`<div class="miniRow"><div class="miniIcon">📋</div><div><b>${esc(x.title||"—")}</b><small>${esc([x.cat,x.status,x.applicant].filter(Boolean).join(" · "))}</small></div>${x.link?`<a href="${esc(x.link)}" target="_blank" style="color:#8d64a7;font-size:12px;white-space:nowrap">查看 ›</a>`:""}</div>`).join("");
+  ab.innerHTML=(a.sent===false?'<div style="margin-bottom:5px"><span class="tag red">推送失败</span></div>':"")+(items||(apprSel?`<div class="empty">「${esc(apprSel)}」今日暂无记录</div>`:'<div class="empty">本次仅汇总条数，明细见飞书卡片</div>'));
+ }else ab.innerHTML=`<div class="empty">今日尚未生成（工作日 09:00 自动更新）</div>`;
+ if(n){
+  nb.innerHTML=(n.sections||[]).map(s=>`<div style="margin-bottom:6px"><b style="font-size:11px;color:#64358a">${esc(s.name)}</b>${(s.items||[]).map(it=>`<div class="miniRow"><div class="miniIcon">📰</div><div>${it.url?`<a href="${esc(it.url)}" target="_blank" style="color:inherit;text-decoration:none"><b>${esc(it.title)}</b></a>`:`<b>${esc(it.title)}</b>`}</div></div>`).join("")}</div>`).join("")||'<div class="empty">暂无内容</div>';
+ }else nb.innerHTML=`<div class="empty">今日尚未生成（每日 09:00 自动更新）</div>`;
+}
+function renderLogi(){
+ let cards=document.getElementById("logiBox")?document.getElementById("logiCards"):null,box=document.getElementById("logiBox"),st=document.getElementById("logiStatus"),chipsEl=document.getElementById("logiChips");
+ if(!box)return;
+ let L=D?D.logi:null;
+ if(!L){if(cards)cards.innerHTML="";if(chipsEl)chipsEl.innerHTML="";box.innerHTML='<div class="empty">未接入（运行 build_logi.py 后生成）</div>';if(st){st.textContent="—";st.className="tag"}return}
+ let miss=L.missing||[];
+ if(st){st.textContent=miss.length?("⚠ 缺 "+miss.join("、")):(L.today+" 4/4 已更新");st.className="tag "+(miss.length?"red":"")}
+ let secs={transit:0,signed:0,manual:0};
+ (L.countries||[]).forEach(c=>(c.batches||[]).forEach(b=>{if(secs[b.section]!=null)secs[b.section]++}));
+ if(chipsEl){
+  let sc=[["","全部 "+(secs.transit+secs.signed+secs.manual)],["transit","运输中 "+secs.transit],["signed","已签收 "+secs.signed],["manual","人工维护 "+secs.manual]]
+   .map(([k,l])=>`<span class="tag chip ${logiSec===k?"on":""}" data-logisec="${k}" style="margin:0 4px 4px 0">${l}</span>`).join("");
+  let cc=(L.countries||[]).map(c=>`<span class="tag chip ${logiCty===c.country?"on":""}" data-logicountry="${esc(c.country)}" style="margin:0 4px 4px 0">${c.flag} ${esc(c.country)}</span>`).join("");
+  chipsEl.innerHTML=`<span class="tag" style="margin:0 4px 4px 0;background:#efe8f5;color:#64358a">按类型</span>${sc}<span class="tag" style="margin:0 4px 4px 0;background:#efe8f5;color:#64358a">按国家</span>${cc}`;
+ }
+ if(cards)cards.innerHTML=(L.countries||[]).map(c=>{
+  let ok=c.date===L.today,s=c.stats||{};
+  let stat=["运输中 "+(s.transit!=null?s.transit:"—"),"签收 "+(s.signed!=null?s.signed:"—"),"变更 "+(s.changed!=null?s.changed:"—")];
+  if(s.manual)stat.push("人工 "+s.manual);
+  return `<div class="flowbox chip ${logiCty===c.country?"on":""}" data-logicountry="${esc(c.country)}" title="点击只看${esc(c.country)}"><b style="font-size:13px">${c.flag} ${esc(c.country)}</b><small>${stat.join(" · ")}</small><span style="font-weight:bold;color:${ok?"#668b70":"#b86474"}">${ok?"✓ "+c.time+" 已更新":"⚠ 未更新（最后 "+c.date+"）"}</span></div>`;
+ }).join("");
+ let rows=[];
+ if(L.reminder&&(logiSec===""||logiSec==="signed")){
+  rows.push(`<div class="miniRow" style="background:#fbf1e4;border-radius:6px;padding:6px 8px;border-bottom:0"><div class="miniIcon">🔔</div><div><b>签收入库提醒 · ${esc(L.reminder.date)}（${L.reminder.count} 批）</b><small>${esc((L.reminder.text||"").split("\n").slice(2,4).join(" ").slice(0,90))}</small></div></div>`);
+ }
+ (L.countries||[]).forEach(c=>{
+  if(logiCty&&c.country!==logiCty)return;
+  (c.batches||[]).forEach(b=>{
+   if(logiSec&&b.section!==logiSec)return;
+   let tag=b.section==="signed"?'<span class="tag">已签收</span>':b.section==="manual"?'<span class="tag gold">人工维护</span>':'<span class="tag purple">运输中</span>';
+   rows.push(`<div class="miniRow"><div class="miniIcon">${c.flag}</div><div><b>${esc(b.id)}${b.boxes?" ("+esc(b.boxes)+")":""}</b><small>${esc(c.country)} · ${esc(b.mode)} · ${esc(b.status)}</small></div>${tag}</div>`);
+  });
+ });
+ box.innerHTML=rows.join("")||'<div class="empty">当前筛选下暂无批次</div>';
+}
+function renderDash(){
+ document.getElementById("kpis").innerHTML=statCards();
+ let fr=document.getElementById("dataFresh");if(fr)fr.textContent=D?D.fetchedAt:"未接入（示例数据）";
+ renderTasks();
+ renderDigest();
+ renderLogi();
+ document.getElementById("planLast").innerHTML=planRows("last");
+ document.getElementById("planThis").innerHTML=planRows("this");
+ let an=document.getElementById("transitAnomaly"),ac=document.getElementById("anomalyCount");
+ let anomalies=D?D.anomalies:hpDemo.anomalies;
+ if(ac)ac.textContent=anomalies.length;
+ let rg=document.getElementById("reportGen");if(rg)rg.textContent=(D&&D.reportGen)||"—";
+ if(anomalies.length){
+  let byProj={};anomalies.forEach(x=>{byProj[x.project]=(byProj[x.project]||0)+1});
+  let chips=Object.entries(byProj).sort((a,b)=>b[1]-a[1]).map(([p,n])=>`<span class="tag ${n>=5?"red":"gold"}" style="margin:0 4px 4px 0">${esc(p)} ${n} 条</span>`).join("");
+  let rows=anomalies.map(x=>{
+   let tag=x.unloaded?'<span class="tag gold">未装柜</span>':`<span class="tag red">超 ${x.days} 天</span>`;
+   let meta=[x.country,x.mode,(x.boxes!=null?x.boxes+" 箱":""),x.logi?"物流 "+x.logi:"","装柜 "+(x.ship||"—"),x.eta&&x.eta!=="未装柜"?"预计派仓 "+x.eta:""].filter(Boolean).join(" · ");
+   return `<div class="miniRow"><div class="miniIcon">⚠</div><div><b>${esc(x.batch)} · ${esc(x.project)}</b><small>${esc(meta)}${x.note?"<br>备注："+esc(x.note):""}</small></div>${tag}</div>`;
+  }).join("");
+  an.innerHTML=`<div style="margin-bottom:6px">${chips}</div>${rows}`;
+ }else an.innerHTML=`<div class="empty">暂无在途异常</div>`;
+ let st=D?D.settle:hpDemo.settle,tt=document.getElementById("settleTotal");
+ if(tt)tt.textContent=D?money(D.settleTotal):"—";
+ document.getElementById("settlePlan").innerHTML=st.length?st.map((x,i)=>`<tr><td>${i+1}</td><td>${esc(x.project)}</td><td>${money(x.amount)}</td><td>${x.count!==undefined?x.count+" 笔":"—"}</td></tr>`).join(""):`<tr><td colspan="4"><div class="empty">本月暂无结款计划</div></td></tr>`;
+}
+function renderStats(){document.getElementById("statsKpis").innerHTML=statCards()}
+const reportList=[["采购在途及在仓情况","https://casvinas.github.io/feishu-daily-report/","每日"],["供应商欠款情况","https://casvinas.github.io/QKTJ/","每日"],["万国一件代发","https://casvinas.github.io/wanguo-daily-report/","每日"],["墨西哥俏贝丽发货情况","https://casvinas.github.io/qiaobeili-daily-report/","每日"],["采购周报","https://casvinas.github.io/weekly-report/","每周"],["采购月报","https://casvinas.github.io/CGYB/monthly-report/latest/","每月"]];
+let curReport=0;
+function renderReports(){document.getElementById("reportTabs").innerHTML=reportList.map((r,i)=>`<button class="quick" data-ri="${i}" style="${i===curReport?"border-color:#64358a;color:#64358a;font-weight:bold;background:#f3ecf9":""}"><span style="font-size:12px">${r[2]}</span>${r[0]}</button>`).join("");let f=document.getElementById("reportFrame");if(f.dataset.ri!==String(curReport)){f.src=reportList[curReport][1];f.dataset.ri=String(curReport)}let o=document.getElementById("reportOpen");o.href=reportList[curReport][1];o.textContent="在新窗口打开："+reportList[curReport][0]}
+function renderModule(q=""){let c=cfg[view];document.getElementById("moduleTitle").textContent=c.title;document.getElementById("moduleNote").textContent=c.note;document.getElementById("moduleSearch").value=q;document.getElementById("tableHead").innerHTML="<tr>"+c.cols.map(x=>`<th>${x[1]}</th>`).join("")+"<th>操作</th></tr>";let rows=state[c.key].filter(x=>JSON.stringify(x).toLowerCase().includes(q.toLowerCase()));document.getElementById("tableBody").innerHTML=rows.length?rows.map(r=>`<tr>${c.cols.map(x=>`<td>${cell(x[0],r[x[0]])}</td>`).join("")}<td><div class="rowActions"><button data-edit="${esc(r.id)}">编辑</button><button class="del" data-del="${esc(r.id)}">删除</button></div></td></tr>`).join(""):`<tr><td colspan="${c.cols.length+1}"><div class="empty">暂无记录，点击「新建记录」添加。</div></td></tr>`}
+function cell(k,v){if(v===undefined||v===null||v==="")return "—";if(["amount","budget","unitPrice","previousPrice","orderAmount","receiptAmount","invoiceAmount","difference"].includes(k))return money(v);if(["deliveryRate","qualityRate","changeRate"].includes(k))return esc(v)+"%";if(["status","urgency","priority"].includes(k)){let s=String(v),cl=(s.includes("待")||s.includes("差异")||s.includes("观察")||s==="紧急")?"gold":(s.includes("驳回")||s.includes("延期")||s.includes("异常")||s.includes("暂停"))?"red":(s.includes("匹配")||s.includes("完成")||s.includes("合作中"))?"":"purple";return `<span class="status ${cl}">${esc(v)}</span>`}return esc(v)}
+function makeId(k){let prefix={requests:"PR",orders:"PO",receipts:"GR",payments:"PAY",invoices:"INV",reconciliations:"REC",suppliers:"SUP",costs:"COST",prices:"PRICE",alerts:"ALT",reports:"REP"}[k]||"REC";return prefix+"-"+Date.now().toString().slice(-8)}
+function openModal(id=null){let c=cfg[view],r=id?state[c.key].find(x=>x.id===id):{};editing=id;document.getElementById("modalTitle").textContent=id?"编辑记录":"新建记录";document.getElementById("formFields").innerHTML=c.fields.map(f=>{let [k,l,t="text",req=0,opts=[]]=f,v=r?.[k]??"",el=t==="select"?`<select name="${k}"><option value="">请选择</option>${opts.map(o=>`<option ${o===v?"selected":""}>${o}</option>`).join("")}</select>`:t==="textarea"?`<textarea name="${k}" ${req?"required":""}>${esc(v)}</textarea>`:`<input name="${k}" type="${t}" value="${esc(v)}" ${req?"required":""}>`;return `<div class="field ${t==="textarea"?"full":""}"><label>${l}${req?" *":""}</label>${el}</div>`}).join("");document.getElementById("modalBg").classList.add("show")}
+function closeModal(){document.getElementById("modalBg").classList.remove("show")}
+document.addEventListener("click",e=>{let b=e.target.closest("[data-view]");if(b){setView(b.dataset.view);return}let g=e.target.closest("[data-goto]");if(g){if(g.dataset.ri!==undefined)curReport=Number(g.dataset.ri);setView(g.dataset.goto);return}let n=e.target.closest("[data-new]");if(n){setView(n.dataset.new);openModal()}});
+document.addEventListener("click",e=>{
+ let ap=e.target.closest("[data-appr]");if(ap){apprSel=ap.dataset.appr||"";renderDigest();return}
+ let ls=e.target.closest("[data-logisec]");if(ls){logiSec=ls.dataset.logisec||"";renderLogi();return}
+ let lc=e.target.closest("[data-logicountry]");if(lc){let v=lc.dataset.logicountry||"";logiCty=(logiCty===v?"":v);renderLogi()}
+});
+document.addEventListener("click",e=>{
+ let b=e.target.closest("[data-refresh]");if(!b||b.dataset.busy)return;
+ b.dataset.busy="1";
+ let old=b.innerHTML,t0=Date.now();
+ let tick=()=>{let s=Math.round((Date.now()-t0)/1000);b.innerHTML='<span class="ico">⏳</span><span class="navtext">更新中 '+s+'s</span>'};
+ tick();
+ let timer=setInterval(tick,1000);
+ let stop=()=>{clearInterval(timer);b.dataset.busy="";b.innerHTML=old};
+ toast("正在更新全部源数据（约1-3分钟），请勿关闭页面",4000);
+ fetch("/api/refresh",{method:"POST"}).then(r=>r.json()).then(d=>{
+  stop();
+  if(d.ok){
+   let msg="✅ "+(d.summary||"更新完成")+(d.failed&&d.failed.length?"，失败："+d.failed.join("、"):"")+"，3秒后自动刷新";
+   toast(msg,3500);
+   setTimeout(()=>location.reload(),3000);
+  }else toast("⚠ 更新失败："+(d.msg||"未知错误"),6000);
+ }).catch(()=>{stop();let online=/github\.io$/.test(location.hostname);
+  toast(online?"ℹ 在线版仅供查看；更新数据请到工作台电脑（localhost:8123）点【更新数据】":"⚠ 连不上更新服务：请通过 http://localhost:8123 打开工作台再试",6000)});
+});
+document.getElementById("reportTabs").addEventListener("click",e=>{let b=e.target.closest("[data-ri]");if(b){curReport=Number(b.dataset.ri);renderReports()}});
+document.getElementById("moduleSearch").addEventListener("input",e=>renderModule(e.target.value));document.getElementById("addRecord").addEventListener("click",()=>openModal());document.getElementById("closeModal").addEventListener("click",closeModal);document.getElementById("cancelModal").addEventListener("click",closeModal);document.getElementById("modalBg").addEventListener("click",e=>{if(e.target.id==="modalBg")closeModal()});
+document.getElementById("recordForm").addEventListener("submit",e=>{e.preventDefault();let c=cfg[view],d=Object.fromEntries(new FormData(e.target).entries());c.fields.forEach(f=>{if(f[2]==="number")d[f[0]]=Number(d[f[0]]||0)});if(!d.id)d.id=makeId(c.key);if(editing){let i=state[c.key].findIndex(x=>x.id===editing);if(i>=0)state[c.key][i]={...state[c.key][i],...d}}else state[c.key].unshift(d);save();closeModal();renderModule();renderDash();toast(editing?"记录已更新":"记录已添加")});
+document.getElementById("tableBody").addEventListener("click",e=>{let a=e.target.closest("[data-edit]"),d=e.target.closest("[data-del]");if(a)openModal(a.dataset.edit);if(d&&confirm("确定删除这条记录吗？建议先备份。")){let c=cfg[view];state[c.key]=state[c.key].filter(x=>x.id!==d.dataset.del);save();renderModule();renderDash();toast("记录已删除")}});
+function download(obj,name){let a=document.createElement("a"),u=URL.createObjectURL(new Blob([JSON.stringify(obj,null,2)],{type:"application/json"}));a.href=u;a.download=name;a.click();URL.revokeObjectURL(u)}
+document.getElementById("moduleExport").addEventListener("click",()=>download(state[cfg[view].key],cfg[view].title+"_数据.json"));document.getElementById("exportAll").addEventListener("click",()=>download(state,"采购管理工作台备份.json"));document.getElementById("importFile").addEventListener("change",async e=>{let f=e.target.files[0];if(!f)return;try{let d=JSON.parse(await f.text());if(!d||!Array.isArray(d.orders)||!Array.isArray(d.requests)||!Array.isArray(d.suppliers))throw Error("数据格式不匹配");if(confirm("导入会替换当前数据，确定继续？")){state=d;save();setView("overview");toast("导入成功")}}catch(x){alert("导入失败："+x.message)}finally{e.target.value=""}});
+document.getElementById("resetDemo").addEventListener("click",()=>{if(confirm("确定清除当前数据并恢复虚构演示数据？")){state=JSON.parse(JSON.stringify(demo));save();setView("overview");toast("已恢复演示数据")}});
+async function copyText(s){try{await navigator.clipboard.writeText(s);toast("已复制，可粘贴到 WorkBuddy")}catch(e){toast("剪贴板不可用，请手动复制")}}
+document.getElementById("copyPrompt").addEventListener("click",()=>copyText(document.getElementById("aiPrompt").value||"请根据采购工作台当前台账生成采购经营简报，注明统计周期、币种和数据来源。"));
+document.querySelectorAll("[data-prompt]").forEach(b=>b.addEventListener("click",()=>{document.getElementById("aiPrompt").value=b.dataset.prompt;document.getElementById("aiPrompt").focus()}));
+document.getElementById("globalSearch").addEventListener("keydown",e=>{if(e.key==="Enter"){let q=e.target.value.trim(),f=Object.entries(cfg).find(([k,c])=>state[c.key]?.some(r=>JSON.stringify(r).toLowerCase().includes(q.toLowerCase())));if(f){setView(f[0]);document.getElementById("moduleSearch").value=q;renderModule(q)}else toast("没有找到匹配记录")}});
+const knowledge=[
+["采购申请与审批","明确需求部门、规格、数量、预算、必要性和需求日期；先核验预算和审批权限，再进入询价/采购。","请检查采购需求是否包含物料规格、数量、预算、用途、需求日期和审批人，列出缺项，不代替审批。"],
+["供应商准入与评估","核验企业主体、经营资质、产品资质、合规要求、履约能力和利益冲突申报；按公司制度留存证据。","请根据已提供的供应商资料生成准入核验清单，标记未提供或待人工核实的证件，不推断供应商资质有效。"],
+["询价比价与价格管理","统一物料规格、品牌等级、单位、税费、运费、付款条件、交付地点和报价有效期后比较。","请对供应商报价做同口径比较，列出规格、单位、税费、运费、付款条件和有效期差异，不能直接比较的项目单独标记。"],
+["采购订单与合同","订单关联审批需求、合同或有效报价，明确数量、价格、交付、验收、违约和变更条件。","请核对采购订单与已批准需求/合同的字段差异，列出数量、价格、交付和付款条款异常，不擅自发出订单。"],
+["到货验收与异常处理","按订单核对数量、规格、质量、包装、批次和交付时间；差异形成记录并按合同流程处理。","请根据订单与收货记录整理短少、超收、质量不符和延期事项，形成待复核清单，不将未验收货物标记为合格。"],
+["发票、付款与三单匹配","采购订单、验收记录和发票逐项匹配；付款还需核对合同付款条件、审批权限和历史付款。","请执行采购订单、验收单、发票三单匹配，列明金额/数量/税率差异和证据来源，存在差异时标记暂停付款复核。"],
+["供应商绩效与风险","评价准时交付、质量合格、价格竞争力、服务响应、合规和异常整改；说明样本数与期间。","请根据已有交付和验收记录计算供应商绩效，注明统计周期和样本数，不以少量样本作确定性结论。"]
+];
+document.getElementById("knowledgeCards").innerHTML=knowledge.map(k=>`<div class="setting"><h3>${k[0]}</h3><p>${k[1]}</p><button class="btn" data-copy="${esc(k[2])}">复制流程指令</button></div>`).join("");
+document.querySelectorAll("[data-copy]").forEach(b=>b.addEventListener("click",()=>copyText(b.dataset.copy)));
+document.getElementById("dateText").textContent=new Date().toLocaleDateString("zh-CN",{year:"numeric",month:"long",day:"numeric",weekday:"short"});
+setView("overview");
+/* 外部 iframe 被宿主 CSP 拦截时，替换为可点击的“新窗口打开”占位，避免页面空白 */
+setTimeout(function(){
+  document.querySelectorAll('iframe[src^="http"]').forEach(function(f){
+    var blocked=false;
+    try{
+      var d=f.contentDocument;
+      if(d&&d.location&&d.location.href==="about:blank"&&(!d.body||d.body.childNodes.length===0)) blocked=true;
+    }catch(e){ blocked=false; } /* 跨域可访问文档抛错 = 已正常加载 */
+    if(!blocked) return;
+    var box=document.createElement("div");
+    box.style.cssText="border:1px dashed var(--line);border-radius:8px;background:#fff;height:"+(f.style.height||"420px")+";box-sizing:border-box;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;text-align:center;padding:20px";
+    box.innerHTML='<b style="font-size:13px">内嵌外部页面被当前环境拦截</b><span class="sub" style="max-width:420px">工作台自身数据正常，此卡片需加载外部网页（浏览器/预览面板安全策略限制）。点下方按钮在新窗口查看完整内容。</span><a class="btn primary" href="'+f.getAttribute("src")+'" target="_blank" rel="noopener" style="text-decoration:none">在新窗口打开 →</a>';
+    f.parentNode.replaceChild(box,f);
+  });
+},4000);
+</script></body></html>
