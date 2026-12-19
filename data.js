@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-19 10:19",
+ "fetchedAt": "2026-12-19 10:24",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -1270,7 +1270,84 @@ window.WB_DATA={
   "sent": true,
   "total": 39
  },
- "news": null,
+ "news": {
+  "date": "2026-12-19",
+  "generatedAt": "2026-12-19 10:24",
+  "sections": [
+   {
+    "name": "AI 资讯",
+    "items": [
+     {
+      "title": "Meta 三连发 Muse 新模型：Muse Video 2 / Image 2 登顶 Arena 视频三大榜单，可生成30秒同步音视频",
+      "url": "https://news.aibase.cn/news/32959"
+     },
+     {
+      "title": "AI 智能体迭代加速，产业重心转向应用价值挖掘（新华网）：MiniMax M4 上线超60家伙伴接入",
+      "url": "https://www.xinhuanet.com/tech/20261218/446009296e4a470285426298cd3e8056/c.html"
+     },
+     {
+      "title": "谷歌发布 Gemini Helium：100万token上下文，Intelligence Index 55分超 GPT-6.2 Sol",
+      "url": "https://www.huxiu.com/article/4914796.html"
+     },
+     {
+      "title": "腾讯混元 Hy Image 3.5 发布：新增透明图、组图生成与 Agent 创作，已接入 WorkBuddy",
+      "url": "https://news.qq.com/rain/a/20261217A0EAFF00"
+     }
+    ]
+   },
+   {
+    "name": "飞书多维表格技巧",
+    "items": [
+     {
+      "title": "云文档功能更新：多维表格上线 VALUE/POWER/ARRAYJOIN 等高频函数，移动端支持查看仪表盘",
+      "url": "https://www.larksuite.com/hc/zh-CN/articles/360048487834-%E5%8A%9F%E8%83%BD%E6%97%A5%E5%BF%97-%E4%BA%91%E6%96%87%E6%A1%A3%E5%8A%9F%E8%83%BD%E6%9B%B4%E6%96%B0"
+     },
+     {
+      "title": "多维表格填色功能：按条件给单元格/整行/整列填色，支持 AI 智能配色突出重点数据",
+      "url": "https://www.feishu.net/hc/zh-CN/articles/790479013597"
+     },
+     {
+      "title": "多维表格查询页面：不分享原表也能让他人按条件查询/回填（订单查询、库存查询场景）",
+      "url": "https://www.larkenterprise.com/hc/zh-CN/articles/401851310424"
+     }
+    ]
+   },
+   {
+    "name": "WorkBuddy",
+    "items": [
+     {
+      "title": "WorkBuddy 5.13.0 更新（2026-12-09）：新增临时对话、连接器推荐引导、高级用量策略、自定义智能体多模型配置",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.0"
+     },
+     {
+      "title": "WorkBuddy 企业版 5.13.0：企业控制台新增资料库管理、灵感管理与数据综合看板，开放连接器管理 API",
+      "url": "https://cloud.tencent.com/document/product/1179/142274"
+     },
+     {
+      "title": "WorkBuddy 更新日志总览：Worktree 任务、3D 模型生成、自动化任务多日期周期等历史版本能力",
+      "url": "http://www.workbuddy.cn/docs/workbuddy/Changelog"
+     }
+    ]
+   },
+   {
+    "name": "跨境物流",
+    "items": [
+     {
+      "title": "空运运价被 AI 硬件推高三成：IATA 测算超八成 AI 硬件走空运，年底备货海空配比建议",
+      "url": "https://www.eservicesgroup.com.cn/news/188548.html"
+     },
+     {
+      "title": "亚欧海运单柜半月涨七百多美元：上海-鹿特丹跳涨约15%，红海试探复航致欧洲港拥堵",
+      "url": "https://m.eservicesgroup.com.cn/news/188222"
+     },
+     {
+      "title": "FBA 头程不走快递怎么发美国仓：海派/海卡/整柜 8 条海运渠道与时效拆解",
+      "url": "https://www.52by.com/article/247823"
+     }
+    ]
+   }
+  ]
+ },
  "logi": {
   "fetchedAt": "2026-12-19 10:19",
   "today": "2026-12-19",
