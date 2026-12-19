@@ -77,7 +77,7 @@
     <section class="panel" style="margin-bottom:10px"><div class="phead"><div class="ptitle">▤ 每日汇总 · 审批 / 资讯</div><span class="tag purple">每日 09:00 自动更新</span></div>
       <div class="grid2" style="margin-bottom:0">
         <div><div class="sub" style="margin-bottom:4px"><b>审批每日汇总</b> · <span id="apprDate">—</span></div><div id="apprChips" style="margin-bottom:4px"></div><div class="scrollbox" id="apprBox" style="max-height:190px"></div></div>
-        <div><div class="sub" style="margin-bottom:4px"><b>每日资讯摘要</b> · <span id="newsDate">—</span></div><div class="scrollbox" id="newsBox" style="max-height:190px"></div></div>
+        <div><div class="sub" style="margin-bottom:4px"><b>每日资讯摘要</b> · <span id="newsDate">—</span></div><div id="newsChips" style="margin-bottom:4px"></div><div class="scrollbox" id="newsBox" style="max-height:190px"></div></div>
       </div>
     </section>
     <section class="panel" style="margin-bottom:10px"><div class="phead"><div class="ptitle">📦 东南亚物流日报 · 俏贝丽四国</div><div><span class="tag" id="logiStatus">—</span><a class="link" href="https://applink.feishu.cn/client/chat/open?openChatId=oc_9aaf5ff7eb9a098f81431eefadb1e393" target="_blank" style="margin-left:6px">打开群聊 ›</a></div></div>
@@ -240,7 +240,7 @@ function renderLogistics(){
  document.getElementById("carrierCount").textContent=D.carriers.length;
  b.innerHTML=D.carriers.map((x,i)=>`<tr><td>${i+1}</td><td><b>${esc(x.short||"—")}</b></td><td>${esc(x.full||"—")}</td><td>${esc(x.routes||"—")}</td><td>${esc(x.now||"—")}</td><td>${esc(x.cycle||"—")}</td><td>${esc(x.contact||"—")}</td><td>${esc(x.batches||"—")}</td><td>${x.freight!=null&&x.freight!==""?money(x.freight):"—"}</td></tr>`).join("");
 }
-let apprSel="",logiSec="",logiCty="";
+let apprSel="",logiSec="",logiCty="",newsSel="";
 function renderDigest(){
  let a=D?D.approval:null,n=D?D.news:null;
  let ad=document.getElementById("apprDate"),ab=document.getElementById("apprBox"),nd=document.getElementById("newsDate"),nb=document.getElementById("newsBox");
@@ -263,8 +263,18 @@ function renderDigest(){
   ab.innerHTML=(a.sent===false?'<div style="margin-bottom:5px"><span class="tag red">推送失败</span></div>':"")+(items||(apprSel?`<div class="empty">「${esc(apprSel)}」今日暂无记录</div>`:'<div class="empty">本次仅汇总条数，明细见飞书卡片</div>'));
  }else ab.innerHTML=`<div class="empty">今日尚未生成（工作日 09:00 自动更新）</div>`;
  if(n){
-  nb.innerHTML=(n.sections||[]).map(s=>`<div style="margin-bottom:6px"><b style="font-size:11px;color:#64358a">${esc(s.name)}</b>${(s.items||[]).map(it=>`<div class="miniRow"><div class="miniIcon">📰</div><div>${it.url?`<a href="${esc(it.url)}" target="_blank" style="color:inherit;text-decoration:none"><b>${esc(it.title)}</b></a>`:`<b>${esc(it.title)}</b>`}</div></div>`).join("")}</div>`).join("")||'<div class="empty">暂无内容</div>';
- }else nb.innerHTML=`<div class="empty">今日尚未生成（每日 09:00 自动更新）</div>`;
+  let nchips=document.getElementById("newsChips");
+  let secsAll=n.sections||[],total=secsAll.reduce((m,s)=>m+((s.items||[]).length),0);
+  if(nchips){
+   nchips.innerHTML=[`<span class="tag chip ${newsSel===""?"on":""}" data-newscat="" style="margin:0 4px 4px 0">全部 ${total} 条</span>`]
+    .concat(secsAll.map(s=>`<span class="tag chip ${newsSel===s.name?"on":""}" data-newscat="${esc(s.name)}" style="margin:0 4px 4px 0">${esc(s.name)} ${(s.items||[]).length} 条</span>`))
+    .concat(newsSel? [`<span class="tag chip" data-newscat="" style="margin:0 4px 4px 0">✕ 清除</span>`]:[])
+    .join("");
+  }
+  let secs=secsAll.filter(s=>!newsSel||s.name===newsSel);
+  nb.innerHTML=secs.map(s=>`<div style="margin-bottom:6px"><b style="font-size:11px;color:#64358a">${esc(s.name)}</b>${(s.items||[]).map(it=>`<div class="miniRow"><div class="miniIcon">📰</div><div>${it.url?`<a href="${esc(it.url)}" target="_blank" style="color:inherit;text-decoration:none"><b>${esc(it.title)}</b></a>`:`<b>${esc(it.title)}</b>`}</div></div>`).join("")}</div>`).join("")
+   ||(newsSel?`<div class="empty">「${esc(newsSel)}」今日暂无内容</div>`:'<div class="empty">暂无内容</div>');
+ }else{nb.innerHTML=`<div class="empty">今日尚未生成（每日 09:00 自动更新）</div>`;let nchips=document.getElementById("newsChips");if(nchips)nchips.innerHTML="";}
 }
 function renderLogi(){
  let cards=document.getElementById("logiBox")?document.getElementById("logiCards"):null,box=document.getElementById("logiBox"),st=document.getElementById("logiStatus"),chipsEl=document.getElementById("logiChips");
@@ -339,6 +349,7 @@ function closeModal(){document.getElementById("modalBg").classList.remove("show"
 document.addEventListener("click",e=>{let b=e.target.closest("[data-view]");if(b){setView(b.dataset.view);return}let g=e.target.closest("[data-goto]");if(g){if(g.dataset.ri!==undefined)curReport=Number(g.dataset.ri);setView(g.dataset.goto);return}let n=e.target.closest("[data-new]");if(n){setView(n.dataset.new);openModal()}});
 document.addEventListener("click",e=>{
  let ap=e.target.closest("[data-appr]");if(ap){apprSel=ap.dataset.appr||"";renderDigest();return}
+ let nc=e.target.closest("[data-newscat]");if(nc){newsSel=nc.dataset.newscat||"";renderDigest();return}
  let ls=e.target.closest("[data-logisec]");if(ls){logiSec=ls.dataset.logisec||"";renderLogi();return}
  let lc=e.target.closest("[data-logicountry]");if(lc){let v=lc.dataset.logicountry||"";logiCty=(logiCty===v?"":v);renderLogi()}
 });
