@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-19 10:01",
+ "fetchedAt": "2026-12-19 10:19",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -1024,7 +1024,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-19 10:01",
+  "generatedAt": "2026-12-19 10:19",
   "counts": {
    "type4": 13,
    "type1": 10,
@@ -1272,7 +1272,7 @@ window.WB_DATA={
  },
  "news": null,
  "logi": {
-  "fetchedAt": "2026-12-19 10:01",
+  "fetchedAt": "2026-12-19 10:19",
   "today": "2026-12-19",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
@@ -1316,12 +1316,12 @@ window.WB_DATA={
    {
     "country": "越南",
     "flag": "🇻🇳",
-    "date": "2026-12-18",
-    "time": "10:06",
+    "date": "2026-12-19",
+    "time": "10:17",
     "stats": {
      "transit": 3,
      "signed": 0,
-     "changed": 1,
+     "changed": 0,
      "manual": 1
     },
     "batches": [
@@ -1337,7 +1337,7 @@ window.WB_DATA={
       "id": "VNQP104",
       "boxes": "24箱",
       "mode": "🚛 陆运",
-      "status": "12.17 国际运输中"
+      "status": "12.18 国际运输中"
      },
      {
       "section": "transit",
@@ -1355,17 +1355,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/Ae1xbxO7RaMtQasyVhycmmR1nzc",
-    "messageId": "om_x100b7d7d1e2680a8de41de1b96558c1"
+    "messageId": "om_x100b7d6adaff7ca8dd06c9ea793b286"
    },
    {
     "country": "泰国",
     "flag": "🇹🇭",
-    "date": "2026-12-18",
-    "time": "10:07",
+    "date": "2026-12-19",
+    "time": "10:19",
     "stats": {
      "transit": 3,
      "signed": 70,
-     "changed": 1,
+     "changed": 0,
      "manual": 2
     },
     "batches": [
@@ -1406,7 +1406,7 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/PQqobPmaRabkXTsKjO2c1UU9nrh",
-    "messageId": "om_x100b7d7d18bf4cb4c423da1e808899f"
+    "messageId": "om_x100b7d6ad7195cacc11c9a21048d4e8"
    },
    {
     "country": "菲律宾",
@@ -1467,11 +1467,9 @@ window.WB_DATA={
    "text": "🔔 签收入库提醒 2026-12-17（4批）\n@崔国强@罗楚浩\n以下批次已签收，请及时做好仓库入库跟踪！\n\n@魏俊锋@林力健 ━━━ 泰国 ━━━\n📦 THP119 - 12.16 派送完成\n📦 THP123 - 12.16 派送完成\n\n@李泽彬 ━━━ 菲律宾 ━━━\n📦 PHLP079（2箱） - 12.17 到仓库\n📦 PHLP080（109箱） - 12.17 到仓库",
    "messageId": "om_x100b7d009e4f38b4c0ec479cc1fcd06"
   },
-  "updatedCount": 0,
+  "updatedCount": 2,
   "missing": [
    "马来西亚",
-   "越南",
-   "泰国",
    "菲律宾"
   ]
  },
