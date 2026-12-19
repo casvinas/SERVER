@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-18 17:28",
+ "fetchedAt": "2026-12-19 10:01",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -42,26 +42,7 @@ window.WB_DATA={
    "note": "当周下单 12.14-12.20 · 每周下单金额表"
   }
  ],
- "tasksToday": [
-  {
-   "summary": "每周确认一下俏贝丽的货品是否在其它仓库也有库存，手动调拨到俏贝丽仓",
-   "due": "2026-12-18",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=84720889-6a55-4c26-b57f-3d9407e03e5b"
-  },
-  {
-   "summary": "顺顺每周六检查领星当周上架库存",
-   "due": "2026-12-18",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=16b4cb3a-b46b-4c9b-90f7-9a643b73a238"
-  },
-  {
-   "summary": "部门AI进度汇报",
-   "due": "2026-12-18",
-   "dueTime": "22:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=dda4e0af-191c-4821-868e-7f5a9b6f0fee"
-  }
- ],
+ "tasksToday": [],
  "tasksSoon": [
   {
    "summary": "马来库存表每天更新在途库存",
@@ -140,80 +121,21 @@ window.WB_DATA={
    "due": "2026-12-21",
    "dueTime": "22:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=74d23715-711d-4c37-953c-4c1ed0f2a8fb"
+  },
+  {
+   "summary": "供应链-更新下单表一件代发sku",
+   "due": "2026-12-22",
+   "dueTime": "08:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=6e6105de-5b6c-4664-ad14-d63f7d76494d"
+  },
+  {
+   "summary": "每周同步俏贝丽-墨西哥下单/交货进展",
+   "due": "2026-12-22",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=45f49bec-5e61-4535-b6f2-972cd83d28d0"
   }
  ],
- "worklog": [
-  {
-   "seq": 1,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "备用金台账更新",
-   "done": ""
-  },
-  {
-   "seq": 2,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "巴西宠物/哈萨克正清报价",
-   "done": ""
-  },
-  {
-   "seq": 3,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "WB/MIMO-拓展更多的检查",
-   "done": ""
-  },
-  {
-   "seq": 4,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "哈萨克化毛膏鹰路正清-等待兽医证更改收件人",
-   "done": ""
-  },
-  {
-   "seq": 5,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "跟进马来正报报关单及合同文件",
-   "done": ""
-  },
-  {
-   "seq": 6,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "万国一件代发检查异常、充值及仓租情况",
-   "done": ""
-  },
-  {
-   "seq": 7,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "检查马来在途库存更新进电子表",
-   "done": ""
-  },
-  {
-   "seq": 8,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "新顺顺-轩翔余额检查",
-   "done": ""
-  },
-  {
-   "seq": 9,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "墨西哥俏贝丽揽收情况及费用",
-   "done": ""
-  },
-  {
-   "seq": 10,
-   "level": "重-紧",
-   "when": "本周内",
-   "content": "搭采购工作台-先列框架和流程",
-   "done": ""
-  }
- ],
+ "worklog": [],
  "planLast": [
   {
    "project": "哈萨克",
@@ -1102,7 +1024,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-18",
-  "generatedAt": "2026-12-18 17:27",
+  "generatedAt": "2026-12-19 10:01",
   "counts": {
    "type4": 13,
    "type1": 10,
@@ -1350,8 +1272,8 @@ window.WB_DATA={
  },
  "news": null,
  "logi": {
-  "fetchedAt": "2026-12-18 17:27",
-  "today": "2026-12-18",
+  "fetchedAt": "2026-12-19 10:01",
+  "today": "2026-12-19",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
    {
@@ -1545,8 +1467,13 @@ window.WB_DATA={
    "text": "🔔 签收入库提醒 2026-12-17（4批）\n@崔国强@罗楚浩\n以下批次已签收，请及时做好仓库入库跟踪！\n\n@魏俊锋@林力健 ━━━ 泰国 ━━━\n📦 THP119 - 12.16 派送完成\n📦 THP123 - 12.16 派送完成\n\n@李泽彬 ━━━ 菲律宾 ━━━\n📦 PHLP079（2箱） - 12.17 到仓库\n📦 PHLP080（109箱） - 12.17 到仓库",
    "messageId": "om_x100b7d009e4f38b4c0ec479cc1fcd06"
   },
-  "updatedCount": 4,
-  "missing": []
+  "updatedCount": 0,
+  "missing": [
+   "马来西亚",
+   "越南",
+   "泰国",
+   "菲律宾"
+  ]
  },
  "contracts": [
   {
