@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-19 11:01",
+ "fetchedAt": "2026-12-20 10:56",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -236,7 +236,7 @@ window.WB_DATA={
    "value": 190787,
    "ship": "2026-02-05",
    "eta": "2026-05-16",
-   "days": 216,
+   "days": 217,
    "unloaded": false,
    "note": "261130最新进度：已赔付，继续跟进清关情况"
   },
@@ -251,7 +251,7 @@ window.WB_DATA={
    "value": 6253.92,
    "ship": "2026-09-05",
    "eta": "2026-11-24",
-   "days": 24,
+   "days": 25,
    "unloaded": false,
    "note": "MM2608310026-预计当地时间12/11号派送"
   },
@@ -266,7 +266,7 @@ window.WB_DATA={
    "value": 78397.6,
    "ship": "2026-11-25",
    "eta": "2026-12-03",
-   "days": 15,
+   "days": 16,
    "unloaded": false,
    "note": ""
   },
@@ -281,22 +281,7 @@ window.WB_DATA={
    "value": 5361.8175,
    "ship": "2026-11-27",
    "eta": "2026-12-05",
-   "days": 13,
-   "unloaded": false,
-   "note": ""
-  },
-  {
-   "project": "泰国俏贝丽",
-   "batch": "THP117",
-   "country": "泰国",
-   "mode": "海运",
-   "logi": "飞越",
-   "boxes": 30,
-   "volume": 1.14,
-   "value": 6030,
-   "ship": "2026-11-18",
-   "eta": "2026-12-08",
-   "days": 10,
+   "days": 14,
    "unloaded": false,
    "note": ""
   },
@@ -311,7 +296,7 @@ window.WB_DATA={
    "value": 34133,
    "ship": "2026-12-03",
    "eta": "2026-12-11",
-   "days": 7,
+   "days": 8,
    "unloaded": false,
    "note": ""
   },
@@ -326,22 +311,7 @@ window.WB_DATA={
    "value": 3400,
    "ship": "2026-12-03",
    "eta": "2026-12-11",
-   "days": 7,
-   "unloaded": false,
-   "note": ""
-  },
-  {
-   "project": "菲律宾俏贝丽",
-   "batch": "PHLP079",
-   "country": "菲律宾",
-   "mode": "海运",
-   "logi": "顺兴达",
-   "boxes": 2,
-   "volume": 0.357,
-   "value": 2168,
-   "ship": "2026-11-20",
-   "eta": "2026-12-12",
-   "days": 6,
+   "days": 8,
    "unloaded": false,
    "note": ""
   },
@@ -356,7 +326,7 @@ window.WB_DATA={
    "value": 16025.496,
    "ship": "2026-09-24",
    "eta": "2026-12-13",
-   "days": 5,
+   "days": 6,
    "unloaded": false,
    "note": "MM2609170073-预计当地时间12/11号派送"
   },
@@ -371,7 +341,7 @@ window.WB_DATA={
    "value": 14782.4,
    "ship": "2026-12-07",
    "eta": "2026-12-15",
-   "days": 3,
+   "days": 4,
    "unloaded": false,
    "note": ""
   },
@@ -386,7 +356,7 @@ window.WB_DATA={
    "value": 12010.8,
    "ship": "2026-11-26",
    "eta": "2026-12-16",
-   "days": 2,
+   "days": 3,
    "unloaded": false,
    "note": ""
   },
@@ -401,7 +371,7 @@ window.WB_DATA={
    "value": 9045,
    "ship": "2026-11-27",
    "eta": "2026-12-17",
-   "days": 1,
+   "days": 2,
    "unloaded": false,
    "note": ""
   },
@@ -416,22 +386,7 @@ window.WB_DATA={
    "value": 5610.5,
    "ship": "2026-12-03",
    "eta": "2026-12-17",
-   "days": 1,
-   "unloaded": false,
-   "note": ""
-  },
-  {
-   "project": "菲律宾俏贝丽",
-   "batch": "PHLP080",
-   "country": "菲律宾",
-   "mode": "海运",
-   "logi": "顺兴达",
-   "boxes": 109,
-   "volume": 4.547,
-   "value": 32054.84,
-   "ship": "2026-11-26",
-   "eta": "2026-12-18",
-   "days": 0,
+   "days": 2,
    "unloaded": false,
    "note": ""
   },
@@ -446,7 +401,7 @@ window.WB_DATA={
    "value": 713,
    "ship": "2026-12-10",
    "eta": "2026-12-18",
-   "days": 0,
+   "days": 1,
    "unloaded": false,
    "note": ""
   },
@@ -466,26 +421,11 @@ window.WB_DATA={
    "note": "待调拨"
   },
   {
-   "project": "马来",
-   "batch": "P734",
-   "country": "马来",
-   "mode": "海运",
-   "logi": "鑫宏",
-   "boxes": 24,
-   "volume": null,
-   "value": 9534,
-   "ship": "未装柜",
-   "eta": "未装柜",
-   "days": null,
-   "unloaded": true,
-   "note": ""
-  },
-  {
    "project": "哈萨克",
    "batch": "B394",
    "country": "哈萨克",
    "mode": "汽运",
-   "logi": "汽运",
+   "logi": "2299",
    "boxes": 3,
    "volume": 0.2,
    "value": 3680,
@@ -554,9 +494,24 @@ window.WB_DATA={
    "days": null,
    "unloaded": true,
    "note": ""
+  },
+  {
+   "project": "哈萨克",
+   "batch": "B395",
+   "country": "哈萨克",
+   "mode": "汽运",
+   "logi": "2299",
+   "boxes": 6,
+   "volume": null,
+   "value": 2460,
+   "ship": "未装柜",
+   "eta": "未装柜",
+   "days": null,
+   "unloaded": true,
+   "note": ""
   }
  ],
- "reportGen": "2026-12-18 16:08",
+ "reportGen": "2026-12-19 15:50",
  "settle": [
   {
    "project": "墨西哥",
@@ -1349,15 +1304,15 @@ window.WB_DATA={
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-19 11:01",
-  "today": "2026-12-19",
+  "fetchedAt": "2026-12-20 10:56",
+  "today": "2026-12-20",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
    {
     "country": "马来西亚",
     "flag": "🇲🇾",
-    "date": "2026-12-19",
-    "time": "10:22",
+    "date": "2026-12-20",
+    "time": "10:09",
     "stats": {
      "transit": 3,
      "signed": 0,
@@ -1388,13 +1343,13 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/AYC6btPhsa1eIusXjg1c1nxLnRA",
-    "messageId": "om_x100b7d6aeb8e60a0c2114c48810439e"
+    "messageId": "om_x100b7d47c064f0a4dfa8419bde9bc36"
    },
    {
     "country": "越南",
     "flag": "🇻🇳",
-    "date": "2026-12-19",
-    "time": "10:17",
+    "date": "2026-12-20",
+    "time": "10:10",
     "stats": {
      "transit": 3,
      "signed": 0,
@@ -1432,17 +1387,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/Ae1xbxO7RaMtQasyVhycmmR1nzc",
-    "messageId": "om_x100b7d6adaff7ca8dd06c9ea793b286"
+    "messageId": "om_x100b7d47dfa1aca4dfa372e0a888434"
    },
    {
     "country": "泰国",
     "flag": "🇹🇭",
-    "date": "2026-12-19",
-    "time": "10:19",
+    "date": "2026-12-20",
+    "time": "10:11",
     "stats": {
      "transit": 3,
      "signed": 70,
-     "changed": 0,
+     "changed": 2,
      "manual": 2
     },
     "batches": [
@@ -1458,40 +1413,40 @@ window.WB_DATA={
       "id": "THP121",
       "boxes": "",
       "mode": "🚢 海运",
-      "status": "12.18 出口放行码头等待开船，由于大船塞港晚开，预计19号开船"
+      "status": "12.19 出口放行码头等待开船，预计19号晚上开船"
      },
      {
       "section": "transit",
       "id": "THP122",
       "boxes": "",
       "mode": "🚢 海运",
-      "status": "12.15 已装柜完成，去往码头出口报关，预计19号开船，24号到达目的港"
+      "status": "12.19 出口放行码头等待开船，由于大船晚靠，预计20号开船"
      },
      {
       "section": "manual",
       "id": "THP117",
       "boxes": "30箱",
       "mode": "🚢 海运　【飞越】",
-      "status": "12.14 清关中"
+      "status": "12.16 已到仓"
      },
      {
       "section": "manual",
       "id": "THP118",
       "boxes": "45箱",
       "mode": "🚢 海运　【飞越】",
-      "status": "12.14 清关中"
+      "status": "12.17 已到仓"
      }
     ],
     "table": "https://bytedance.feishu.cn/base/PQqobPmaRabkXTsKjO2c1UU9nrh",
-    "messageId": "om_x100b7d6ad7195cacc11c9a21048d4e8"
+    "messageId": "om_x100b7d47d81b24b4ddd2e2e2371114d"
    },
    {
     "country": "菲律宾",
     "flag": "🇵🇭",
-    "date": "2026-12-19",
-    "time": "10:19",
+    "date": "2026-12-20",
+    "time": "10:12",
     "stats": {
-     "transit": 3,
+     "transit": 4,
      "signed": 37,
      "changed": 2,
      "manual": null
@@ -1502,7 +1457,7 @@ window.WB_DATA={
       "id": "PHLP081",
       "boxes": "2箱",
       "mode": "🚢 海运",
-      "status": "12.18 MNL港口等靠岸"
+      "status": "12.19 清关中"
      },
      {
       "section": "transit",
@@ -1519,22 +1474,15 @@ window.WB_DATA={
       "status": "12.14 入库装柜"
      },
      {
-      "section": "signed",
-      "id": "PHLP079",
-      "boxes": "2箱",
+      "section": "transit",
+      "id": "PHLP085",
+      "boxes": "21箱",
       "mode": "🚢 海运",
-      "status": "12.17 到仓库"
-     },
-     {
-      "section": "signed",
-      "id": "PHLP080",
-      "boxes": "109箱",
-      "mode": "🚢 海运",
-      "status": "12.17 到仓库"
+      "status": "12.19 入库装柜"
      }
     ],
     "table": "https://bytedance.feishu.cn/base/LPCmbsIqra7iWnsqsy8c44O6nmy",
-    "messageId": "om_x100b7d6ad50b0ca0dddd96d97b02385"
+    "messageId": "om_x100b7d47d60bc8a0deed82cbd2c8f6e"
    }
   ],
   "reminder": {
