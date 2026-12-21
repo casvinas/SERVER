@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-21 09:36",
+ "fetchedAt": "2026-12-21 10:30",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -1223,27 +1223,27 @@ window.WB_DATA={
   "total": 21
  },
  "news": {
-  "date": "2026-12-19",
-  "generatedAt": "2026-12-19 10:24",
+  "date": "2026-12-21",
+  "generatedAt": "2026-12-21 09:49",
   "sections": [
    {
     "name": "AI 资讯",
     "items": [
      {
-      "title": "Meta 三连发 Muse 新模型：Muse Video 2 / Image 2 登顶 Arena 视频三大榜单，可生成30秒同步音视频",
-      "url": "https://news.aibase.cn/news/32959"
+      "title": "谷歌发布 Gemini Helium：评分追平 Claude Opus 5.5，成本约为对手三成，支持 100 万 token 上下文",
+      "url": "https://news.qq.com/rain/a/20261221A05W5X00"
      },
      {
-      "title": "AI 智能体迭代加速，产业重心转向应用价值挖掘（新华网）：MiniMax M4 上线超60家伙伴接入",
-      "url": "https://www.xinhuanet.com/tech/20261218/446009296e4a470285426298cd3e8056/c.html"
+      "title": "国金证券周报：OpenAI 发布电脑操控工具 Skydive、Seedance 2.6 与 Kling 4.5 Preview 上线",
+      "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/851107380275/index.phtml"
      },
      {
-      "title": "谷歌发布 Gemini Helium：100万token上下文，Intelligence Index 55分超 GPT-6.2 Sol",
-      "url": "https://www.huxiu.com/article/4914796.html"
+      "title": "Prime Intellect 开源 INTELLECT-4：284B MoE、13B 激活、100 万上下文",
+      "url": "https://aitopnews.wiki/zh-Hans/daily"
      },
      {
-      "title": "腾讯混元 Hy Image 3.5 发布：新增透明图、组图生成与 Agent 创作，已接入 WorkBuddy",
-      "url": "https://news.qq.com/rain/a/20261217A0EAFF00"
+      "title": "Anthropic 扩大 Claude 的 AI 研究安全防护，下一代 Opus 起阻止 LLM 预训练研究",
+      "url": "https://aitopnews.wiki/zh-Hans/daily"
      }
     ]
    },
@@ -1251,16 +1251,16 @@ window.WB_DATA={
     "name": "飞书多维表格技巧",
     "items": [
      {
-      "title": "云文档功能更新：多维表格上线 VALUE/POWER/ARRAYJOIN 等高频函数，移动端支持查看仪表盘",
-      "url": "https://www.larksuite.com/hc/zh-CN/articles/360048487834-%E5%8A%9F%E8%83%BD%E6%97%A5%E5%BF%97-%E4%BA%91%E6%96%87%E6%A1%A3%E5%8A%9F%E8%83%BD%E6%9B%B4%E6%96%B0"
+      "title": "多维表格支持 100 万行归档表：只读归档、可引用，释放当前表行数",
+      "url": "https://www.feishu.cn/hc/zh-CN/articles/899737788817-%B6%E0%CE%AC%B1%ED%B8%F1%D6%A7%B3%D6-100-%CD%F2%D0%D0%B9%E9%B5%B5%B1%ED"
      },
      {
-      "title": "多维表格填色功能：按条件给单元格/整行/整列填色，支持 AI 智能配色突出重点数据",
-      "url": "https://www.feishu.net/hc/zh-CN/articles/790479013597"
+      "title": "填色功能：按条件给单元格/整行/整列填色，支持 AI 智能配色突出重点数据",
+      "url": "https://www.feishu.cn/hc/zh-CN/articles/790479013597"
      },
      {
-      "title": "多维表格查询页面：不分享原表也能让他人按条件查询/回填（订单查询、库存查询场景）",
-      "url": "https://www.larkenterprise.com/hc/zh-CN/articles/401851310424"
+      "title": "零代码搭业务系统：多维表格应用模式的页面、组件与视图配置教程",
+      "url": "https://gofarlic.com/techArticleDetail?noticeId=436725"
      }
     ]
    },
@@ -1268,16 +1268,16 @@ window.WB_DATA={
     "name": "WorkBuddy",
     "items": [
      {
-      "title": "WorkBuddy 5.13.0 更新（2026-12-09）：新增临时对话、连接器推荐引导、高级用量策略、自定义智能体多模型配置",
+      "title": "WorkBuddy 5.13.0（2026-12-09）：临时对话、对话分支、自定义智能体多模型配置、高级用量策略",
       "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.0"
      },
      {
-      "title": "WorkBuddy 企业版 5.13.0：企业控制台新增资料库管理、灵感管理与数据综合看板，开放连接器管理 API",
-      "url": "https://cloud.tencent.com/document/product/1179/142274"
+      "title": "5.13.0 临时对话怎么用：主线不中断、支线另开一扇窗，共享工作区与产物",
+      "url": "http://workbuuddy.cn/news/workbuddy-temp-chat-20261211"
      },
      {
-      "title": "WorkBuddy 更新日志总览：Worktree 任务、3D 模型生成、自动化任务多日期周期等历史版本能力",
-      "url": "http://www.workbuddy.cn/docs/workbuddy/Changelog"
+      "title": "定时任务页面焕新：集中查看模板、配置与运行记录，失败更易定位（5.7.0）",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.7.0"
      }
     ]
    },
@@ -1285,31 +1285,31 @@ window.WB_DATA={
     "name": "跨境物流",
     "items": [
      {
-      "title": "空运运价被 AI 硬件推高三成：IATA 测算超八成 AI 硬件走空运，年底备货海空配比建议",
-      "url": "https://www.eservicesgroup.com.cn/news/188548.html"
+      "title": "12 月海运运价分化：远欧线 30 天涨约 32%、地中海涨 60%，美线回落",
+      "url": "https://baijiahao.baidu.com/s?id=1884898293325179963&wfr=spider&for=pc"
      },
      {
-      "title": "亚欧海运单柜半月涨七百多美元：上海-鹿特丹跳涨约15%，红海试探复航致欧洲港拥堵",
-      "url": "https://m.eservicesgroup.com.cn/news/188222"
+      "title": "中美空运价格一周上涨 28% 至 10.75 美元/公斤，创 2022 年 5 月以来新高",
+      "url": "http://m.article.sycost.cn/iugedu/2026-12-18_120127.shtml"
      },
      {
-      "title": "FBA 头程不走快递怎么发美国仓：海派/海卡/整柜 8 条海运渠道与时效拆解",
-      "url": "https://www.52by.com/article/247823"
+      "title": "2026 年末跨境物流附加费盘点：旺季附加费叠加，欧线运价重心上移，卖家如何控成本",
+      "url": "https://www.sfcservice.com/message-9952.html"
      }
     ]
    }
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-21 09:36",
+  "fetchedAt": "2026-12-21 10:30",
   "today": "2026-12-21",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
    {
     "country": "马来西亚",
     "flag": "🇲🇾",
-    "date": "2026-12-20",
-    "time": "10:09",
+    "date": "2026-12-21",
+    "time": "10:13",
     "stats": {
      "transit": 3,
      "signed": 0,
@@ -1340,17 +1340,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/AYC6btPhsa1eIusXjg1c1nxLnRA",
-    "messageId": "om_x100b7d47c064f0a4dfa8419bde9bc36"
+    "messageId": "om_x100b7dbcfa2bfcb0c426750ce07c95e"
    },
    {
     "country": "越南",
     "flag": "🇻🇳",
-    "date": "2026-12-20",
-    "time": "10:10",
+    "date": "2026-12-21",
+    "time": "10:13",
     "stats": {
      "transit": 3,
      "signed": 0,
-     "changed": 0,
+     "changed": 1,
      "manual": 1
     },
     "batches": [
@@ -1366,7 +1366,7 @@ window.WB_DATA={
       "id": "VNQP104",
       "boxes": "24箱",
       "mode": "🚛 陆运",
-      "status": "12.18 国际运输中"
+      "status": "12.03 已揽收"
      },
      {
       "section": "transit",
@@ -1384,17 +1384,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/Ae1xbxO7RaMtQasyVhycmmR1nzc",
-    "messageId": "om_x100b7d47dfa1aca4dfa372e0a888434"
+    "messageId": "om_x100b7dbcf89a80a0ddae28dd05c88e5"
    },
    {
     "country": "泰国",
     "flag": "🇹🇭",
-    "date": "2026-12-20",
-    "time": "10:11",
+    "date": "2026-12-21",
+    "time": "10:15",
     "stats": {
-     "transit": 3,
+     "transit": 5,
      "signed": 70,
-     "changed": 2,
+     "changed": 4,
      "manual": 2
     },
     "batches": [
@@ -1420,6 +1420,20 @@ window.WB_DATA={
       "status": "12.19 出口放行码头等待开船，由于大船晚靠，预计20号开船"
      },
      {
+      "section": "transit",
+      "id": "THP124",
+      "boxes": "",
+      "mode": "🚢 海运",
+      "status": "12.19 Package Picked Up 收到货物 件数：106"
+     },
+     {
+      "section": "transit",
+      "id": "THP125",
+      "boxes": "",
+      "mode": "🚢 海运",
+      "status": "12.20 Package Picked Up 收到货物 件数：20"
+     },
+     {
       "section": "manual",
       "id": "THP117",
       "boxes": "30箱",
@@ -1435,17 +1449,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/PQqobPmaRabkXTsKjO2c1UU9nrh",
-    "messageId": "om_x100b7d47d81b24b4ddd2e2e2371114d"
+    "messageId": "om_x100b7dbcf321cc88de720c33cc8ca36"
    },
    {
     "country": "菲律宾",
     "flag": "🇵🇭",
-    "date": "2026-12-20",
-    "time": "10:12",
+    "date": "2026-12-21",
+    "time": "10:16",
     "stats": {
      "transit": 4,
      "signed": 37,
-     "changed": 2,
+     "changed": 0,
      "manual": null
     },
     "batches": [
@@ -1479,7 +1493,7 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/LPCmbsIqra7iWnsqsy8c44O6nmy",
-    "messageId": "om_x100b7d47d60bc8a0deed82cbd2c8f6e"
+    "messageId": "om_x100b7dbc8ee890acdeeb736516c2bc6"
    }
   ],
   "reminder": {
@@ -1489,13 +1503,8 @@ window.WB_DATA={
    "text": "🔔 签收入库提醒 2026-12-17（4批）\n@崔国强@罗楚浩\n以下批次已签收，请及时做好仓库入库跟踪！\n\n@魏俊锋@林力健 ━━━ 泰国 ━━━\n📦 THP119 - 12.16 派送完成\n📦 THP123 - 12.16 派送完成\n\n@李泽彬 ━━━ 菲律宾 ━━━\n📦 PHLP079（2箱） - 12.17 到仓库\n📦 PHLP080（109箱） - 12.17 到仓库",
    "messageId": "om_x100b7d009e4f38b4c0ec479cc1fcd06"
   },
-  "updatedCount": 0,
-  "missing": [
-   "马来西亚",
-   "越南",
-   "泰国",
-   "菲律宾"
-  ]
+  "updatedCount": 4,
+  "missing": []
  },
  "contracts": [
   {
