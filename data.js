@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-21 09:29",
+ "fetchedAt": "2026-12-21 09:30",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -1084,7 +1084,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21 09:29",
+  "generatedAt": "2026-12-21 09:30",
   "counts": {
    "type4": 3,
    "type1": 9,
@@ -1301,7 +1301,7 @@ window.WB_DATA={
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-21 09:29",
+  "fetchedAt": "2026-12-21 09:30",
   "today": "2026-12-21",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
