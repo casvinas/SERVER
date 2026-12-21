@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-21 11:01",
+ "fetchedAt": "2026-12-21 16:46",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -44,70 +44,10 @@ window.WB_DATA={
  ],
  "tasksToday": [
   {
-   "summary": "马来库存表每天更新在途库存",
-   "due": "2026-12-21",
-   "dueTime": "12:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=a6465703-70d8-47fd-a7da-24f1d0ec3789"
-  },
-  {
-   "summary": "马来正清物流跟进",
-   "due": "2026-12-21",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=290c77f7-6399-4989-aba3-723c77e9c1ed"
-  },
-  {
-   "summary": "延误的物流每天跟进反馈",
-   "due": "2026-12-21",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=7b62f35a-3884-49d3-bd1a-66220536e7c7"
-  },
-  {
-   "summary": "每天早上检查万国一件代发群订单情况",
-   "due": "2026-12-21",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=cf72ce04-d911-41b1-baf7-1f231f7be618"
-  },
-  {
-   "summary": "每周各项目发货成本及问题汇总",
-   "due": "2026-12-21",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=b36ca268-fac2-4d68-a6ef-962404f3dccd"
-  },
-  {
-   "summary": "巴西下单计划下单",
-   "due": "2026-12-21",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=ce12f124-7e04-4793-83ee-596521dd07e3"
-  },
-  {
-   "summary": "巴西进出口跟进",
-   "due": "2026-12-21",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=e306fe1c-c9f6-46db-85da-01fcfaf1a10a"
-  },
-  {
-   "summary": "产品&采购部https://blcl2026.feishu.cn/sheets/Z0p9skwKLhnBLUt17iacACi6nbc?sheet=0lWkdC，https://blcl2026.feishu.cn/sheets/C8Kts8sQKhWjmVtIq4zcStPbnU2",
-   "due": "2026-12-21",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=03fdf2c6-8336-4770-9886-67f030ae6eee"
-  },
-  {
    "summary": "检查昨日供应商和物流商数据登记",
    "due": "2026-12-21",
    "dueTime": "18:30",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=c93bb64d-3e29-42bb-a06d-530b387742a9"
-  },
-  {
-   "summary": "每周物流进度汇总",
-   "due": "2026-12-21",
-   "dueTime": "19:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=ffdd8131-9565-4453-802b-e92ba4b5dc4e"
-  },
-  {
-   "summary": "出口退税项目跟进-附了总结文档，大家跟进情况可以更新到文档里面",
-   "due": "2026-12-21",
-   "dueTime": "21:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=e7b6d1f6-9ed2-4769-a8bf-faaf8139c1eb"
   }
  ],
  "tasksSoon": [
@@ -116,6 +56,30 @@ window.WB_DATA={
    "due": "2026-12-22",
    "dueTime": "08:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=6e6105de-5b6c-4664-ad14-d63f7d76494d"
+  },
+  {
+   "summary": "马来库存表每天更新在途库存",
+   "due": "2026-12-22",
+   "dueTime": "12:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=99ff13b4-2724-4101-8116-cb3226a13fb4"
+  },
+  {
+   "summary": "马来正清物流跟进",
+   "due": "2026-12-22",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=a7bce2ae-82da-4303-ad6c-7830827d9f99"
+  },
+  {
+   "summary": "延误的物流每天跟进反馈",
+   "due": "2026-12-22",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=6af5162f-fcd5-4027-9738-2b7a57594c16"
+  },
+  {
+   "summary": "每天早上检查万国一件代发群订单情况",
+   "due": "2026-12-22",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=8c4e701f-87fc-4a0a-8439-e701be0c5b24"
   },
   {
    "summary": "每周同步俏贝丽-墨西哥下单/交货进展",
@@ -128,12 +92,6 @@ window.WB_DATA={
    "due": "2026-12-22",
    "dueTime": "18:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=8842c70d-7972-430e-9f21-1a6af7098849"
-  },
-  {
-   "summary": "采购对接会",
-   "due": "2026-12-22",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=393c2350-52d9-4f5e-a47f-4073355eb980"
   },
   {
    "summary": "采购建议",
@@ -170,6 +128,12 @@ window.WB_DATA={
    "due": "2026-12-23",
    "dueTime": "18:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=59f1da77-3871-40b3-9482-a5677f15f239"
+  },
+  {
+   "summary": "出口退税项目跟进-附了总结文档，大家跟进情况可以更新到文档里面",
+   "due": "2026-12-23",
+   "dueTime": "21:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=94ed6a46-3688-42b0-8c3c-e5e5801cdda3"
   },
   {
    "summary": "完成上周五-本周四的下单检查",
@@ -219,28 +183,28 @@ window.WB_DATA={
    "level": "重-紧",
    "when": "每天早上",
    "content": "万国一件代发检查异常、充值及仓租情况",
-   "done": ""
+   "done": "完成"
   },
   {
    "seq": 7,
    "level": "重-紧",
    "when": "每天早上",
    "content": "检查马来在途库存更新进电子表",
-   "done": ""
+   "done": "完成"
   },
   {
    "seq": 8,
    "level": "重-紧",
    "when": "每天早上",
    "content": "新顺顺-轩翔余额检查",
-   "done": ""
+   "done": "完成"
   },
   {
    "seq": 9,
    "level": "重-紧",
    "when": "每天早上",
    "content": "墨西哥俏贝丽揽收情况及费用",
-   "done": ""
+   "done": "完成"
   },
   {
    "seq": 10,
@@ -254,49 +218,49 @@ window.WB_DATA={
    "level": "重-紧",
    "when": "每周一",
    "content": "上周工作汇总",
-   "done": ""
+   "done": "完成"
   },
   {
    "seq": 12,
    "level": "重-紧",
    "when": "每周一",
    "content": "每周一更新在途时间和数据-各项目",
-   "done": ""
+   "done": "完成"
   },
   {
    "seq": 13,
    "level": "重-紧",
    "when": "每周一",
    "content": "上周物流情况汇总",
-   "done": ""
+   "done": "完成"
   },
   {
    "seq": 14,
    "level": "重-紧",
    "when": "每周一",
    "content": "管理层会议",
-   "done": ""
+   "done": "完成"
   },
   {
    "seq": 15,
    "level": "重-紧",
    "when": "每周一",
    "content": "采购建议",
-   "done": ""
+   "done": "完成"
   },
   {
    "seq": 16,
    "level": "重-紧",
    "when": "每周一",
    "content": "俏贝丽采购对接会议",
-   "done": ""
+   "done": "完成"
   },
   {
    "seq": 17,
    "level": "重-紧",
    "when": "每周一",
    "content": "AI会议",
-   "done": ""
+   "done": "完成"
   }
  ],
  "planLast": [
@@ -1084,7 +1048,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21 11:01",
+  "generatedAt": "2026-12-21 16:46",
   "counts": {
    "type4": 3,
    "type1": 9,
@@ -1301,7 +1265,7 @@ window.WB_DATA={
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-21 11:01",
+  "fetchedAt": "2026-12-21 16:46",
   "today": "2026-12-21",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
@@ -1908,7 +1872,7 @@ window.WB_DATA={
    ],
    "cycle": "月结",
    "batches": "104",
-   "freight": "351342.34"
+   "freight": "352473.89"
   },
   {
    "short": "天帆",
@@ -2054,7 +2018,7 @@ window.WB_DATA={
     "墨西哥"
    ],
    "cycle": "到货结款后派送",
-   "batches": "21",
+   "batches": "22",
    "freight": "183733.15"
   },
   {
