@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-21 09:21",
+ "fetchedAt": "2026-12-21 09:29",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -92,12 +92,6 @@ window.WB_DATA={
    "url": "https://applink.feishu.cn/client/todo/detail?guid=03fdf2c6-8336-4770-9886-67f030ae6eee"
   },
   {
-   "summary": "俏贝丽下单采购发表",
-   "due": "2026-12-21",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=1d9abe22-6f85-4611-8f4a-53e15caa88b8"
-  },
-  {
    "summary": "检查昨日供应商和物流商数据登记",
    "due": "2026-12-21",
    "dueTime": "18:30",
@@ -114,12 +108,6 @@ window.WB_DATA={
    "due": "2026-12-21",
    "dueTime": "21:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=e7b6d1f6-9ed2-4769-a8bf-faaf8139c1eb"
-  },
-  {
-   "summary": "哈萨克正清物流跟进",
-   "due": "2026-12-21",
-   "dueTime": "22:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=74d23715-711d-4c37-953c-4c1ed0f2a8fb"
   }
  ],
  "tasksSoon": [
@@ -158,6 +146,12 @@ window.WB_DATA={
    "due": "2026-12-22",
    "dueTime": "18:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=dde382ed-a554-47ef-b80c-9cfc693e84c0"
+  },
+  {
+   "summary": "哈萨克正清物流跟进",
+   "due": "2026-12-22",
+   "dueTime": "22:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=2858bab3-0ab3-471a-940a-7a4546aaeba0"
   },
   {
    "summary": "俏贝丽墨西哥填写货品信息",
@@ -1090,7 +1084,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21 09:21",
+  "generatedAt": "2026-12-21 09:29",
   "counts": {
    "type4": 3,
    "type1": 9,
@@ -1307,7 +1301,7 @@ window.WB_DATA={
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-21 09:21",
+  "fetchedAt": "2026-12-21 09:29",
   "today": "2026-12-21",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
