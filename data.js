@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-21 10:30",
+ "fetchedAt": "2026-12-21 11:01",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -310,13 +310,13 @@ window.WB_DATA={
    "project": "墨西哥 (俏贝丽)",
    "amount": 323844.06,
    "date": "12-14",
-   "done": true
+   "done": false
   },
   {
    "project": "俏贝丽-泰国",
    "amount": 26144.94,
    "date": "12-14",
-   "done": false
+   "done": true
   },
   {
    "project": "俏贝丽-马来",
@@ -340,7 +340,7 @@ window.WB_DATA={
  "planThis": [],
  "planOpen": {
   "last": [
-   "俏贝丽-泰国"
+   "墨西哥 (俏贝丽)"
   ],
   "this": []
  },
@@ -1084,7 +1084,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-21",
-  "generatedAt": "2026-12-21 09:36",
+  "generatedAt": "2026-12-21 11:01",
   "counts": {
    "type4": 3,
    "type1": 9,
@@ -1301,7 +1301,7 @@ window.WB_DATA={
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-21 10:30",
+  "fetchedAt": "2026-12-21 11:01",
   "today": "2026-12-21",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
@@ -1955,8 +1955,8 @@ window.WB_DATA={
     "泰国"
    ],
    "cycle": "月结",
-   "batches": "73",
-   "freight": "177272.9"
+   "batches": "75",
+   "freight": "180242.9"
   },
   {
    "short": "飞越",
