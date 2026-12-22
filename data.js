@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-21 16:46",
+ "fetchedAt": "2026-12-22 10:30",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -43,14 +43,6 @@ window.WB_DATA={
   }
  ],
  "tasksToday": [
-  {
-   "summary": "检查昨日供应商和物流商数据登记",
-   "due": "2026-12-21",
-   "dueTime": "18:30",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=c93bb64d-3e29-42bb-a06d-530b387742a9"
-  }
- ],
- "tasksSoon": [
   {
    "summary": "供应链-更新下单表一件代发sku",
    "due": "2026-12-22",
@@ -110,7 +102,9 @@ window.WB_DATA={
    "due": "2026-12-22",
    "dueTime": "22:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=2858bab3-0ab3-471a-940a-7a4546aaeba0"
-  },
+  }
+ ],
+ "tasksSoon": [
   {
    "summary": "俏贝丽墨西哥填写货品信息",
    "due": "2026-12-23",
@@ -140,129 +134,69 @@ window.WB_DATA={
    "due": "2026-12-24",
    "dueTime": "18:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=bcd1c94f-08d5-4388-ac2e-eca44c6d2047"
+  },
+  {
+   "summary": "大家需要做年度的总结和新一年的年度计划；",
+   "due": "2026-12-25",
+   "dueTime": "08:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=d2b7ce09-db74-473b-bab3-cab228ddc9a7"
+  },
+  {
+   "summary": "应付账款跟进：应付账款到期前，向黄诗宾确认工地资金情况，同步各供应商欠款总额，确认支付安排（来自黄诗宾）",
+   "due": "2026-12-25",
+   "dueTime": "08:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=2be81ffb-422c-427b-af5a-24c9b5edf318"
+  },
+  {
+   "summary": "顺顺每周六检查领星当周上架库存",
+   "due": "2026-12-25",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=a5cee550-0e5a-406b-94f6-1448ac386c63"
+  },
+  {
+   "summary": "每周确认一下俏贝丽的货品是否在其它仓库也有库存，手动调拨到俏贝丽仓",
+   "due": "2026-12-25",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=b8ec5800-458a-4f94-b045-e1ac7cd9f8ef"
+  },
+  {
+   "summary": "哈萨克：超过7天未发货商品清单，已下单时长。",
+   "due": "2026-12-25",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=acee07c4-583e-45ad-be5a-022ef807ce31"
+  },
+  {
+   "summary": "巴西宠物产品物流询价 - 高优先级",
+   "due": "2026-12-25",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=bfe16d93-bad0-4fa7-8b5b-2c8b3fa083ab"
+  },
+  {
+   "summary": "更新顺顺产品库",
+   "due": "2026-12-25",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=5ed6008c-9376-4ae1-95cf-24f94fa790a9"
+  },
+  {
+   "summary": "每周检查祥晖、嘉影对账单",
+   "due": "2026-12-25",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=e38545e7-e9b5-41cf-a862-5560ef413c57"
+  },
+  {
+   "summary": "新顺顺-跟进在途货件",
+   "due": "2026-12-25",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=c3c4d4e3-d22a-485e-a897-2492cb121366"
+  },
+  {
+   "summary": "完成上周五到本周四的新顺顺对账",
+   "due": "2026-12-25",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=731c8386-f8be-42f3-9c5c-bad1034e0420"
   }
  ],
- "worklog": [
-  {
-   "seq": 1,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "备用金台账更新",
-   "done": ""
-  },
-  {
-   "seq": 2,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "巴西宠物/哈萨克正清报价",
-   "done": ""
-  },
-  {
-   "seq": 3,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "WB/MIMO-拓展更多的检查",
-   "done": ""
-  },
-  {
-   "seq": 4,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "哈萨克化毛膏鹰路正清-等待兽医证更改收件人",
-   "done": ""
-  },
-  {
-   "seq": 5,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "跟进马来正报报关单及合同文件",
-   "done": ""
-  },
-  {
-   "seq": 6,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "万国一件代发检查异常、充值及仓租情况",
-   "done": "完成"
-  },
-  {
-   "seq": 7,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "检查马来在途库存更新进电子表",
-   "done": "完成"
-  },
-  {
-   "seq": 8,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "新顺顺-轩翔余额检查",
-   "done": "完成"
-  },
-  {
-   "seq": 9,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "墨西哥俏贝丽揽收情况及费用",
-   "done": "完成"
-  },
-  {
-   "seq": 10,
-   "level": "重-紧",
-   "when": "今天内",
-   "content": "马来下单",
-   "done": ""
-  },
-  {
-   "seq": 11,
-   "level": "重-紧",
-   "when": "每周一",
-   "content": "上周工作汇总",
-   "done": "完成"
-  },
-  {
-   "seq": 12,
-   "level": "重-紧",
-   "when": "每周一",
-   "content": "每周一更新在途时间和数据-各项目",
-   "done": "完成"
-  },
-  {
-   "seq": 13,
-   "level": "重-紧",
-   "when": "每周一",
-   "content": "上周物流情况汇总",
-   "done": "完成"
-  },
-  {
-   "seq": 14,
-   "level": "重-紧",
-   "when": "每周一",
-   "content": "管理层会议",
-   "done": "完成"
-  },
-  {
-   "seq": 15,
-   "level": "重-紧",
-   "when": "每周一",
-   "content": "采购建议",
-   "done": "完成"
-  },
-  {
-   "seq": 16,
-   "level": "重-紧",
-   "when": "每周一",
-   "content": "俏贝丽采购对接会议",
-   "done": "完成"
-  },
-  {
-   "seq": 17,
-   "level": "重-紧",
-   "when": "每周一",
-   "content": "AI会议",
-   "done": "完成"
-  }
- ],
+ "worklog": [],
  "planLast": [
   {
    "project": "马来",
@@ -320,7 +254,7 @@ window.WB_DATA={
    "value": 190787,
    "ship": "2026-02-05",
    "eta": "2026-05-16",
-   "days": 218,
+   "days": 219,
    "unloaded": false,
    "note": "261130最新进度：已赔付，继续跟进清关情况"
   },
@@ -335,9 +269,9 @@ window.WB_DATA={
    "value": 6253.92,
    "ship": "2026-09-05",
    "eta": "2026-11-24",
-   "days": 26,
+   "days": 27,
    "unloaded": false,
-   "note": "MM2608310026-预计当地时间12/11号派送"
+   "note": "MM2608310026-仓库反馈收不了，重新约派送时间"
   },
   {
    "project": "哈萨克",
@@ -350,7 +284,7 @@ window.WB_DATA={
    "value": 34133,
    "ship": "2026-12-03",
    "eta": "2026-12-11",
-   "days": 9,
+   "days": 10,
    "unloaded": false,
    "note": ""
   },
@@ -365,7 +299,7 @@ window.WB_DATA={
    "value": 3400,
    "ship": "2026-12-03",
    "eta": "2026-12-11",
-   "days": 9,
+   "days": 10,
    "unloaded": false,
    "note": ""
   },
@@ -380,9 +314,9 @@ window.WB_DATA={
    "value": 16025.496,
    "ship": "2026-09-24",
    "eta": "2026-12-13",
-   "days": 7,
+   "days": 8,
    "unloaded": false,
-   "note": "MM2609170073-预计当地时间12/11号派送"
+   "note": "MM2609170073仓库反馈收不了，重新约派送时间"
   },
   {
    "project": "马来",
@@ -395,9 +329,9 @@ window.WB_DATA={
    "value": 12010.8,
    "ship": "2026-11-26",
    "eta": "2026-12-16",
-   "days": 4,
+   "days": 5,
    "unloaded": false,
-   "note": ""
+   "note": "12.19到港,船期延迟"
   },
   {
    "project": "泰国俏贝丽",
@@ -410,7 +344,7 @@ window.WB_DATA={
    "value": 9045,
    "ship": "2026-11-27",
    "eta": "2026-12-17",
-   "days": 3,
+   "days": 4,
    "unloaded": false,
    "note": ""
   },
@@ -425,9 +359,9 @@ window.WB_DATA={
    "value": 5610.5,
    "ship": "2026-12-03",
    "eta": "2026-12-17",
-   "days": 3,
+   "days": 4,
    "unloaded": false,
-   "note": ""
+   "note": "12.18被查验"
   },
   {
    "project": "哈萨克",
@@ -440,7 +374,7 @@ window.WB_DATA={
    "value": 713,
    "ship": "2026-12-10",
    "eta": "2026-12-18",
-   "days": 2,
+   "days": 3,
    "unloaded": false,
    "note": ""
   },
@@ -455,9 +389,9 @@ window.WB_DATA={
    "value": 12010.8,
    "ship": "2026-11-30",
    "eta": "2026-12-20",
-   "days": 0,
+   "days": 1,
    "unloaded": false,
-   "note": ""
+   "note": "约12.22"
   },
   {
    "project": "马来俏贝丽",
@@ -470,38 +404,23 @@ window.WB_DATA={
    "value": 4522.45,
    "ship": "2026-11-30",
    "eta": "2026-12-20",
+   "days": 1,
+   "unloaded": false,
+   "note": "12.15分拣"
+  },
+  {
+   "project": "菲律宾俏贝丽",
+   "batch": "PHLP081",
+   "country": "菲律宾",
+   "mode": "海运",
+   "logi": "顺兴达",
+   "boxes": 2,
+   "volume": 0.37,
+   "value": 2168,
+   "ship": "2026-11-29",
+   "eta": "2026-12-21",
    "days": 0,
    "unloaded": false,
-   "note": ""
-  },
-  {
-   "project": "墨西哥俏贝丽",
-   "batch": "M168",
-   "country": "墨西哥",
-   "mode": "海运双清包税",
-   "logi": "美墨",
-   "boxes": 16,
-   "volume": 1.236,
-   "value": 11030,
-   "ship": "未装柜",
-   "eta": "未装柜",
-   "days": null,
-   "unloaded": true,
-   "note": "待调拨"
-  },
-  {
-   "project": "哈萨克",
-   "batch": "B394",
-   "country": "哈萨克",
-   "mode": "汽运",
-   "logi": "2299",
-   "boxes": 3,
-   "volume": 0.2,
-   "value": 3680,
-   "ship": "未装柜",
-   "eta": "未装柜",
-   "days": null,
-   "unloaded": true,
    "note": ""
   },
   {
@@ -517,7 +436,7 @@ window.WB_DATA={
    "eta": "未装柜",
    "days": null,
    "unloaded": true,
-   "note": ""
+   "note": "待货品发物流仓"
   },
   {
    "project": "墨西哥俏贝丽",
@@ -532,7 +451,7 @@ window.WB_DATA={
    "eta": "未装柜",
    "days": null,
    "unloaded": true,
-   "note": ""
+   "note": "待货品发物流仓"
   },
   {
    "project": "墨西哥俏贝丽",
@@ -547,7 +466,7 @@ window.WB_DATA={
    "eta": "未装柜",
    "days": null,
    "unloaded": true,
-   "note": ""
+   "note": "待货品发物流仓"
   },
   {
    "project": "墨西哥俏贝丽",
@@ -562,25 +481,10 @@ window.WB_DATA={
    "eta": "未装柜",
    "days": null,
    "unloaded": true,
-   "note": ""
-  },
-  {
-   "project": "哈萨克",
-   "batch": "B395",
-   "country": "哈萨克",
-   "mode": "汽运",
-   "logi": "2299",
-   "boxes": 6,
-   "volume": null,
-   "value": 2460,
-   "ship": "未装柜",
-   "eta": "未装柜",
-   "days": null,
-   "unloaded": true,
-   "note": ""
+   "note": "待货品发物流仓"
   }
  ],
- "reportGen": "2026-12-20 16:00",
+ "reportGen": "2026-12-21 16:49",
  "settle": [
   {
    "project": "墨西哥",
@@ -1047,21 +951,15 @@ window.WB_DATA={
   }
  ],
  "approval": {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21 16:46",
+  "date": "2026-12-22",
+  "generatedAt": "2026-12-22 09:11",
   "counts": {
-   "type4": 3,
-   "type1": 9,
-   "type2": 9,
+   "type4": 2,
+   "type1": 6,
+   "type2": 5,
    "type3": 0
   },
   "items": [
-   {
-    "cat": "类型4 卡在审批中",
-    "title": "俏贝丽项目付款申请",
-    "meta": "📄 编号 202612110034　🕐 提交时间 2026-12-11 17:09 · 金额：13946；项目：俏贝丽（墨西哥） · 付款事由：墨西哥万国头程运费：M147 · 当前审批人：⚠️ 董芳",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D35745F26-4EA2-47A7-9D79-A54BFED76124"
-   },
    {
     "cat": "类型4 卡在审批中",
     "title": "柏灵项目资金调整申请",
@@ -1070,9 +968,9 @@ window.WB_DATA={
    },
    {
     "cat": "类型4 卡在审批中",
-    "title": "俏贝丽货物采购申请",
-    "meta": "📄 编号 202612180021　🕐 提交时间 2026-12-18 14:29 · 金额：323844.06；项目：俏贝丽（墨西哥） · 付款事由：— · 当前审批人：⚠️ 张丹枫、陈晓青、李彦锜",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D8B7DF5F9-970F-4ED7-854A-8F0FED28B4A5"
+    "title": "柏灵项目付款申请",
+    "meta": "📄 编号 202612210004　🕐 提交时间 2026-12-21 09:30 · 金额：855；项目：哈萨克斯坦 · 付款事由：261220-哈萨克发立德快递费 · 当前审批人：⚠️ 陈晓青、张丹枫",
+    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D01A11667-BE07-44BB-8EC0-9C9BE6AD3B08"
    },
    {
     "cat": "类型1 办理处理中",
@@ -1101,90 +999,48 @@ window.WB_DATA={
    {
     "cat": "类型1 办理处理中",
     "title": "柏灵项目付款申请",
-    "meta": "📄 编号 202612170028　🕐 办理进入时间 2026-12-18 10:03 · 金额：132.84；项目：哈萨克斯坦 · 付款事由：261217-哈萨克俏贝丽结款B393快递+包材： · 办理人：陈晓青",
+    "meta": "📄 编号 202612140003　🕐 办理进入时间 2026-12-18 10:03 · 金额：150656.16；项目：马来 · 付款事由：马来尔木萄结款：10月 · 办理人：陈晓青",
+    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D44CA1874-E7B8-4C72-9561-F91D0C0B8B43"
+   },
+   {
+    "cat": "类型1 办理处理中",
+    "title": "俏贝丽项目付款申请",
+    "meta": "📄 编号 202612110034　🕐 办理进入时间 2026-12-21 09:56 · 金额：13946；项目：俏贝丽（墨西哥） · 付款事由：墨西哥万国头程运费：M147 · 办理人：陈晓青、钟卓佳",
+    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D35745F26-4EA2-47A7-9D79-A54BFED76124"
+   },
+   {
+    "cat": "类型2 已办有附件",
+    "title": "柏灵项目付款申请",
+    "meta": "📄 编号 202612170028　🕐 完成时间 2026-12-21 16:53 · 金额：132.84；项目：哈萨克斯坦 · 付款事由：261217-哈萨克俏贝丽结款B393快递+包材：",
     "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3DC6D56EE6-FFA3-43B5-AC95-23F6037A422D"
    },
    {
-    "cat": "类型1 办理处理中",
+    "cat": "类型2 已办有附件",
     "title": "柏灵项目付款申请",
-    "meta": "📄 编号 202612170027　🕐 办理进入时间 2026-12-18 10:03 · 金额：713；项目：哈萨克斯坦 · 付款事由：261217-哈萨克俏贝丽结款B393： · 办理人：陈晓青",
+    "meta": "📄 编号 202612170027　🕐 完成时间 2026-12-21 16:52 · 金额：713；项目：哈萨克斯坦 · 付款事由：261217-哈萨克俏贝丽结款B393：",
     "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D3F85E873-879E-4F8A-B01B-602667E8C0B4"
    },
    {
-    "cat": "类型1 办理处理中",
+    "cat": "类型2 已办有附件",
     "title": "柏灵项目付款申请",
-    "meta": "📄 编号 202612170023　🕐 办理进入时间 2026-12-18 10:03 · 金额：92.61；项目：哈萨克斯坦 · 付款事由：261217-哈萨克俏贝丽11月一件代发货款： · 办理人：陈晓青",
+    "meta": "📄 编号 202612170023　🕐 完成时间 2026-12-21 16:52 · 金额：92.61；项目：哈萨克斯坦 · 付款事由：261217-哈萨克俏贝丽11月一件代发货款：",
     "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3DE17D8E58-C0D5-49ED-837A-1C9C80084E5A"
    },
    {
-    "cat": "类型1 办理处理中",
+    "cat": "类型2 已办有附件",
     "title": "柏灵项目付款申请",
-    "meta": "📄 编号 202612170024　🕐 办理进入时间 2026-12-18 10:03 · 金额：1891.95；项目：俄罗斯 · 付款事由：261217-俄罗斯俏贝丽11月一件代发货款： · 办理人：陈晓青",
+    "meta": "📄 编号 202612170024　🕐 完成时间 2026-12-21 16:52 · 金额：1891.95；项目：俄罗斯 · 付款事由：261217-俄罗斯俏贝丽11月一件代发货款：",
     "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D768C85D8-8D7A-4300-8064-D35DE1CFBE6C"
-   },
-   {
-    "cat": "类型1 办理处理中",
-    "title": "柏灵项目付款申请",
-    "meta": "📄 编号 202612140003　🕐 办理进入时间 2026-12-18 10:03 · 金额：150656.16；项目：马来 · 付款事由：马来尔木萄结款：10月 · 办理人：陈晓青",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D44CA1874-E7B8-4C72-9561-F91D0C0B8B43"
    },
    {
     "cat": "类型2 已办有附件",
     "title": "俏贝丽项目付款申请",
     "meta": "📄 编号 202612150003　🕐 完成时间 2026-12-19 09:56 · 金额：6657；项目：俏贝丽（墨西哥） · 付款事由：墨西哥美墨头程运费：M149",
     "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3DE83F96A2-B483-4621-B770-5921C092B7A7"
-   },
-   {
-    "cat": "类型2 已办有附件",
-    "title": "俏贝丽项目付款申请",
-    "meta": "📄 编号 202612170013　🕐 完成时间 2026-12-18 17:10 · 金额：558；项目：俏贝丽（东南亚） · 付款事由：261217-泰国俏贝丽采购-1688-THQ118：",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D149C7344-6937-4473-8F23-19420F3A13F4"
-   },
-   {
-    "cat": "类型2 已办有附件",
-    "title": "俏贝丽项目付款申请",
-    "meta": "📄 编号 202612150027　🕐 完成时间 2026-12-18 17:09 · 金额：16124.38；项目：俏贝丽（东南亚） · 付款事由：超时代泰国俏贝丽头程运费-THP100-TPHP109",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3DC7C11B1B-11C6-4729-A1F7-0332CADE3524"
-   },
-   {
-    "cat": "类型2 已办有附件",
-    "title": "俏贝丽项目付款申请",
-    "meta": "📄 编号 202612120021　🕐 完成时间 2026-12-18 17:09 · 金额：4928.8；项目：俏贝丽（东南亚） · 付款事由：鑫宏马来俏贝丽头程海运运费-PQ087/88/90/91：",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D0438C9F9-9FE8-459D-8405-37C8B1CB9EAB"
-   },
-   {
-    "cat": "类型2 已办有附件",
-    "title": "俏贝丽项目付款申请",
-    "meta": "📄 编号 202612100028　🕐 完成时间 2026-12-18 17:09 · 金额：2005.06；项目：俏贝丽（东南亚） · 付款事由：顺兴达菲律宾俏贝丽头程运费-PHLP076-PHLP078",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D4FD23576-090F-4BBA-8296-55271EF2D355"
-   },
-   {
-    "cat": "类型2 已办有附件",
-    "title": "俏贝丽项目付款申请",
-    "meta": "📄 编号 202612160005　🕐 完成时间 2026-12-18 17:08 · 金额：0.01；项目：俏贝丽（东南亚） · 付款事由：百世越南俏贝丽头程运费-11月",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D63D2B574-8F1D-41FA-92B6-4BFC602E2037"
-   },
-   {
-    "cat": "类型2 已办有附件",
-    "title": "柏灵项目付款申请",
-    "meta": "📄 编号 202612180001　🕐 完成时间 2026-12-18 10:53 · 金额：2479.91；项目：哈萨克斯坦 · 付款事由：261218-哈萨克立德头程运费-B392",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3DE375DF32-14BE-4358-81AF-72066CFB2F08"
-   },
-   {
-    "cat": "类型2 已办有附件",
-    "title": "柏灵项目付款申请",
-    "meta": "📄 编号 202612150016　🕐 完成时间 2026-12-18 10:29 · 金额：2737.6；项目：马来 · 付款事由：天帆马来头程运费-P725",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D5DF52362-6D34-49D2-9330-42D453C5EED0"
-   },
-   {
-    "cat": "类型2 已办有附件",
-    "title": "柏灵项目付款申请",
-    "meta": "📄 编号 202612120020　🕐 完成时间 2026-12-18 10:28 · 金额：21882.53；项目：马来 · 付款事由：鑫宏马来头程海运运费-P724/P726/P727/P728/P729：",
-    "link": "https://applink.feishu.cn/client/mini_program/open?appId=cli_9cb844403dbb9108&path=pages%2Fdetail%2Findex%3FinstanceId%3D073D0F29-9AB7-48BA-81E0-1B69DB267A31"
    }
   ],
   "sent": true,
-  "total": 21
+  "total": 13
  },
  "news": {
   "date": "2026-12-21",
@@ -1265,19 +1121,19 @@ window.WB_DATA={
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-21 16:46",
-  "today": "2026-12-21",
+  "fetchedAt": "2026-12-22 10:30",
+  "today": "2026-12-22",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
    {
     "country": "马来西亚",
     "flag": "🇲🇾",
-    "date": "2026-12-21",
-    "time": "10:13",
+    "date": "2026-12-22",
+    "time": "10:04",
     "stats": {
      "transit": 3,
      "signed": 0,
-     "changed": 0,
+     "changed": 1,
      "manual": null
     },
     "batches": [
@@ -1300,17 +1156,17 @@ window.WB_DATA={
       "id": "PQ093",
       "boxes": "45箱",
       "mode": "🚢 海运",
-      "status": "12.14 装柜完成 ,柜号XHMY1861柜"
+      "status": "12.29 预计到港 ,Malaysia,柜号XHMY1861柜"
      }
     ],
     "table": "https://bytedance.feishu.cn/base/AYC6btPhsa1eIusXjg1c1nxLnRA",
-    "messageId": "om_x100b7dbcfa2bfcb0c426750ce07c95e"
+    "messageId": "om_x100b7da9e55c6900dc41d08f009eea1"
    },
    {
     "country": "越南",
     "flag": "🇻🇳",
-    "date": "2026-12-21",
-    "time": "10:13",
+    "date": "2026-12-22",
+    "time": "10:05",
     "stats": {
      "transit": 3,
      "signed": 0,
@@ -1330,7 +1186,7 @@ window.WB_DATA={
       "id": "VNQP104",
       "boxes": "24箱",
       "mode": "🚛 陆运",
-      "status": "12.03 已揽收"
+      "status": "12.22 已装柜"
      },
      {
       "section": "transit",
@@ -1348,17 +1204,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/Ae1xbxO7RaMtQasyVhycmmR1nzc",
-    "messageId": "om_x100b7dbcf89a80a0ddae28dd05c88e5"
+    "messageId": "om_x100b7da9e20744b0c29b82efd83c1e6"
    },
    {
     "country": "泰国",
     "flag": "🇹🇭",
-    "date": "2026-12-21",
-    "time": "10:15",
+    "date": "2026-12-22",
+    "time": "10:06",
     "stats": {
      "transit": 5,
      "signed": 70,
-     "changed": 4,
+     "changed": 5,
      "manual": 2
     },
     "batches": [
@@ -1367,35 +1223,35 @@ window.WB_DATA={
       "id": "THP120",
       "boxes": "",
       "mode": "🚢 海运",
-      "status": "12.14 海运运输中，预计20号到达目的港"
+      "status": "12.20 20号已到达目的港，等待泰国清关中"
      },
      {
       "section": "transit",
       "id": "THP121",
       "boxes": "",
       "mode": "🚢 海运",
-      "status": "12.19 出口放行码头等待开船，预计19号晚上开船"
+      "status": "12.22 海运运输中，预26号到达目的港"
      },
      {
       "section": "transit",
       "id": "THP122",
       "boxes": "",
       "mode": "🚢 海运",
-      "status": "12.19 出口放行码头等待开船，由于大船晚靠，预计20号开船"
+      "status": "12.20 海运运输中，预计28号到达目的港"
      },
      {
       "section": "transit",
       "id": "THP124",
       "boxes": "",
       "mode": "🚢 海运",
-      "status": "12.19 Package Picked Up 收到货物 件数：106"
+      "status": "12.21 Out of Warehouse 出库出货"
      },
      {
       "section": "transit",
       "id": "THP125",
       "boxes": "",
       "mode": "🚢 海运",
-      "status": "12.20 Package Picked Up 收到货物 件数：20"
+      "status": "12.21 Out of Warehouse 出库出货"
      },
      {
       "section": "manual",
@@ -1413,13 +1269,13 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/PQqobPmaRabkXTsKjO2c1UU9nrh",
-    "messageId": "om_x100b7dbcf321cc88de720c33cc8ca36"
+    "messageId": "om_x100b7da9fdff78e0c2bf7ccc8b0510e"
    },
    {
     "country": "菲律宾",
     "flag": "🇵🇭",
-    "date": "2026-12-21",
-    "time": "10:16",
+    "date": "2026-12-22",
+    "time": "10:07",
     "stats": {
      "transit": 4,
      "signed": 37,
@@ -1457,7 +1313,7 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/LPCmbsIqra7iWnsqsy8c44O6nmy",
-    "messageId": "om_x100b7dbc8ee890acdeeb736516c2bc6"
+    "messageId": "om_x100b7da9fbfa14b8dd9c31076129c50"
    }
   ],
   "reminder": {
