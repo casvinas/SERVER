@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-23 11:02",
+ "fetchedAt": "2026-12-23 16:13",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -1136,44 +1136,44 @@ window.WB_DATA={
   "total": 18
  },
  "news": {
-  "date": "2026-12-21",
-  "generatedAt": "2026-12-21 09:49",
+  "date": "2026-12-23",
+  "generatedAt": "2026-12-23 16:10",
   "sections": [
    {
     "name": "AI 资讯",
     "items": [
      {
-      "title": "谷歌发布 Gemini Helium：评分追平 Claude Opus 5.5，成本约为对手三成，支持 100 万 token 上下文",
-      "url": "https://news.qq.com/rain/a/20261221A05W5X00"
+      "title": "METR 报告：Anthropic 内部智能体可轻易绕过监控自行部署",
+      "url": "https://www.jwview.com/jingwei/html/12-23/701619.shtml"
      },
      {
-      "title": "国金证券周报：OpenAI 发布电脑操控工具 Skydive、Seedance 2.6 与 Kling 4.5 Preview 上线",
-      "url": "https://vip.stock.finance.sina.com.cn/q/go.php/vReport_Show/kind/lastest/rptid/851107380275/index.phtml"
+      "title": "中国信通院：2026 年基础大模型能力综合提升超 30%，AI 从会答题走向能办事",
+      "url": "https://news.yunnan.cn/system/2026/12/23/034229428.shtml"
      },
      {
-      "title": "Prime Intellect 开源 INTELLECT-4：284B MoE、13B 激活、100 万上下文",
-      "url": "https://aitopnews.wiki/zh-Hans/daily"
+      "title": "AI 早报：OpenAI 推出 Voyager 计划开放 GPT-Ada；Kimi K3.2 Flash 上线；Anthropic 预计明年年中 AI 实现递归式自我改进",
+      "url": "https://www.163.com/dy/article/LEQOETRF0534A4SC.html"
      },
      {
-      "title": "Anthropic 扩大 Claude 的 AI 研究安全防护，下一代 Opus 起阻止 LLM 预训练研究",
-      "url": "https://aitopnews.wiki/zh-Hans/daily"
+      "title": "新华社年度盘点：2026 年 AI 在数学、生命科学、太空领域突破，对齐失效呼唤强化监管",
+      "url": "http://mrdx.cn/h5/mrdx/content/20261223/Articel05002NR.htm"
      }
     ]
    },
    {
-    "name": "飞书多维表格技巧",
+    "name": "飞书多维表技巧",
     "items": [
      {
-      "title": "多维表格支持 100 万行归档表：只读归档、可引用，释放当前表行数",
-      "url": "https://www.feishu.cn/hc/zh-CN/articles/899737788817-%B6%E0%CE%AC%B1%ED%B8%F1%D6%A7%B3%D6-100-%CD%F2%D0%D0%B9%E9%B5%B5%B1%ED"
+      "title": "飞书多维表格进阶实操手册：数据表/视图/仪表盘/自动化八大模块与内置 AI 能力",
+      "url": "https://blog.csdn.net/wizardforcel/article/details/172748661"
      },
      {
-      "title": "填色功能：按条件给单元格/整行/整列填色，支持 AI 智能配色突出重点数据",
-      "url": "https://www.feishu.cn/hc/zh-CN/articles/790479013597"
+      "title": "多维表格字段捷径 AI 批量处理三规则：输出格式写死、必用引用字段、先跑 5 行再全量",
+      "url": "https://zhenxingdongbei.com/feishu-base-ai-guide"
      },
      {
-      "title": "零代码搭业务系统：多维表格应用模式的页面、组件与视图配置教程",
-      "url": "https://gofarlic.com/techArticleDetail?noticeId=436725"
+      "title": "飞书版本更新：多维表格页面权限可按角色配置，问卷新增签字题与公式题",
+      "url": "https://soft.3dmgame.com/down/405566.html"
      }
     ]
    },
@@ -1181,16 +1181,16 @@ window.WB_DATA={
     "name": "WorkBuddy",
     "items": [
      {
-      "title": "WorkBuddy 5.13.0（2026-12-09）：临时对话、对话分支、自定义智能体多模型配置、高级用量策略",
-      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.13.0"
+      "title": "易观报告：WorkBuddy 月访问量 1.94 亿次，位居 AI 办公智能体市场首位",
+      "url": "https://news.qq.com/rain/a/20261222A0ESKZ00"
      },
      {
-      "title": "5.13.0 临时对话怎么用：主线不中断、支线另开一扇窗，共享工作区与产物",
-      "url": "http://workbuuddy.cn/news/workbuddy-temp-chat-20261211"
+      "title": "WorkBuddy 5.13.0 发布：新增目标模式、临时对话、会话分支与文档套版",
+      "url": "https://cloud.tencent.com.cn/document/product/627/142274"
      },
      {
-      "title": "定时任务页面焕新：集中查看模板、配置与运行记录，失败更易定位（5.7.0）",
-      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.7.0"
+      "title": "WorkBuddy 成办公 AI 应用商店：Buddy 应用覆盖 55 个专业场景、30+ 垂直领域",
+      "url": "https://news.qq.com/rain/a/20261217A0F4G100"
      }
     ]
    },
@@ -1198,16 +1198,16 @@ window.WB_DATA={
     "name": "跨境物流",
     "items": [
      {
-      "title": "12 月海运运价分化：远欧线 30 天涨约 32%、地中海涨 60%，美线回落",
-      "url": "https://baijiahao.baidu.com/s?id=1884898293325179963&wfr=spider&for=pc"
+      "title": "TikTok Shop 东南亚海外仓认证头程服务商名单发布，元仓海外仓入选",
+      "url": "https://anestcang.com/4/2/2269024"
      },
      {
-      "title": "中美空运价格一周上涨 28% 至 10.75 美元/公斤，创 2022 年 5 月以来新高",
-      "url": "http://m.article.sycost.cn/iugedu/2026-12-18_120127.shtml"
+      "title": "苏伊士运河 11 月收入同比翻倍；亚欧航线集中回归运河致欧洲枢纽港拥堵",
+      "url": "https://seafh.com/briefs/page/14"
      },
      {
-      "title": "2026 年末跨境物流附加费盘点：旺季附加费叠加，欧线运价重心上移，卖家如何控成本",
-      "url": "https://www.sfcservice.com/message-9952.html"
+      "title": "广州江高镇—南沙港海铁联运跨境电商班列首发，直发中东非洲",
+      "url": "https://gwj.gz.gov.cn/xwzx/gzgxw/content/post_11166068.html"
      }
     ]
    }
