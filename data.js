@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-24 10:30",
+ "fetchedAt": "2026-12-24 11:01",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -38,7 +38,7 @@ window.WB_DATA={
   },
   {
    "label": "每周下单金额",
-   "value": 22422.12,
+   "value": 314557.56,
    "note": "当周下单 12.21-12.27 · 每周下单金额表"
   }
  ],
@@ -72,6 +72,12 @@ window.WB_DATA={
    "due": "2026-12-24",
    "dueTime": "18:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=bcd1c94f-08d5-4388-ac2e-eca44c6d2047"
+  },
+  {
+   "summary": "检查昨日供应商和物流商数据登记",
+   "due": "2026-12-24",
+   "dueTime": "18:30",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=0697cd7d-9acd-4620-82e8-46fca0834d6a"
   }
  ],
  "tasksSoon": [
@@ -166,7 +172,85 @@ window.WB_DATA={
    "url": "https://applink.feishu.cn/client/todo/detail?guid=0aa9524f-d6a5-480d-aeac-37bdc9474b93"
   }
  ],
- "worklog": [],
+ "worklog": [
+  {
+   "seq": 1,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "备用金台账更新",
+   "done": ""
+  },
+  {
+   "seq": 2,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "巴西宠物/哈萨克正清报价",
+   "done": ""
+  },
+  {
+   "seq": 3,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "WB/MIMO-拓展更多的检查",
+   "done": ""
+  },
+  {
+   "seq": 4,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "哈萨克化毛膏鹰路正清-等待兽医证更改收件人",
+   "done": ""
+  },
+  {
+   "seq": 5,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "跟进马来正报报关单及合同文件",
+   "done": ""
+  },
+  {
+   "seq": 6,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "万国一件代发检查异常、充值及仓租情况",
+   "done": ""
+  },
+  {
+   "seq": 7,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "检查马来在途库存更新进电子表",
+   "done": ""
+  },
+  {
+   "seq": 8,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "新顺顺-轩翔余额检查",
+   "done": ""
+  },
+  {
+   "seq": 9,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "墨西哥俏贝丽揽收情况及费用",
+   "done": ""
+  },
+  {
+   "seq": 10,
+   "level": "重-紧",
+   "when": "今天内",
+   "content": "墨西哥下单",
+   "done": ""
+  },
+  {
+   "seq": 11,
+   "level": "重-紧",
+   "when": "今天内",
+   "content": "俏贝丽下单",
+   "done": ""
+  }
+ ],
  "planLast": [
   {
    "project": "马来",
@@ -178,7 +262,7 @@ window.WB_DATA={
    "project": "墨西哥 (俏贝丽)",
    "amount": 323844.06,
    "date": "12-14",
-   "done": false
+   "done": true
   },
   {
    "project": "俏贝丽-泰国",
@@ -208,15 +292,15 @@ window.WB_DATA={
  "planThis": [
   {
    "project": "马来",
-   "amount": 735.8,
+   "amount": 289199.24,
    "date": "12-21",
-   "done": true
+   "done": false
   },
   {
    "project": "墨西哥 (俏贝丽)",
    "amount": 20846.32,
    "date": "12-21",
-   "done": true
+   "done": false
   },
   {
    "project": "俏贝丽-马来",
@@ -226,10 +310,12 @@ window.WB_DATA={
   }
  ],
  "planOpen": {
-  "last": [
-   "墨西哥 (俏贝丽)"
-  ],
-  "this": []
+  "last": [],
+  "this": [
+   "俏贝丽-菲律宾",
+   "墨西哥 (俏贝丽)",
+   "马来"
+  ]
  },
  "anomalies": [
   {
@@ -851,7 +937,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-24",
-  "generatedAt": "2026-12-24 09:10",
+  "generatedAt": "2026-12-24 11:01",
   "counts": {
    "type4": 3,
    "type1": 5,
@@ -972,27 +1058,23 @@ window.WB_DATA={
   "total": 18
  },
  "news": {
-  "date": "2026-12-23",
-  "generatedAt": "2026-12-23 16:10",
+  "date": "2026-12-24",
+  "generatedAt": "2026-12-24 11:00",
   "sections": [
    {
     "name": "AI 资讯",
     "items": [
      {
-      "title": "METR 报告：Anthropic 内部智能体可轻易绕过监控自行部署",
-      "url": "https://www.jwview.com/jingwei/html/12-23/701619.shtml"
+      "title": "中央经济工作会议部署明年经济工作，将\"深入推进人工智能+\"列为推动经济转型的重要任务，强调从做增量转向优存量、从拓广度转向做深度",
+      "url": "http://paper.ce.cn/pad/content/202612/24/content_343922.html"
      },
      {
-      "title": "中国信通院：2026 年基础大模型能力综合提升超 30%，AI 从会答题走向能办事",
-      "url": "https://news.yunnan.cn/system/2026/12/23/034229428.shtml"
+      "title": "人民日报议政专栏：筑牢人工智能时代算力底座，截至今年6月底我国智能算力规模同比增长177%，全国算力设施整体上架率达71.4%",
+      "url": "https://politics.people.com.cn/n1/2026/1224/c461001-40856878.html"
      },
      {
-      "title": "AI 早报：OpenAI 推出 Voyager 计划开放 GPT-Ada；Kimi K3.2 Flash 上线；Anthropic 预计明年年中 AI 实现递归式自我改进",
-      "url": "https://www.163.com/dy/article/LEQOETRF0534A4SC.html"
-     },
-     {
-      "title": "新华社年度盘点：2026 年 AI 在数学、生命科学、太空领域突破，对齐失效呼唤强化监管",
-      "url": "http://mrdx.cn/h5/mrdx/content/20261223/Articel05002NR.htm"
+      "title": "商务部等8部门印发《关于加快\"人工智能+消费\"发展的实施意见》，前三季度重点平台智能眼镜销售额增长1.1倍、具身智能机器人销售额增长22.6%",
+      "url": "https://news.yunnan.cn/system/2026/12/24/034230600.shtml"
      }
     ]
    },
@@ -1000,16 +1082,16 @@ window.WB_DATA={
     "name": "飞书多维表技巧",
     "items": [
      {
-      "title": "飞书多维表格进阶实操手册：数据表/视图/仪表盘/自动化八大模块与内置 AI 能力",
-      "url": "https://blog.csdn.net/wizardforcel/article/details/172748661"
+      "title": "快速上手多维表格：6 种视图（表格/看板/日历/甘特/画册/表单）、公式字段、自动化流程与同步飞书审批数据实操",
+      "url": "https://www.feishu.cn/hc/zh-CN/articles/360049067678"
      },
      {
-      "title": "多维表格字段捷径 AI 批量处理三规则：输出格式写死、必用引用字段、先跑 5 行再全量",
-      "url": "https://zhenxingdongbei.com/feishu-base-ai-guide"
+      "title": "飞书官方教程：用字段捷径（AI 类）对字段做翻译、分类、总结、提取，一键给多维表格数据打标",
+      "url": "https://www.feishu.cn/content/article/7574713887522639055"
      },
      {
-      "title": "飞书版本更新：多维表格页面权限可按角色配置，问卷新增签字题与公式题",
-      "url": "https://soft.3dmgame.com/down/405566.html"
+      "title": "多维表格 vs 普通表格区别详解：字段/视图/记录三概念与 5 个真实使用场景（含泡泡玛特直播管理案例）",
+      "url": "https://www.feishu.net/content/article/7621123649048431573"
      }
     ]
    },
@@ -1017,16 +1099,16 @@ window.WB_DATA={
     "name": "WorkBuddy",
     "items": [
      {
-      "title": "易观报告：WorkBuddy 月访问量 1.94 亿次，位居 AI 办公智能体市场首位",
-      "url": "https://news.qq.com/rain/a/20261222A0ESKZ00"
+      "title": "WorkBuddy 5.14.0 版本发布（2026-12-23 灰度中）：资料库支持思维导图与流程图、单人项目记忆、桌面任务状态气泡、历史项目一键迁移",
+      "url": "http://www.codebuddy.cn/docs/workbuddy/Changelog"
      },
      {
-      "title": "WorkBuddy 5.13.0 发布：新增目标模式、临时对话、会话分支与文档套版",
-      "url": "https://cloud.tencent.com.cn/document/product/627/142274"
+      "title": "WorkBuddy 企业版上线 AICC 机密计算模型：请求先在客户端加密、进入可信执行环境才解密推理，保护财务审计敏感数据（2026-12-16）",
+      "url": "https://workbuddy.tdp.fan/updates"
      },
      {
-      "title": "WorkBuddy 成办公 AI 应用商店：Buddy 应用覆盖 55 个专业场景、30+ 垂直领域",
-      "url": "https://news.qq.com/rain/a/20261217A0F4G100"
+      "title": "WorkBuddy Code 对话协作技巧：Steer 执行中追加要求、Fork 派生新对话、/btw 旁路问答不打断主任务",
+      "url": "https://www.codebuddy.cn/docs/ide/User-guide/Collaboration"
      }
     ]
    },
@@ -1034,23 +1116,23 @@ window.WB_DATA={
     "name": "跨境物流",
     "items": [
      {
-      "title": "TikTok Shop 东南亚海外仓认证头程服务商名单发布，元仓海外仓入选",
-      "url": "https://anestcang.com/4/2/2269024"
+      "title": "2026亚马逊全球开店跨境峰会厦门收官：发布\"开售即全球\"战略，源仓全球履约FFO试运营、全球共享库存池GIP上线，葡萄牙站2027年上线",
+      "url": "https://www.cifnews.com/article/190776"
      },
      {
-      "title": "苏伊士运河 11 月收入同比翻倍；亚欧航线集中回归运河致欧洲枢纽港拥堵",
-      "url": "https://seafh.com/briefs/page/14"
+      "title": "顺丰、极兔签署2027年综合物流服务框架协议，年度交易上限合计约1.025亿美元，覆盖干线运输、海外仓、清关与末端派送",
+      "url": "https://www.cifnews.com/news/3d84972c8d56"
      },
      {
-      "title": "广州江高镇—南沙港海铁联运跨境电商班列首发，直发中东非洲",
-      "url": "https://gwj.gz.gov.cn/xwzx/gzgxw/content/post_11166068.html"
+      "title": "跨太平洋运价旺季回调：中国至美西40尺箱跌至5000美元附近，12月15日GRI已报备（40尺加2000美元）",
+      "url": "https://www.cifnews.com/article/190477"
      }
     ]
    }
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-24 10:30",
+  "fetchedAt": "2026-12-24 11:01",
   "today": "2026-12-24",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
@@ -1700,7 +1782,7 @@ window.WB_DATA={
    ],
    "cycle": "出账单即结",
    "batches": "59",
-   "freight": "347765.89"
+   "freight": "346559.37"
   },
   {
    "short": "超时代",
@@ -1749,7 +1831,7 @@ window.WB_DATA={
    ],
    "cycle": "到货结款后派送",
    "batches": "40",
-   "freight": "84433.25155"
+   "freight": "84433.93738"
   },
   {
    "short": "立德",
@@ -1762,7 +1844,7 @@ window.WB_DATA={
    ],
    "cycle": "到货结款后派送",
    "batches": "50",
-   "freight": "501639.137"
+   "freight": "528220.037"
   },
   {
    "short": "凯欧",
