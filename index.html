@@ -70,6 +70,14 @@
 .aqSug:hover{background:#efe6f9}
 .aqWbText{font-size:12.5px;line-height:1.9;color:#3d3347;margin-top:8px;word-break:break-all}
 .aqDisclaimer{font-size:11px;color:#a99eb1;margin-top:8px;border-top:1px dashed #e6dcf0;padding-top:7px;line-height:1.7}
+.aqMonthWrap{margin-top:9px;border:1px solid #eadcf6;border-radius:9px;background:#fdfcff;overflow:auto}
+.aqMonthWrap .cap{font-size:11.5px;color:#6b4e8a;background:#f6f0fb;padding:6px 11px;font-weight:bold;letter-spacing:.5px}
+.aqMonthWrap table{width:100%;border-collapse:collapse;font-size:12.5px}
+.aqMonthWrap th,.aqMonthWrap td{padding:6px 11px;border-bottom:1px solid #f3ecfa;text-align:right;white-space:nowrap}
+.aqMonthWrap th:first-child,.aqMonthWrap td:first-child{text-align:left}
+.aqMonthWrap thead th{background:#faf6fd;color:#8a6fa8;font-size:11.5px}
+.aqMonthWrap tbody tr:last-child td{border-bottom:0}
+.aqMonthWrap tr.total td{background:#f6f0fb;font-weight:bold;color:#54376e}
 @media(max-width:540px){.aqFab{right:12px;bottom:12px;padding:10px 14px;font-size:12px}.aqPanel{right:6px;left:6px;bottom:64px;width:auto;max-height:76vh}.aqInputRow{flex-wrap:wrap}.aqInputRow input{flex:1 1 100%}}
 </style></head>
 <body><div class="app">
@@ -513,7 +521,18 @@ function render(d){
     (d.truncated?("（仅展示前 "+lastRows.length+" 条，可用条件缩小范围）"):"")+
     '</span><span><button class="aqBtn" id="aqExport" style="padding:5px 10px;font-size:12px">⬇ 导出 CSV（Excel 可开）</button></span></div>';
   var table='<div class="aqTable"><table><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table></div>';
-  result.innerHTML=badges+summary+table;
+  var monthHtml="";
+  if(d.monthly&&d.monthly.length){
+    var mq=0,ma=0,mn=0;
+    var mrows=d.monthly.map(function(g){
+      mq+=g.qty;ma+=g.amt;mn+=g.n;
+      return"<tr><td>"+hx(g.month)+"</td><td>"+g.n+"</td><td>"+qtyf(g.qty)+"</td><td>"+money(g.amt)+"</td></tr>";
+    }).join("");
+    mrows+="<tr class='total'><td>合计</td><td>"+mn+"</td><td>"+qtyf(Math.round(mq*100)/100)+"</td><td>"+money(Math.round(ma*100)/100)+"</td></tr>";
+    monthHtml='<div class="aqMonthWrap"><div class="cap">📅 月度统计（按月汇总 · 共 '+d.monthly.length+' 个月）</div>'+
+      '<table><thead><tr><th>月份</th><th>记录数</th><th>数量</th><th>金额（元）</th></tr></thead><tbody>'+mrows+'</tbody></table></div>';
+  }
+  result.innerHTML=badges+summary+monthHtml+table;
 }
 function wbText(s){
   return hx(s)
