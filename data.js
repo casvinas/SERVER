@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-25 10:30",
+ "fetchedAt": "2026-12-25 11:02",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -38,7 +38,7 @@ window.WB_DATA={
   },
   {
    "label": "每周下单金额",
-   "value": 314557.56,
+   "value": 988014.54,
    "note": "当周下单 12.21-12.27 · 每周下单金额表"
   }
  ],
@@ -50,22 +50,16 @@ window.WB_DATA={
    "url": "https://applink.feishu.cn/client/todo/detail?guid=d2b7ce09-db74-473b-bab3-cab228ddc9a7"
   },
   {
-   "summary": "应付账款跟进：应付账款到期前，向黄诗宾确认工地资金情况，同步各供应商欠款总额，确认支付安排（来自黄诗宾）",
-   "due": "2026-12-25",
-   "dueTime": "08:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=2be81ffb-422c-427b-af5a-24c9b5edf318"
-  },
-  {
-   "summary": "顺顺每周六检查领星当周上架库存",
+   "summary": "马来正清物流跟进",
    "due": "2026-12-25",
    "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=a5cee550-0e5a-406b-94f6-1448ac386c63"
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=57eb05d0-ac48-49eb-b631-065f5ef8be13"
   },
   {
-   "summary": "每周确认一下俏贝丽的货品是否在其它仓库也有库存，手动调拨到俏贝丽仓",
+   "summary": "延误的物流每天跟进反馈",
    "due": "2026-12-25",
    "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=b8ec5800-458a-4f94-b045-e1ac7cd9f8ef"
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=b1e2ebb2-0e50-47ce-8f72-61c72bdc8bf9"
   },
   {
    "summary": "哈萨克：超过7天未发货商品清单，已下单时长。",
@@ -74,76 +68,10 @@ window.WB_DATA={
    "url": "https://applink.feishu.cn/client/todo/detail?guid=acee07c4-583e-45ad-be5a-022ef807ce31"
   },
   {
-   "summary": "巴西宠物产品物流询价 - 高优先级",
+   "summary": "检查昨日供应商和物流商数据登记",
    "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=bfe16d93-bad0-4fa7-8b5b-2c8b3fa083ab"
-  },
-  {
-   "summary": "更新顺顺产品库",
-   "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=5ed6008c-9376-4ae1-95cf-24f94fa790a9"
-  },
-  {
-   "summary": "每周检查祥晖、嘉影对账单",
-   "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=e38545e7-e9b5-41cf-a862-5560ef413c57"
-  },
-  {
-   "summary": "新顺顺-跟进在途货件",
-   "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=c3c4d4e3-d22a-485e-a897-2492cb121366"
-  },
-  {
-   "summary": "完成上周五到本周四的新顺顺对账",
-   "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=731c8386-f8be-42f3-9c5c-bad1034e0420"
-  },
-  {
-   "summary": "墨西哥采购下单计划落实下单情况",
-   "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=dfbcc1e0-081d-46d5-a38c-f66faf1fcf29"
-  },
-  {
-   "summary": "确认预算",
-   "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=49d0d160-511e-4153-8cf7-c1c6c0fc75d6"
-  },
-  {
-   "summary": "马来下单采购",
-   "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=169de0ab-2efc-400d-970b-5176e576aa09"
-  },
-  {
-   "summary": "俏贝丽墨西哥下单采购",
-   "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=8865838b-25c9-46c4-9b88-4eda48043394"
-  },
-  {
-   "summary": "马越泰菲 备货表下单",
-   "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=0aa9524f-d6a5-480d-aeac-37bdc9474b93"
-  },
-  {
-   "summary": "马越泰菲 备货表下单",
-   "due": "2026-12-25",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=884acb24-3cfb-4374-8f3c-64b6ccaaddd8"
-  },
-  {
-   "summary": "出口退税项目跟进-附了总结文档，大家跟进情况可以更新到文档里面",
-   "due": "2026-12-25",
-   "dueTime": "21:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=acffc73e-3c5c-4f5a-b749-ae2e990c2de2"
+   "dueTime": "18:30",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=9cf269e2-0e26-42b8-aa3e-978f09028c6c"
   },
   {
    "summary": "哈萨克正清物流跟进",
@@ -166,6 +94,24 @@ window.WB_DATA={
  ],
  "tasksSoon": [
   {
+   "summary": "出口退税项目跟进-附了总结文档，大家跟进情况可以更新到文档里面",
+   "due": "2026-12-27",
+   "dueTime": "21:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=d2835bda-9e90-4c63-9343-cf1b42b638d2"
+  },
+  {
+   "summary": "马来库存表每天更新在途库存",
+   "due": "2026-12-28",
+   "dueTime": "12:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=03bef1fc-4e3c-4563-865e-23abfde240d7"
+  },
+  {
+   "summary": "每天早上检查万国一件代发群订单情况",
+   "due": "2026-12-28",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=bdc8674a-efa8-495f-a8b7-bb693389c95e"
+  },
+  {
    "summary": "每周各项目发货成本及问题汇总",
    "due": "2026-12-28",
    "dueTime": "18:00",
@@ -184,19 +130,77 @@ window.WB_DATA={
    "url": "https://applink.feishu.cn/client/todo/detail?guid=20109b61-7166-45ab-bfe7-e2ffeb3172b2"
   },
   {
-   "summary": "巴西进出口跟进",
-   "due": "2026-12-28",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=fdefcad3-b76a-4739-834f-ea5fb394e3b7"
-  },
-  {
    "summary": "每周物流进度汇总",
    "due": "2026-12-28",
    "dueTime": "19:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=d1f59641-eed6-4845-afd9-cc465e2cc662"
   }
  ],
- "worklog": [],
+ "worklog": [
+  {
+   "seq": 1,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "备用金台账更新",
+   "done": ""
+  },
+  {
+   "seq": 2,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "巴西宠物/哈萨克正清报价",
+   "done": ""
+  },
+  {
+   "seq": 3,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "WB/MIMO-拓展更多的检查",
+   "done": ""
+  },
+  {
+   "seq": 4,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "哈萨克化毛膏鹰路正清-等待兽医证更改收件人",
+   "done": ""
+  },
+  {
+   "seq": 5,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "跟进马来正报报关单及合同文件",
+   "done": ""
+  },
+  {
+   "seq": 6,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "万国一件代发检查异常、充值及仓租情况",
+   "done": "完成"
+  },
+  {
+   "seq": 7,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "检查马来在途库存更新进电子表",
+   "done": "完成"
+  },
+  {
+   "seq": 8,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "新顺顺-轩翔余额检查",
+   "done": "完成"
+  },
+  {
+   "seq": 9,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "墨西哥俏贝丽揽收情况及费用",
+   "done": "完成"
+  }
+ ],
  "planLast": [
   {
    "project": "马来",
@@ -243,22 +247,48 @@ window.WB_DATA={
    "done": false
   },
   {
+   "project": "墨西哥",
+   "amount": 525854.0,
+   "date": "12-21",
+   "done": true
+  },
+  {
    "project": "墨西哥 (俏贝丽)",
    "amount": 20846.32,
    "date": "12-21",
    "done": false
   },
   {
+   "project": "俏贝丽-泰国",
+   "amount": 65301.2,
+   "date": "12-21",
+   "done": false
+  },
+  {
    "project": "俏贝丽-马来",
-   "amount": 840.0,
+   "amount": 47944.4,
    "date": "12-21",
    "done": true
+  },
+  {
+   "project": "俏贝丽-菲律宾",
+   "amount": 13899.32,
+   "date": "12-21",
+   "done": false
+  },
+  {
+   "project": "俏贝丽-越南",
+   "amount": 21298.06,
+   "date": "12-21",
+   "done": false
   }
  ],
  "planOpen": {
   "last": [],
   "this": [
+   "俏贝丽-泰国",
    "俏贝丽-菲律宾",
+   "俏贝丽-越南",
    "墨西哥 (俏贝丽)",
    "马来"
   ]
@@ -499,11 +529,11 @@ window.WB_DATA={
   },
   {
    "project": "新顺顺",
-   "amount": 7467.01,
-   "count": 949
+   "amount": 6804.55,
+   "count": 929
   }
  ],
- "settleTotal": 391121.58,
+ "settleTotal": 390459.12,
  "suppliers": [
   {
    "name": "恩平市声顿电子科技有限公司",
@@ -928,7 +958,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25 09:03",
+  "generatedAt": "2026-12-25 11:01",
   "counts": {
    "type4": 20,
    "type1": 5,
@@ -1139,23 +1169,23 @@ window.WB_DATA={
   "total": 33
  },
  "news": {
-  "date": "2026-12-24",
-  "generatedAt": "2026-12-24 11:00",
+  "date": "2026-12-25",
+  "generatedAt": "2026-12-25 11:00",
   "sections": [
    {
     "name": "AI 资讯",
     "items": [
      {
-      "title": "中央经济工作会议部署明年经济工作，将\"深入推进人工智能+\"列为推动经济转型的重要任务，强调从做增量转向优存量、从拓广度转向做深度",
-      "url": "http://paper.ce.cn/pad/content/202612/24/content_343922.html"
+      "title": "OpenAI 推出 Voyager 计划，首批开放 GPT-Ada 用于芯片设计与 GPU 内核优化，仿真中 AI 设计的 RISC-V 核可启动 Linux",
+      "url": "https://www.artificialintelligence-news.com/news/openai-voyager-puts-gpt-ada-to-work-improving-chip-design?trackingcode=IAMSTERDAM"
      },
      {
-      "title": "人民日报议政专栏：筑牢人工智能时代算力底座，截至今年6月底我国智能算力规模同比增长177%，全国算力设施整体上架率达71.4%",
-      "url": "https://politics.people.com.cn/n1/2026/1224/c461001-40856878.html"
+      "title": "Anthropic 首个 14 天等待期试点完成：新模型用于能力研究的用量下降约 98%，安全研究不受影响",
+      "url": "https://www.timesofai.com/news/anthropic-14-day-ai-waiting-period-capability-research"
      },
      {
-      "title": "商务部等8部门印发《关于加快\"人工智能+消费\"发展的实施意见》，前三季度重点平台智能眼镜销售额增长1.1倍、具身智能机器人销售额增长22.6%",
-      "url": "https://news.yunnan.cn/system/2026/12/24/034230600.shtml"
+      "title": "英伟达、SpaceX 加入前沿模型论坛，AI 安全治理从企业自定规则转向行业协同（事故上报框架）",
+      "url": "https://news.qq.com/rain/a/20261225A050U600"
      }
     ]
    },
@@ -1163,16 +1193,16 @@ window.WB_DATA={
     "name": "飞书多维表技巧",
     "items": [
      {
-      "title": "快速上手多维表格：6 种视图（表格/看板/日历/甘特/画册/表单）、公式字段、自动化流程与同步飞书审批数据实操",
-      "url": "https://www.feishu.cn/hc/zh-CN/articles/360049067678"
+      "title": "双向关联字段使用技巧：两表自动互相关联，一处更新双向同步，适合任务↔项目、父子记录等场景",
+      "url": "https://feishu.cn/hc/zh-CN/articles/653027931590"
      },
      {
-      "title": "飞书官方教程：用字段捷径（AI 类）对字段做翻译、分类、总结、提取，一键给多维表格数据打标",
-      "url": "https://www.feishu.cn/content/article/7574713887522639055"
+      "title": "多维表格填色功能：按条件为单元格/整行/整列填色突出重点，支持 AI 智能配色，单视图最多 50 个条件",
+      "url": "https://www.feishu.net/hc/zh-CN/articles/790479013597"
      },
      {
-      "title": "多维表格 vs 普通表格区别详解：字段/视图/记录三概念与 5 个真实使用场景（含泡泡玛特直播管理案例）",
-      "url": "https://www.feishu.net/content/article/7621123649048431573"
+      "title": "多维表格查询页面：分享一个页面让他人按条件查询记录，还能控制字段可读/可编辑权限，无需暴露整张表",
+      "url": "https://www.larkenterprise.com/hc/zh-CN/articles/401851310424"
      }
     ]
    },
@@ -1180,16 +1210,16 @@ window.WB_DATA={
     "name": "WorkBuddy",
     "items": [
      {
-      "title": "WorkBuddy 5.14.0 版本发布（2026-12-23 灰度中）：资料库支持思维导图与流程图、单人项目记忆、桌面任务状态气泡、历史项目一键迁移",
-      "url": "http://www.codebuddy.cn/docs/workbuddy/Changelog"
+      "title": "WorkBuddy 12 月大更新 10 个必学功能：临时对话、电脑操控 ComputerUse、手机远程控制、截图提问、iWork 三件套、定时任务等",
+      "url": "https://cloud.tencent.com/developer/article/2810162"
      },
      {
-      "title": "WorkBuddy 企业版上线 AICC 机密计算模型：请求先在客户端加密、进入可信执行环境才解密推理，保护财务审计敏感数据（2026-12-16）",
-      "url": "https://workbuddy.tdp.fan/updates"
+      "title": "WorkBuddy 接入苹果 Keynote/Pages/Numbers 三件套，可在原窗口直接读改已打开的文档（需 macOS 27+，Beta）",
+      "url": "http://workbuuddy.cn/news/workbuddy-apple-iwork-20261209"
      },
      {
-      "title": "WorkBuddy Code 对话协作技巧：Steer 执行中追加要求、Fork 派生新对话、/btw 旁路问答不打断主任务",
-      "url": "https://www.codebuddy.cn/docs/ide/User-guide/Collaboration"
+      "title": "WorkBuddy 新人 2000 积分攻略与三大模式实测：Plan 复杂任务、Craft 单点执行、Ask 纯问答，附省积分技巧",
+      "url": "https://developer.cloud.tencent.com/article/2818383"
      }
     ]
    },
@@ -1197,31 +1227,31 @@ window.WB_DATA={
     "name": "跨境物流",
     "items": [
      {
-      "title": "2026亚马逊全球开店跨境峰会厦门收官：发布\"开售即全球\"战略，源仓全球履约FFO试运营、全球共享库存池GIP上线，葡萄牙站2027年上线",
-      "url": "https://www.cifnews.com/article/190776"
+      "title": "货代企业接连拖欠大额运费，清关行/拆柜公司扣货引发跨境物流停滞，年底资金链风险集中暴露",
+      "url": "https://www.cifnews.com/news/b54b90a74bf9"
      },
      {
-      "title": "顺丰、极兔签署2027年综合物流服务框架协议，年度交易上限合计约1.025亿美元，覆盖干线运输、海外仓、清关与末端派送",
-      "url": "https://www.cifnews.com/news/3d84972c8d56"
+      "title": "胡塞武装警告打击沙特红海全境港口，吉达港待泊船舶减少四成，航运保险成本跳升",
+      "url": "https://www.cifnews.com/news/e0c411f6da19"
      },
      {
-      "title": "跨太平洋运价旺季回调：中国至美西40尺箱跌至5000美元附近，12月15日GRI已报备（40尺加2000美元）",
-      "url": "https://www.cifnews.com/article/190477"
+      "title": "中国—东盟自贸区 3.0 版 12 月 1 日生效，聚焦数字、绿色、供应链与智慧海关通关便利（非普遍降税）",
+      "url": "https://www.cifnews.com/news/e0b0b67eb7f0"
      }
     ]
    }
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-25 10:30",
+  "fetchedAt": "2026-12-25 11:01",
   "today": "2026-12-25",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
    {
     "country": "马来西亚",
     "flag": "🇲🇾",
-    "date": "2026-12-24",
-    "time": "10:06",
+    "date": "2026-12-25",
+    "time": "10:44",
     "stats": {
      "transit": 3,
      "signed": 0,
@@ -1252,17 +1282,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/AYC6btPhsa1eIusXjg1c1nxLnRA",
-    "messageId": "om_x100b7df3afbf8cacb1ffdde73a006fb"
+    "messageId": "om_x100b7de9c7d628acb17b46069037e50"
    },
    {
     "country": "越南",
     "flag": "🇻🇳",
-    "date": "2026-12-24",
-    "time": "10:06",
+    "date": "2026-12-25",
+    "time": "10:45",
     "stats": {
-     "transit": 4,
+     "transit": 5,
      "signed": 0,
-     "changed": 1,
+     "changed": 2,
      "manual": 1
     },
     "batches": [
@@ -1278,7 +1308,7 @@ window.WB_DATA={
       "id": "VNQP104",
       "boxes": "24箱",
       "mode": "🚛 陆运",
-      "status": "12.22 已装柜"
+      "status": "12.25 运输中"
      },
      {
       "section": "transit",
@@ -1295,6 +1325,13 @@ window.WB_DATA={
       "status": "12.23 已装柜"
      },
      {
+      "section": "transit",
+      "id": "VNQP107",
+      "boxes": "45箱",
+      "mode": "🚛 陆运",
+      "status": "12.25 已揽收"
+     },
+     {
       "section": "manual",
       "id": "VNQP093",
       "boxes": "6箱",
@@ -1303,13 +1340,13 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/Ae1xbxO7RaMtQasyVhycmmR1nzc",
-    "messageId": "om_x100b7df3adbb7ca4b15b910290c711d"
+    "messageId": "om_x100b7de9c576f8a0b4f5c5253871975"
    },
    {
     "country": "泰国",
     "flag": "🇹🇭",
-    "date": "2026-12-24",
-    "time": "10:08",
+    "date": "2026-12-25",
+    "time": "10:46",
     "stats": {
      "transit": 5,
      "signed": 70,
@@ -1322,7 +1359,7 @@ window.WB_DATA={
       "id": "THP120",
       "boxes": "",
       "mode": "🚢 海运",
-      "status": "12.22 泰国清关中，预计24号清关完成送仓"
+      "status": "12.24 到达泰国物流仓"
      },
      {
       "section": "transit",
@@ -1368,17 +1405,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/PQqobPmaRabkXTsKjO2c1UU9nrh",
-    "messageId": "om_x100b7df3a74b6570b495988cba35d79"
+    "messageId": "om_x100b7de9dcee24a0b28cc72a2605ebe"
    },
    {
     "country": "菲律宾",
     "flag": "🇵🇭",
-    "date": "2026-12-24",
-    "time": "10:08",
+    "date": "2026-12-25",
+    "time": "10:47",
     "stats": {
      "transit": 4,
      "signed": 37,
-     "changed": 1,
+     "changed": 0,
      "manual": null
     },
     "batches": [
@@ -1412,7 +1449,7 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/LPCmbsIqra7iWnsqsy8c44O6nmy",
-    "messageId": "om_x100b7df3a5593ca8b2e06de8a7bbe1e"
+    "messageId": "om_x100b7de9daa6acb0b204c21c50d49cd"
    }
   ],
   "reminder": {
@@ -1422,13 +1459,8 @@ window.WB_DATA={
    "text": "🔔 签收入库提醒 2026-12-17（4批）\n@崔国强@罗楚浩\n以下批次已签收，请及时做好仓库入库跟踪！\n\n@魏俊锋@林力健 ━━━ 泰国 ━━━\n📦 THP119 - 12.16 派送完成\n📦 THP123 - 12.16 派送完成\n\n@李泽彬 ━━━ 菲律宾 ━━━\n📦 PHLP079（2箱） - 12.17 到仓库\n📦 PHLP080（109箱） - 12.17 到仓库",
    "messageId": "om_x100b7d009e4f38b4c0ec479cc1fcd06"
   },
-  "updatedCount": 0,
-  "missing": [
-   "马来西亚",
-   "越南",
-   "泰国",
-   "菲律宾"
-  ]
+  "updatedCount": 4,
+  "missing": []
  },
  "contracts": [
   {
@@ -1867,7 +1899,7 @@ window.WB_DATA={
     "越南"
    ],
    "cycle": "出账单即结",
-   "batches": "59",
+   "batches": "60",
    "freight": "346559.37"
   },
   {
