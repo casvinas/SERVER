@@ -60,6 +60,16 @@
 .aqDetailBox dl{display:grid;grid-template-columns:96px 1fr;gap:6px 10px;margin:0;font-size:12px}
 .aqDetailBox dt{color:#a093aa}
 .aqDetailBox dd{margin:0;color:#5f5469}
+.aqMode{display:flex;gap:6px;margin-top:8px;flex-wrap:wrap}
+.aqModeBtn{border:1px solid #e1d3eb;background:#fff;color:#8a7a99;font-size:11px;border-radius:12px;padding:4px 10px;cursor:pointer;font-family:inherit}
+.aqModeBtn:hover{border-color:#b79ad4}
+.aqModeBtn.active{background:#64358a;border-color:#64358a;color:#fff}
+.aqNotice{font-size:12px;color:#806395;background:#f6f1fb;border:1px dashed #cbb6de;border-radius:8px;padding:8px 11px;margin-top:9px;line-height:1.7}
+.aqBadge.wb{background:#fdf0e3;color:#a4611f}
+.aqSug{display:inline-block;border:1px solid #d9c7ec;background:#f8f4fd;color:#64358a;border-radius:7px;padding:5px 10px;font-size:12px;margin:0 6px 6px 0;cursor:pointer;font-family:inherit}
+.aqSug:hover{background:#efe6f9}
+.aqWbText{font-size:12.5px;line-height:1.9;color:#3d3347;margin-top:8px;word-break:break-all}
+.aqDisclaimer{font-size:11px;color:#a99eb1;margin-top:8px;border-top:1px dashed #e6dcf0;padding-top:7px;line-height:1.7}
 @media(max-width:540px){.aqFab{right:12px;bottom:12px;padding:10px 14px;font-size:12px}.aqPanel{right:6px;left:6px;bottom:64px;width:auto;max-height:76vh}.aqInputRow{flex-wrap:wrap}.aqInputRow input{flex:1 1 100%}}
 </style></head>
 <body><div class="app">
@@ -462,7 +472,12 @@ setTimeout(function(){
       <button class="aqBtn primary" id="aqSearch">查询</button>
       <button class="aqBtn" id="aqClear">清空</button>
     </div>
-    <div class="aqHint">数据源：<b>飞书 13 张项目下单表（采购台账）</b>，查询时实时读取，不缓存假数据。可识别<b>任意时间</b>（2026年11月 / 11月 / 上个月 / 近7天）、<b>任意仓库</b>（表所属项目：马来自营 / 俏贝丽-泰国 / 新顺顺…）、<b>任意供应商、任意商品名称、采购单号/批次号</b>，以及金额/数量条件（如 金额超过5万）；条件来自你输入的文本与台账真实字段，不会编造。</div>
+    <div class="aqMode" id="aqMode">
+      <button class="aqModeBtn active" data-mode="auto" title="常规查询查不到时，自动接入 WB 大模型分析并给出建议查询">自动 · 查不到转WB</button>
+      <button class="aqModeBtn" data-mode="normal" title="只查飞书台账，查不到就提示换关键词">仅常规查询</button>
+      <button class="aqModeBtn" data-mode="wb" title="跳过台账过滤，直接由 WB 大模型分析问题">WB查询（大模型）</button>
+    </div>
+    <div class="aqHint">数据源：<b>飞书 13 张项目下单表（采购台账）</b>，查询时实时读取，不缓存假数据。可识别<b>任意时间</b>（2026年11月 / 11月 / 上个月 / 近7天）、<b>任意仓库</b>（表所属项目：马来自营 / 俏贝丽-泰国 / 新顺顺…）、<b>任意供应商、任意商品名称、采购单号/批次号</b>，以及金额/数量条件（如 金额超过5万）；条件来自你输入的文本与台账真实字段，不会编造。查不到时自动接入 <b>WB 大模型（mimo-v2.6-flash）</b>分析原因并给出可直接再查的建议。</div>
     <div id="aqResult"></div>
   </div>
 </div>
@@ -473,7 +488,7 @@ var BASE_URL="https://blcl2026.feishu.cn/base/HFsFb4qmpaSdMssdNH2c6gXmnae";
 var COLS=[["po","采购单号"],["date","采购日期"],["sup","供应商"],["wh","仓库"],["prod","商品名称"],["qty","数量"],["price","单价"],["amt","金额"],["status","状态"]];
 var $=function(id){return document.getElementById(id)};
 var fab=$("aqFab"),panel=$("aqPanel"),input=$("aqInput"),result=$("aqResult");
-var lastRows=[],lastTime="";
+var lastRows=[],lastTime="",mode="auto";
 function hx(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
 function money(v){return v==null||v===""?"—":Number(v).toLocaleString("zh-CN",{minimumFractionDigits:2,maximumFractionDigits:2})}
 function qtyf(v){return v==null||v===""?"—":Number(v).toLocaleString("zh-CN")}
@@ -500,15 +515,63 @@ function render(d){
   var table='<div class="aqTable"><table><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table></div>';
   result.innerHTML=badges+summary+table;
 }
+function wbText(s){
+  return hx(s)
+    .replace(/^#{1,4}\s+(.*)$/gm,"<b>$1</b>")
+    .replace(/\*\*([^*\n]+)\*\*/g,"<b>$1</b>")
+    .replace(/^\s*[-•]\s+(.*)$/gm,"• $1")
+    .replace(/\n/g,"<br>");
+}
+function wbNotice(ctx){
+  return ctx?'<div class="aqNotice">常规查询未找到匹配记录 → 已接入 <b>WB 大模型</b> 分析原因并给出建议查询 ↓</div>':"";
+}
+function runWB(q,ctx){
+  result.innerHTML=wbNotice(ctx)+'<div class="aqStatus">⏳ WB 大模型正在分析…</div>';
+  fetch("/api/wbq",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({q:q,ctx:ctx||{}})})
+  .then(function(r){return r.json()})
+  .then(function(d){
+    if(d&&d.ok){renderWB(d,ctx);return}
+    result.innerHTML=wbNotice(ctx)+'<div class="aqEmpty">⚠ '+(d&&d.msg?hx(d.msg):"WB查询失败，请稍后重试")+"</div>";
+  })
+  .catch(function(){
+    result.innerHTML=wbNotice(ctx)+'<div class="aqEmpty">⚠ 无法连接本地查询服务（在线版网页不能调用大模型）。<br>请在工作台电脑浏览器打开 <b>http://localhost:8123</b> 后再查询。</div>';
+  });
+}
+function renderWB(d,ctx){
+  var txt=d.text||"";
+  var sugs=[],m;
+  var re=/^\s*建议查询[:：]\s*(.+)$/gm;
+  while((m=re.exec(txt))!==null){sugs.push(m[1].trim())}
+  txt=txt.replace(/^\s*建议查询[:：]\s*.+$/gm,"");
+  txt=txt.replace(/^\s*\*\*建议查询[^*\n]*\*\*\s*$/gm,"").replace(/^\s*建议查询[^：:\n]*[：:]\s*$/gm,"");
+  var badges='<div style="margin-top:9px"><span class="aqBadge wb">WB查询 · '+hx(d.model||"大模型")+'</span><span class="aqBadge time">分析用时 '+hx(d.seconds==null?"—":d.seconds)+'s</span></div>';
+  var sugHtml="";
+  if(sugs.length){
+    sugHtml='<div style="margin-top:4px">'+sugs.map(function(s){
+      return '<button class="aqSug" data-aqsug="'+hx(s)+'">🔍 '+hx(s)+'</button>';
+    }).join("")+'</div>';
+  }
+  result.innerHTML=wbNotice(ctx)+badges+sugHtml+
+    '<div class="aqWbText">'+wbText(txt.replace(/^\s*[\r\n]+/,""))+'</div>'+
+    '<div class="aqDisclaimer">以上为大模型分析建议，<b>不是台账数据</b>；具体采购记录请点上方建议查询（自动回到常规查询核对），工作台不会编造数量、金额、单号。</div>';
+}
 function runQuery(){
   var q=(input.value||"").trim();
   if(!q){result.innerHTML='<div class="aqEmpty">请输入采购查询问题。<br>示例：查询上个月马来自营仓尔木萄的采购明细</div>';return}
+  if(mode==="wb"){runWB(q,null);return}
   result.innerHTML='<div class="aqStatus">⏳ 正在查询飞书采购数据…</div>';
   fetch("/api/aiq",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({q:q})})
   .then(function(r){return r.json()})
   .then(function(d){
     if(d&&d.ok&&d.matched>0){render(d);return}
-    if(d&&d.ok){result.innerHTML='<div class="aqEmpty">未在飞书台账中找到相关记录，请尝试更换关键词</div>';return}
+    if(d&&d.ok){
+      if(mode==="auto"){
+        runWB(q,{time:d.time||"",tokens:d.tokens||[],matched:0});
+      }else{
+        result.innerHTML='<div class="aqEmpty">未在飞书台账中找到相关记录，请尝试更换关键词</div>';
+      }
+      return;
+    }
     result.innerHTML='<div class="aqEmpty">⚠ '+(d&&d.msg?hx(d.msg):"查询失败，请稍后重试")+"</div>";
   })
   .catch(function(){
@@ -540,6 +603,17 @@ $("aqSearch").addEventListener("click",runQuery);
 input.addEventListener("keydown",function(e){if(e.key==="Enter")runQuery()});
 $("aqClear").addEventListener("click",function(){input.value="";result.innerHTML="";input.focus()});
 result.addEventListener("click",function(e){
+  var sg=e.target.closest("[data-aqsug]");
+  if(sg){
+    // 建议查询是给常规解析器的：切回自动模式并执行
+    mode="auto";
+    Array.prototype.forEach.call(document.querySelectorAll(".aqModeBtn"),function(b){
+      b.classList.toggle("active",b.getAttribute("data-mode")==="auto");
+    });
+    input.value=sg.getAttribute("data-aqsug")||"";
+    runQuery();
+    return;
+  }
   var o=e.target.closest("[data-aqopen]");
   if(o){
     var p=o.dataset.aqopen.split("|");
@@ -547,6 +621,13 @@ result.addEventListener("click",function(e){
     return;
   }
   if(e.target.id==="aqExport")exportCSV();
+});
+Array.prototype.forEach.call(document.querySelectorAll(".aqModeBtn"),function(b){
+  b.addEventListener("click",function(){
+    mode=b.getAttribute("data-mode")||"auto";
+    Array.prototype.forEach.call(document.querySelectorAll(".aqModeBtn"),function(x){x.classList.remove("active")});
+    b.classList.add("active");
+  });
 });
 })();
 </script>
