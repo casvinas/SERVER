@@ -477,7 +477,7 @@ setTimeout(function(){
       <button class="aqModeBtn" data-mode="normal" title="只查飞书台账，查不到就提示换关键词">仅常规查询</button>
       <button class="aqModeBtn" data-mode="wb" title="跳过台账过滤，直接由 WB 大模型分析问题">WB查询（大模型）</button>
     </div>
-    <div class="aqHint">数据源：<b>飞书 13 张项目下单表（采购台账）</b>，查询时实时读取，不缓存假数据。可识别<b>任意时间</b>（2026年11月 / 11月 / 上个月 / 近7天）、<b>任意仓库</b>（表所属项目：马来自营 / 俏贝丽-泰国 / 新顺顺…）、<b>任意供应商、任意商品名称、采购单号/批次号</b>，以及金额/数量条件（如 金额超过5万）；条件来自你输入的文本与台账真实字段，不会编造。查不到时自动接入 <b>WB 大模型（mimo-v2.6-flash）</b>分析原因并给出可直接再查的建议。</div>
+    <div class="aqHint">数据源：<b>飞书 13 张项目下单表（采购台账）+ 货品发货情况（在途数据统计：批次/装柜时间/物流商/箱数/货值/是否正常）+ 时效表链接（各项目汇总表与物流查询网址）</b>，查询时实时读取，不缓存假数据。可识别<b>任意时间</b>（2026年11月 / 11月 / 上个月 / 近7天）、<b>任意仓库</b>（表所属项目：马来自营 / 俏贝丽-泰国 / 新顺顺…）、<b>任意供应商/物流商、任意商品名称、采购单号/批次号</b>，以及金额/数量条件（如 金额超过5万）；条件来自你输入的文本与台账真实字段，不会编造。查不到时自动接入 <b>WB 大模型（mimo-v2.6-flash）</b>分析原因并给出可直接再查的建议。</div>
     <div id="aqResult"></div>
   </div>
 </div>
@@ -505,7 +505,7 @@ function render(d){
       else v=(v==null||v==="")?"—":v;
       return"<td>"+hx(v)+"</td>";
     }).join("");
-    return"<tr>"+tds+'<td><button class="aqBtn" style="padding:4px 8px;font-size:11px" data-aqopen="'+hx(r.tbl)+"|"+hx(r.rec)+'">查看详情</button></td></tr>';
+    return"<tr>"+tds+'<td><button class="aqBtn" style="padding:4px 8px;font-size:11px" data-aqopen="'+hx(r.base||"")+"|"+hx(r.tbl)+"|"+hx(r.rec)+'">查看详情</button></td></tr>';
   }).join("");
   var badges='<div style="margin-top:9px"><span class="aqBadge real">数据源：飞书采购台账 · 实时读取</span><span class="aqBadge time">'+hx(d.time||"全部时间")+'</span><span class="aqBadge">读取于 '+hx(d.fetchedAt||"—")+'</span>'+(d.partial?'<span class="aqBadge demo">部分表读取失败，已用缓存补齐</span>':"")+'</div>';
   var summary='<div class="aqTools"><span class="cnt">匹配 <b>'+d.matched+'</b> 条'+
@@ -617,7 +617,8 @@ result.addEventListener("click",function(e){
   var o=e.target.closest("[data-aqopen]");
   if(o){
     var p=o.dataset.aqopen.split("|");
-    if(p[0]&&p[1])window.open(BASE_URL+"?table="+encodeURIComponent(p[0])+"&record="+encodeURIComponent(p[1]),"_blank");
+    var b=p[0]||"HFsFb4qmpaSdMssdNH2c6gXmnae";
+    if(p[1]&&p[2])window.open("https://blcl2026.feishu.cn/base/"+b+"?table="+encodeURIComponent(p[1])+"&record="+encodeURIComponent(p[2]),"_blank");
     return;
   }
   if(e.target.id==="aqExport")exportCSV();
