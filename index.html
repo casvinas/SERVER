@@ -452,221 +452,87 @@ setTimeout(function(){
   });
 },4000);
 </script>
-<!-- ===== 全局悬浮 AI 采购查询入口 ===== -->
+<!-- ===== 全局悬浮 AI 采购查询入口（数据源：飞书 13 张项目下单表台账） ===== -->
 <button class="aqFab" id="aqFab" title="AI 采购查询（全局悬浮）"><span class="aqDot"></span>AI采购查询</button>
 <div class="aqPanel" id="aqPanel" role="dialog" aria-label="AI 采购查询面板">
-  <div class="aqHead"><div><b>✦ AI 采购查询</b><small>自然语言解析 · 时间 / 仓库 / 供应商 / 查询类型</small></div><button class="aqClose" id="aqClose" title="关闭面板">✕</button></div>
+  <div class="aqHead"><div><b>✦ AI 采购查询</b><small>实时读取飞书采购台账 · 任意时间 / 仓库 / 供应商 / 商品名称</small></div><button class="aqClose" id="aqClose" title="关闭面板">✕</button></div>
   <div class="aqBody">
     <div class="aqInputRow">
-      <input id="aqInput" placeholder="请输入采购查询问题，如：查看上个月11月马来自营仓尔木萄供应商的采购明细">
+      <input id="aqInput" placeholder="请输入采购查询问题，如：查询上个月马来自营仓尔木萄的采购明细">
       <button class="aqBtn primary" id="aqSearch">查询</button>
       <button class="aqBtn" id="aqClear">清空</button>
     </div>
-    <div class="aqHint">识别字段：<b>时间</b>（2026年11月 / 11月 / 上个月）· <b>仓库</b>（马来自营仓 / 越南仓 / 泰国仓 / 菲律宾仓 / 番禺仓）· <b>供应商</b>（取自供应商档案，如 尔木萄、俏贝丽）· <b>类型</b>（采购明细 / 采购订单 / 到货情况 / 付款情况 / 批次号）· 可选：采购单号、商品名称、状态、金额范围（如 金额超过5万）。信息不完整时会提示补充，不会自动编造。</div>
+    <div class="aqHint">数据源：<b>飞书 13 张项目下单表（采购台账）</b>，查询时实时读取，不缓存假数据。可识别<b>任意时间</b>（2026年11月 / 11月 / 上个月 / 近7天）、<b>任意仓库</b>（表所属项目：马来自营 / 俏贝丽-泰国 / 新顺顺…）、<b>任意供应商、任意商品名称、采购单号/批次号</b>，以及金额/数量条件（如 金额超过5万）；条件来自你输入的文本与台账真实字段，不会编造。</div>
     <div id="aqResult"></div>
   </div>
 </div>
-<div class="aqDetail" id="aqDetail"><div class="aqDetailBox"><h4 id="aqDetailTitle">记录详情</h4><dl id="aqDetailList"></dl><div style="text-align:right;margin-top:12px"><button class="aqBtn" id="aqDetailClose">关闭</button></div></div></div>
 <script>
 (function(){
 "use strict";
-/* ---------- 演示数据：采购明细（当前工作台未接入 ERP 采购明细源，按要求以演示数据演示交互，全部标注） ---------- */
-var DEMO=[
- {batch:"PCH-2610-01",date:"2026-10-08",wh:"马来自营仓",sup:"尔木萄",prod:"美妆蛋100只装",sku:"BE-100",qty:2000,arr:2000,price:3.5,buy:"已完成",arrive:"已到货",pay:"已付款",note:"10月首批，已入库上架"},
- {batch:"PCH-2610-02",date:"2026-10-12",wh:"马来自营仓",sup:"尔木萄",prod:"化妆棉200片",sku:"CM-200",qty:3000,arr:3000,price:2.8,buy:"已完成",arrive:"已到货",pay:"部分付款",note:"已付60%，余款账期内"},
- {batch:"PCH-2610-03",date:"2026-10-15",wh:"越南仓",sup:"俏贝丽",prod:"儿童防走失包",sku:"DB-01",qty:1500,arr:1500,price:12,buy:"已完成",arrive:"已到货",pay:"已付款",note:"越南仓首批试销"},
- {batch:"PCH-2610-04",date:"2026-10-20",wh:"泰国仓",sup:"新顺顺",prod:"蓝牙自拍杆",sku:"SP-BT",qty:2400,arr:2400,price:9.9,buy:"已完成",arrive:"已到货",pay:"未付款",note:"对账中"},
- {batch:"PCH-2610-05",date:"2026-10-26",wh:"菲律宾仓",sup:"尔木萄",prod:"洗脸巾80抽",sku:"TF-80",qty:5000,arr:5000,price:4.2,buy:"已完成",arrive:"已到货",pay:"已付款",note:""},
- {batch:"PCH-2611-01",date:"2026-11-03",wh:"马来自营仓",sup:"尔木萄",prod:"美妆蛋100只装",sku:"BE-100",qty:3000,arr:3000,price:3.45,buy:"已完成",arrive:"已到货",pay:"已付款",note:"11月补单，已入马来自营仓"},
- {batch:"PCH-2611-02",date:"2026-11-06",wh:"马来自营仓",sup:"尔木萄",prod:"化妆棉200片",sku:"CM-200",qty:4000,arr:2600,price:2.75,buy:"部分到货",arrive:"部分到货",pay:"部分付款",note:"余1400件在途，预计12月初到"},
- {batch:"PCH-2611-03",date:"2026-11-09",wh:"马来自营仓",sup:"俏贝丽",prod:"旅行分装瓶6件套",sku:"TR-6",qty:6000,arr:6000,price:1.6,buy:"已完成",arrive:"已到货",pay:"已付款",note:""},
- {batch:"PCH-2611-04",date:"2026-11-13",wh:"越南仓",sup:"尔木萄",prod:"洗脸巾80抽",sku:"TF-80",qty:4000,arr:0,price:4.15,buy:"已下单",arrive:"未到货",pay:"未付款",note:"已下单未发货"},
- {batch:"PCH-2611-05",date:"2026-11-17",wh:"泰国仓",sup:"俏贝丽",prod:"儿童防走失包",sku:"DB-01",qty:2000,arr:2000,price:11.8,buy:"已完成",arrive:"已到货",pay:"已付款",note:""},
- {batch:"PCH-2611-06",date:"2026-11-21",wh:"菲律宾仓",sup:"新顺顺",prod:"蓝牙自拍杆",sku:"SP-BT",qty:3000,arr:1800,price:9.75,buy:"部分到货",arrive:"部分到货",pay:"未付款",note:"分两批发货"},
- {batch:"PCH-2611-07",date:"2026-11-27",wh:"马来自营仓",sup:"尔木萄",prod:"卸妆水500ml",sku:"ME-500",qty:1200,arr:1200,price:15.6,buy:"已完成",arrive:"已到货",pay:"部分付款",note:"账期30天"},
- {batch:"PCH-2611-08",date:"2026-11-30",wh:"番禺仓",sup:"尔木萄",prod:"美妆蛋100只装",sku:"BE-100",qty:2500,arr:2500,price:3.55,buy:"已完成",arrive:"已到货",pay:"已付款",note:"番禺仓中转"},
- {batch:"PCH-2612-01",date:"2026-12-05",wh:"马来自营仓",sup:"尔木萄",prod:"化妆棉200片",sku:"CM-200",qty:3500,arr:3500,price:2.7,buy:"已完成",arrive:"已到货",pay:"未付款",note:"对账中"},
- {batch:"PCH-2612-02",date:"2026-12-11",wh:"泰国仓",sup:"俏贝丽",prod:"旅行分装瓶6件套",sku:"TR-6",qty:5000,arr:3000,price:1.58,buy:"部分到货",arrive:"部分到货",pay:"未付款",note:""},
- {batch:"PCH-2612-03",date:"2026-12-18",wh:"越南仓",sup:"新顺顺",prod:"蓝牙自拍杆",sku:"SP-BT",qty:2000,arr:0,price:9.85,buy:"已下单",arrive:"未到货",pay:"未付款",note:"已下单未发货"}
-];
-var COLS=[["batch","采购批次"],["date","采购日期"],["sup","供应商"],["prod","商品名称"],["sku","SKU"],["qty","采购数量"],["arr","已到货数量"],["un","未到货数量"],["price","单价"],["amt","金额"],["buy","采购状态"],["arrive","到货状态"],["pay","付款状态"],["note","备注"]];
-var WH_ALIAS=[["马来自营仓","马来自营仓"],["马来仓","马来自营仓"],["马来","马来自营仓"],["越南仓","越南仓"],["越南","越南仓"],["泰国仓","泰国仓"],["泰国","泰国仓"],["菲律宾仓","菲律宾仓"],["菲律宾","菲律宾仓"],["番禺仓","番禺仓"],["番禺","番禺仓"],["海外仓","海外仓"]];
-var SUP_DICT=(function(){
- var d={},out=[];
- (window.WB_DATA&&WB_DATA.suppliers||[]).forEach(function(s){
-  if(s.name&&s.name.length>=2)d[s.name]=1;
-  if(s.short&&s.short.length>=2)d[s.short]=1;
- });
- ["尔木萄","俏贝丽","新顺顺","祥晖","嘉影"].forEach(function(x){d[x]=1});
- Object.keys(d).forEach(function(k){out.push(k)});
- out.sort(function(a,b){return b.length-a.length});
- return out;
-})();
+var BASE_URL="https://blcl2026.feishu.cn/base/HFsFb4qmpaSdMssdNH2c6gXmnae";
+var COLS=[["po","采购单号"],["date","采购日期"],["sup","供应商"],["wh","仓库"],["prod","商品名称"],["qty","数量"],["price","单价"],["amt","金额"],["status","状态"]];
 var $=function(id){return document.getElementById(id)};
 var fab=$("aqFab"),panel=$("aqPanel"),input=$("aqInput"),result=$("aqResult");
-var lastRows=[],lastCols=COLS,lastType="",lastTime="";
-function pad(n){return n<10?"0"+n:""+n}
-/* ---------- 解析 ---------- */
-function parseQuery(q){
- var p={time:null,wh:null,sup:null,type:null,po:null,prod:null,status:null,amtMin:null,amtMax:null,batch:null,miss:[]};
- var now=new Date(),y=now.getFullYear(),m=now.getMonth()+1;
- var mm=q.match(/(20\d{2})\s*年\s*(\d{1,2})\s*月/);
- if(mm){p.time=mm[1]+"-"+pad(+mm[2])}
- else{
-  var em=q.match(/(\d{1,2})\s*月/);
-  var rel=/上上个月|上上月/.test(q)?-2:(/上个月|上月/.test(q)?-1:(/本个月|本月|这个月|当月/.test(q)?0:null));
-  if(em){var mo=+em[1];var yy=y;if(rel!==null&&rel<0&&mo>m)yy=y-1;p.time=yy+"-"+pad(mo)}
-  else if(rel!==null){var t=new Date(y,m-1+rel,1);p.time=t.getFullYear()+"-"+pad(t.getMonth()+1)}
- }
- for(var i=0;i<WH_ALIAS.length;i++){if(q.indexOf(WH_ALIAS[i][0])>=0){p.wh=WH_ALIAS[i][1];break}}
- if(!p.wh){var wm=q.match(/([\u4e00-\u9fa5]{2,7})仓/);if(wm)p.wh=wm[1]+"仓"}
- for(var j=0;j<SUP_DICT.length;j++){if(q.indexOf(SUP_DICT[j])>=0){p.sup=SUP_DICT[j];break}}
- if(!p.sup){var sm=q.match(/([\u4e00-\u9fa5A-Za-z0-9]{2,12})(?=供应商)/);if(sm)p.sup=sm[1]}
- var bm=q.match(/批次号?\s*([A-Za-z0-9\-]{3,})/)||q.match(/\b([A-Z]{2}\d{3,})\b/);
- if(bm)p.batch=bm[1];
- var pm=q.match(/(?:采购单号|订单号|单号)\s*[:：]?\s*([A-Za-z0-9\-]{3,})/);
- if(pm)p.po=pm[1];
- var pm2=q.match(/\b((?:PO|CG|CGD|PCH)[- ]?\d{4,})\b/i);
- if(!p.po&&pm2)p.po=pm2[1];
- if(/付款情况|付款状态|结款|打款|货款/.test(q))p.type="付款情况";
- else if(/批次号|批次/.test(q))p.type="批次号";
- else if(/到货情况|到货状态|入库|收货/.test(q))p.type="到货情况";
- else if(/采购订单|采购单(?![号子])/.test(q)&&!/采购明细/.test(q))p.type="采购订单";
- else if(/采购明细|采购记录|明细|采购情况/.test(q))p.type="采购明细";
- if(!p.type)p.type="采购明细";
- if(/已付款/.test(q))p.status={field:"pay",value:"已付款"};
- else if(/未付款|没付款/.test(q))p.status={field:"pay",value:"未付款"};
- else if(/部分付款/.test(q))p.status={field:"pay",value:"部分付款"};
- else if(/已到货|已入库/.test(q))p.status={field:"arrive",value:"已到货"};
- else if(/未到货|没到货/.test(q))p.status={field:"arrive",value:"未到货"};
- else if(/部分到货/.test(q))p.status={field:"arrive",value:"部分到货"};
- else if(/已完成|完成/.test(q))p.status={field:"buy",value:"已完成"};
- else if(/已下单|待发货/.test(q))p.status={field:"buy",value:"已下单"};
- var am=q.match(/(?:金额|货款)?\s*(?:超过|大于|高于|以上|≥)\s*(\d+(?:\.\d+)?)\s*(万|w)?/i);
- if(am)p.amtMin=parseFloat(am[1])*(am[2]?10000:1);
- var al=q.match(/(?:金额|货款)?\s*(?:低于|小于|少于|以下|≤)\s*(\d+(?:\.\d+)?)\s*(万|w)?/i);
- if(al)p.amtMax=parseFloat(al[1])*(al[2]?10000:1);
- var prodm=q.match(/(?:商品|货品|产品)(?:名称|名)?\s*[:：]?\s*([\u4e00-\u9fa5A-Za-z0-9]{2,20})/);
- if(prodm)p.prod=prodm[1];
- if(p.type!=="批次号"){
-  if(!p.time)p.miss.push("时间范围（如 2026年11月 或 上个月）");
-  if(!p.wh)p.miss.push("仓库（如 马来自营仓）");
-  if(!p.sup)p.miss.push("供应商（如 尔木萄）");
- }else{
-  if(!p.batch&&!p.po)p.miss.push("批次号（如 BP008 或 PCH-2611-01）");
- }
- return p;
-}
-/* ---------- 筛选 ---------- */
-function filterDemo(p){
- return DEMO.filter(function(r){
-  if(p.time&&r.date.slice(0,7)!==p.time)return false;
-  if(p.wh&&r.wh!==p.wh)return false;
-  if(p.sup&&r.sup!==p.sup)return false;
-  if(p.po&&r.batch.toLowerCase().indexOf(p.po.toLowerCase())<0)return false;
-  if(p.prod&&r.prod.indexOf(p.prod)<0)return false;
-  if(p.status&&r[p.status.field]!==p.status.value)return false;
-  var amt=r.qty*r.price;
-  if(p.amtMin!=null&&amt<p.amtMin)return false;
-  if(p.amtMax!=null&&amt>p.amtMax)return false;
-  return true;
- });
-}
-function realBatches(tok){
- var W=window.WB_DATA||{},an=W.anomalies||[],t=tok.toLowerCase();
- return an.filter(function(a){return String(a.batch||"").toLowerCase().indexOf(t)>=0});
-}
-function anomalyRow(a){
- return {batch:a.batch,date:a.ship||"—",sup:"—",prod:(a.project||"")+"在途批次（"+(a.mode||"")+"·"+(a.logi||"")+"）",sku:"—",qty:(a.boxes||0)+"箱",arr:"—",un:a.unloaded?"—":((a.boxes||0)+"箱"),price:"—",amt:a.value,buy:"在途",arrive:a.unloaded?"已卸货":"未卸货",pay:"—",note:(a.note||"")+(a.days?" · 超期"+a.days+"天":""),_real:true,_view:"transit"};
-}
-/* ---------- 渲染 ---------- */
-function esc2(v){return String(v==null?"":v).replace(/[&<>\"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
-function badge(html){return '<div style="margin-top:9px">'+html+'</div>'}
-function normRow(r){
- var o={};for(var k in r)o[k]=r[k];
- if(typeof o.qty==="number"&&typeof o.arr==="number")o.un=o.qty-o.arr;
- if(typeof o.qty==="number"&&typeof o.price==="number")o.amt=Math.round(o.qty*o.price*100)/100;
- return o;
-}
-function renderTable(rows,cols,src){
- rows=rows.map(normRow);
- lastRows=rows;lastCols=cols;lastType=src.type;lastTime=src.time||"";
- var head=cols.map(function(c){return"<th>"+esc2(c[1])+"</th>"}).join("")+"<th>操作</th>";
- var body=rows.map(function(r,i){
-  var tds=cols.map(function(c){
-   var v=r[c[0]];
-   if(c[0]==="amt"&&typeof v==="number")v=v.toFixed(2);
-   if((c[0]==="price")&&typeof v==="number")v=v.toFixed(2);
-   return"<td>"+esc2(v==null||v===""?"—":v)+"</td>";
+var lastRows=[],lastTime="";
+function hx(v){return String(v==null?"":v).replace(/[&<>"']/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]})}
+function money(v){return v==null||v===""?"—":Number(v).toLocaleString("zh-CN",{minimumFractionDigits:2,maximumFractionDigits:2})}
+function qtyf(v){return v==null||v===""?"—":Number(v).toLocaleString("zh-CN")}
+function render(d){
+  lastRows=d.rows||[];
+  lastTime=(d.time||"").replace(/[^0-9]/g,"")||"all";
+  var wantTotals=/数量|金额|多少|总共|合计|多少钱|多少件/.test(input.value||"");
+  var head=COLS.map(function(c){return"<th>"+c[1]+"</th>"}).join("")+"<th>操作</th>";
+  var body=lastRows.map(function(r){
+    var tds=COLS.map(function(c){
+      var v=r[c[0]];
+      if(c[0]==="amt"||c[0]==="price")v=money(v);
+      else if(c[0]==="qty")v=qtyf(v);
+      else v=(v==null||v==="")?"—":v;
+      return"<td>"+hx(v)+"</td>";
+    }).join("");
+    return"<tr>"+tds+'<td><button class="aqBtn" style="padding:4px 8px;font-size:11px" data-aqopen="'+hx(r.tbl)+"|"+hx(r.rec)+'">查看详情</button></td></tr>';
   }).join("");
-  return"<tr>"+tds+'<td><button class="aqBtn" style="padding:4px 8px;font-size:11px" data-aqdetail="'+i+'">查看详情</button></td></tr>';
- }).join("");
- var srcBadge=src.real?'<span class="aqBadge real">真实数据 · 飞书在途异常清单</span>':'<span class="aqBadge demo">当前为演示数据</span>';
- var tb='<div class="aqTable"><table><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table></div>';
- var tools='<div class="aqTools"><span class="cnt">共 '+rows.length+' 条'+(src.time?' · 时间 '+src.time:"")+(src.wh?' · '+esc2(src.wh):"")+(src.sup?' · '+esc2(src.sup):"")+'</span><span><button class="aqBtn" id="aqExport" style="padding:5px 10px;font-size:12px">⬇ 导出 CSV（Excel 可开）</button></span></div>';
- result.innerHTML=badge('<span class="aqBadge time">类型：'+esc2(src.type)+'</span>'+srcBadge+'<span class="aqBadge">共 '+rows.length+' 条</span>')+tb+tools;
+  var badges='<div style="margin-top:9px"><span class="aqBadge real">数据源：飞书采购台账 · 实时读取</span><span class="aqBadge time">'+hx(d.time||"全部时间")+'</span><span class="aqBadge">读取于 '+hx(d.fetchedAt||"—")+'</span>'+(d.partial?'<span class="aqBadge demo">部分表读取失败，已用缓存补齐</span>':"")+'</div>';
+  var summary='<div class="aqTools"><span class="cnt">匹配 <b>'+d.matched+'</b> 条'+
+    (wantTotals?(' · 总数量 <b>'+qtyf(d.totals.qty)+'</b> · 总金额 <b>¥'+money(d.totals.amt)+'</b>'):"")+
+    (d.truncated?("（仅展示前 "+lastRows.length+" 条，可用条件缩小范围）"):"")+
+    '</span><span><button class="aqBtn" id="aqExport" style="padding:5px 10px;font-size:12px">⬇ 导出 CSV（Excel 可开）</button></span></div>';
+  var table='<div class="aqTable"><table><thead><tr>'+head+'</tr></thead><tbody>'+body+'</tbody></table></div>';
+  result.innerHTML=badges+summary+table;
 }
-function showEmpty(type){
- lastRows=[];
- if(type==="批次号")result.innerHTML='<div class="aqEmpty">未找到符合条件的批次号，请检查批次号是否正确（如 BP008、PCH-2611-01）。<br>可尝试切换到「采购明细」类型查询。</div>';
- else result.innerHTML='<div class="aqEmpty">未找到符合条件的采购明细，请检查时间、仓库、供应商名称是否正确。</div>';
-}
-function showMissing(miss){
- lastRows=[];
- result.innerHTML='<div class="aqEmpty">⚠ 查询信息不完整，为避免编造数据，请先补充：<br><b style="color:#806395">'+miss.map(esc2).join("</b><br><b style=\"color:#806395\">")+'</b><br>补充后重新点击「查询」。</div>';
-}
-/* ---------- 导出 ---------- */
-function exportCSV(){
- if(!lastRows.length)return;
- var head=lastCols.map(function(c){return c[1]}).join(",");
- var lines=[head];
- lastRows.forEach(function(r){
-  lines.push(lastCols.map(function(c){
-   var v=r[c[0]];v=v==null?"":String(v);
-   return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;
-  }).join(","));
- });
- var csv="\ufeff"+lines.join("\r\n");
- var blob=new Blob([csv],{type:"text/csv;charset=utf-8"});
- var a=document.createElement("a");
- a.href=URL.createObjectURL(blob);
- a.download="采购查询结果_"+(lastTime||"all").replace(/-/g,"")+"_"+Date.now().toString().slice(-6)+".csv";
- document.body.appendChild(a);a.click();document.body.removeChild(a);
- setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
- toast("已导出 "+lastRows.length+" 条记录（CSV，Excel 可直接打开）");
-}
-/* ---------- 详情 ---------- */
-function showDetail(r){
- var box=$("aqDetailList"),title=$("aqDetailTitle");
- title.textContent="采购记录详情 · "+(r.batch||"—");
- var rowsDef=lastCols.concat([["wh","仓库"]]);
- box.innerHTML=rowsDef.map(function(c){
-  var v=r[c[0]];if(c[0]==="amt"&&typeof v==="number")v=v.toFixed(2);
-  if(c[0]==="price"&&typeof v==="number")v=v.toFixed(2);
-  return"<dt>"+esc2(c[1])+"</dt><dd>"+esc2(v==null||v===""?"—":v)+"</dd>";
- }).join("")+(r._real?"<dt>数据来源</dt><dd>飞书在途异常清单（真实数据）</dd>":"<dt>数据来源</dt><dd>演示数据（当前工作台未接入 ERP 采购明细源，接入后此处跳转采购明细详情页）</dd>");
- $("aqDetail").classList.add("show");
-}
-/* ---------- 主流程 ---------- */
 function runQuery(){
- var q=(input.value||"").trim();
- if(!q){result.innerHTML='<div class="aqEmpty">请输入采购查询问题。<br>示例：查看上个月11月马来自营仓尔木萄供应商的采购明细</div>';return}
- var p=parseQuery(q);
- result.innerHTML='<div class="aqStatus">⏳ 正在查询采购数据…</div>';
- setTimeout(function(){
-  if(p.miss.length){showMissing(p.miss);return}
-  if(p.type==="批次号"){
-   var tok=p.batch||p.po;
-   var demo=DEMO.filter(function(r){return r.batch.toLowerCase().indexOf(tok.toLowerCase())>=0});
-   if(demo.length){renderTable(demo,COLS,{type:"批次号（采购明细匹配）",time:p.time,wh:p.wh,sup:p.sup,real:false});return}
-   var real=realBatches(tok);
-   if(real.length){renderTable(real.map(anomalyRow),COLS,{type:"批次号",time:p.time,wh:p.wh,sup:p.sup,real:true});return}
-   showEmpty("批次号");return;
-  }
-  var rows=filterDemo(p);
-  if(!rows.length){showEmpty(p.type);return}
-  renderTable(rows,COLS,{type:p.type,time:p.time,wh:p.wh,sup:p.sup,real:false});
- },500);
+  var q=(input.value||"").trim();
+  if(!q){result.innerHTML='<div class="aqEmpty">请输入采购查询问题。<br>示例：查询上个月马来自营仓尔木萄的采购明细</div>';return}
+  result.innerHTML='<div class="aqStatus">⏳ 正在查询飞书采购数据…</div>';
+  fetch("/api/aiq",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({q:q})})
+  .then(function(r){return r.json()})
+  .then(function(d){
+    if(d&&d.ok&&d.matched>0){render(d);return}
+    if(d&&d.ok){result.innerHTML='<div class="aqEmpty">未在飞书台账中找到相关记录，请尝试更换关键词</div>';return}
+    result.innerHTML='<div class="aqEmpty">⚠ '+(d&&d.msg?hx(d.msg):"查询失败，请稍后重试")+"</div>";
+  })
+  .catch(function(){
+    result.innerHTML='<div class="aqEmpty">⚠ 无法连接本地查询服务（在线版网页不能直连飞书）。<br>请在工作台电脑浏览器打开 <b>http://localhost:8123</b> 后再查询。</div>';
+  });
+}
+function exportCSV(){
+  if(!lastRows.length)return;
+  var head=COLS.map(function(c){return c[1]}).join(",");
+  var lines=[head];
+  lastRows.forEach(function(r){
+    lines.push(COLS.map(function(c){
+      var v=r[c[0]];v=v==null?"":String(v);
+      return /[",\n]/.test(v)?'"'+v.replace(/"/g,'""')+'"':v;
+    }).join(","));
+  });
+  var csv="\ufeff"+lines.join("\r\n");
+  var blob=new Blob([csv],{type:"text/csv;charset=utf-8"});
+  var a=document.createElement("a");
+  a.href=URL.createObjectURL(blob);
+  a.download="飞书采购台账_"+lastTime+"_"+Date.now().toString().slice(-6)+".csv";
+  document.body.appendChild(a);a.click();document.body.removeChild(a);
+  setTimeout(function(){URL.revokeObjectURL(a.href)},2000);
+  toast("已导出 "+lastRows.length+" 条记录（CSV，Excel 可直接打开）");
 }
 fab.addEventListener("click",function(){panel.classList.toggle("open");if(panel.classList.contains("open"))input.focus()});
 $("aqClose").addEventListener("click",function(){panel.classList.remove("open")});
@@ -674,12 +540,14 @@ $("aqSearch").addEventListener("click",runQuery);
 input.addEventListener("keydown",function(e){if(e.key==="Enter")runQuery()});
 $("aqClear").addEventListener("click",function(){input.value="";result.innerHTML="";input.focus()});
 result.addEventListener("click",function(e){
- var d=e.target.closest("[data-aqdetail]");
- if(d){var r=lastRows[+d.dataset.aqdetail];if(r){if(r._real&&r._view){panel.classList.remove("open");setView(r._view);toast("已跳转「在途与在仓」查看批次 "+r.batch)}else showDetail(r)}return}
- if(e.target.id==="aqExport"){exportCSV()}
+  var o=e.target.closest("[data-aqopen]");
+  if(o){
+    var p=o.dataset.aqopen.split("|");
+    if(p[0]&&p[1])window.open(BASE_URL+"?table="+encodeURIComponent(p[0])+"&record="+encodeURIComponent(p[1]),"_blank");
+    return;
+  }
+  if(e.target.id==="aqExport")exportCSV();
 });
-$("aqDetailClose").addEventListener("click",function(){$("aqDetail").classList.remove("show")});
-$("aqDetail").addEventListener("click",function(e){if(e.target.id==="aqDetail")$("aqDetail").classList.remove("show")});
 })();
 </script>
 </body></html>

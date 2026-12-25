@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-25 09:04",
+ "fetchedAt": "2026-12-25 10:30",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -1213,8 +1213,8 @@ window.WB_DATA={
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-24 11:01",
-  "today": "2026-12-24",
+  "fetchedAt": "2026-12-25 10:30",
+  "today": "2026-12-25",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
    {
@@ -1422,8 +1422,13 @@ window.WB_DATA={
    "text": "🔔 签收入库提醒 2026-12-17（4批）\n@崔国强@罗楚浩\n以下批次已签收，请及时做好仓库入库跟踪！\n\n@魏俊锋@林力健 ━━━ 泰国 ━━━\n📦 THP119 - 12.16 派送完成\n📦 THP123 - 12.16 派送完成\n\n@李泽彬 ━━━ 菲律宾 ━━━\n📦 PHLP079（2箱） - 12.17 到仓库\n📦 PHLP080（109箱） - 12.17 到仓库",
    "messageId": "om_x100b7d009e4f38b4c0ec479cc1fcd06"
   },
-  "updatedCount": 4,
-  "missing": []
+  "updatedCount": 0,
+  "missing": [
+   "马来西亚",
+   "越南",
+   "泰国",
+   "菲律宾"
+  ]
  },
  "contracts": [
   {
