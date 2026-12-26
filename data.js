@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-26 11:02",
+ "fetchedAt": "2026-12-26 16:33",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -927,7 +927,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-26 11:02",
+  "generatedAt": "2026-12-26 16:32",
   "counts": {
    "type4": 20,
    "type1": 5,
