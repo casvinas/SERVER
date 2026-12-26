@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-26 10:30",
+ "fetchedAt": "2026-12-26 11:02",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -38,23 +38,36 @@ window.WB_DATA={
   },
   {
    "label": "每周下单金额",
-   "value": 988014.54,
+   "value": 988041.54,
    "note": "当周下单 12.21-12.27 · 每周下单金额表"
   }
  ],
- "tasksToday": [],
- "tasksSoon": [
+ "tasksToday": [
   {
-   "summary": "出口退税项目跟进-附了总结文档，大家跟进情况可以更新到文档里面",
-   "due": "2026-12-27",
-   "dueTime": "21:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=d2835bda-9e90-4c63-9343-cf1b42b638d2"
-  },
+   "summary": "哈萨克正清物流跟进",
+   "due": "2026-12-26",
+   "dueTime": "22:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=f6613f78-3ace-4530-873a-d6dd5fae398b"
+  }
+ ],
+ "tasksSoon": [
   {
    "summary": "马来库存表每天更新在途库存",
    "due": "2026-12-28",
    "dueTime": "12:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=03bef1fc-4e3c-4563-865e-23abfde240d7"
+  },
+  {
+   "summary": "延误的物流每天跟进反馈",
+   "due": "2026-12-28",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=8816cc60-1a12-4363-85d4-f12c64b9c13c"
+  },
+  {
+   "summary": "马来正清物流跟进",
+   "due": "2026-12-28",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=16fd386f-a435-4781-ad18-475cdddaf4c7"
   },
   {
    "summary": "每天早上检查万国一件代发群订单情况",
@@ -81,6 +94,12 @@ window.WB_DATA={
    "url": "https://applink.feishu.cn/client/todo/detail?guid=20109b61-7166-45ab-bfe7-e2ffeb3172b2"
   },
   {
+   "summary": "检查昨日供应商和物流商数据登记",
+   "due": "2026-12-28",
+   "dueTime": "18:30",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=4c24de99-f3e8-4fc8-822c-c297a35171e3"
+  },
+  {
    "summary": "每周物流进度汇总",
    "due": "2026-12-28",
    "dueTime": "19:00",
@@ -97,6 +116,12 @@ window.WB_DATA={
    "due": "2026-12-29",
    "dueTime": "18:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=a9b96be3-ae57-4731-9f69-6d8ebe6be8d8"
+  },
+  {
+   "summary": "出口退税项目跟进-附了总结文档，大家跟进情况可以更新到文档里面",
+   "due": "2026-12-29",
+   "dueTime": "21:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=9cec675d-9755-424c-a90e-20cf99481a0f"
   }
  ],
  "worklog": [],
@@ -147,7 +172,7 @@ window.WB_DATA={
   },
   {
    "project": "墨西哥",
-   "amount": 525854.0,
+   "amount": 525881.0,
    "date": "12-21",
    "done": true
   },
@@ -902,7 +927,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-25 11:45",
+  "generatedAt": "2026-12-26 11:02",
   "counts": {
    "type4": 20,
    "type1": 5,
@@ -1113,23 +1138,23 @@ window.WB_DATA={
   "total": 33
  },
  "news": {
-  "date": "2026-12-25",
-  "generatedAt": "2026-12-25 11:00",
+  "date": "2026-12-26",
+  "generatedAt": "2026-12-26 11:01",
   "sections": [
    {
     "name": "AI 资讯",
     "items": [
      {
-      "title": "OpenAI 推出 Voyager 计划，首批开放 GPT-Ada 用于芯片设计与 GPU 内核优化，仿真中 AI 设计的 RISC-V 核可启动 Linux",
-      "url": "https://www.artificialintelligence-news.com/news/openai-voyager-puts-gpt-ada-to-work-improving-chip-design?trackingcode=IAMSTERDAM"
+      "title": "世界人工智能合作组织正式投入实体化运行，理事会全体会议在上海举行，300 余名创始成员国及国际组织代表与会",
+      "url": "https://world.people.com.cn/n1/2026/1226/c1002-40858215.html"
      },
      {
-      "title": "Anthropic 首个 14 天等待期试点完成：新模型用于能力研究的用量下降约 98%，安全研究不受影响",
-      "url": "https://www.timesofai.com/news/anthropic-14-day-ai-waiting-period-capability-research"
+      "title": "2026 年成为中国“词元出海”元年：国产大模型经 API 向境外输出推理服务，已在全国超 20 个城市布局，OpenRouter 上中国模型周词元调用量连续 30 余周超美国",
+      "url": "https://news.gmw.cn/2026-12/26/content_39176108.htm"
      },
      {
-      "title": "英伟达、SpaceX 加入前沿模型论坛，AI 安全治理从企业自定规则转向行业协同（事故上报框架）",
-      "url": "https://news.qq.com/rain/a/20261225A050U600"
+      "title": "“AI 数学家”袭来：AI 合作证明黎曼猜想引发数学界关注，丘成桐称“数学进入了一个新的纪元”",
+      "url": "https://finance.people.com.cn/n1/2026/1226/c1004-40858229.html"
      }
     ]
    },
@@ -1137,16 +1162,16 @@ window.WB_DATA={
     "name": "飞书多维表技巧",
     "items": [
      {
-      "title": "双向关联字段使用技巧：两表自动互相关联，一处更新双向同步，适合任务↔项目、父子记录等场景",
-      "url": "https://feishu.cn/hc/zh-CN/articles/653027931590"
+      "title": "多维表格 AI 字段捷径：把分类、翻译、信息提取、总结等高频 AI 能力封装进字段，自动更新、每月有免费额度",
+      "url": "https://www.feishu.cn/hc/zh-CN/articles/464880997049-%E4%BD%BF%E7%94%A8%E5%A4%9A%E7%BB%B4%E8%A1%A8%E6%A0%BC-ai-%E5%AD%97%E6%AE%B5%E6%8D%B7%E5%BE%84"
      },
      {
-      "title": "多维表格填色功能：按条件为单元格/整行/整列填色突出重点，支持 AI 智能配色，单视图最多 50 个条件",
+      "title": "智能搭建多维表格工作流：在“工作流 > 通过 AI 创建”里用一句话描述需求即可生成自动化流程，也可对单个节点智能填充",
+      "url": "https://www.feishu.cn/hc/zh-CN/articles/317606642838-%E6%99%BA%E8%83%BD%E6%90%AD%E5%BB%BA%E5%A4%9A%E7%BB%B4%E8%A1%A8%E6%A0%BC%E5%B7%A5%E4%BD%9C%E6%B5%81"
+     },
+     {
+      "title": "多维表格填色功能：按条件对单元格/整行/整列填色，支持 AI 智能配色，单视图最多 50 个填色条件",
       "url": "https://www.feishu.net/hc/zh-CN/articles/790479013597"
-     },
-     {
-      "title": "多维表格查询页面：分享一个页面让他人按条件查询记录，还能控制字段可读/可编辑权限，无需暴露整张表",
-      "url": "https://www.larkenterprise.com/hc/zh-CN/articles/401851310424"
      }
     ]
    },
@@ -1154,16 +1179,16 @@ window.WB_DATA={
     "name": "WorkBuddy",
     "items": [
      {
-      "title": "WorkBuddy 12 月大更新 10 个必学功能：临时对话、电脑操控 ComputerUse、手机远程控制、截图提问、iWork 三件套、定时任务等",
-      "url": "https://cloud.tencent.com/developer/article/2810162"
+      "title": "Buddy One 全家桶实测：WorkBuddy 打通腾讯会议、群消息与 ima 知识库，会后自动抽待办落腾讯文档",
+      "url": "https://cloud.tencent.com/developer/article/2813128?policyId=1004"
      },
      {
-      "title": "WorkBuddy 接入苹果 Keynote/Pages/Numbers 三件套，可在原窗口直接读改已打开的文档（需 macOS 27+，Beta）",
-      "url": "http://workbuuddy.cn/news/workbuddy-apple-iwork-20261209"
+      "title": "WorkBuddy“电脑操控”(Computer Use) 上线：无需接口即可识别界面完成点击输入，客户端 5.11.0+ 可开启",
+      "url": "http://workbuuddy.cn/news/workbuddy-computer-use-20261123"
      },
      {
-      "title": "WorkBuddy 新人 2000 积分攻略与三大模式实测：Plan 复杂任务、Craft 单点执行、Ask 纯问答，附省积分技巧",
-      "url": "https://developer.cloud.tencent.com/article/2818383"
+      "title": "教程：用 WorkBuddy 知识库把销售话术 SOP 变成随问随答的 AI 助手，培训周期从 2 周压到 3 天",
+      "url": "https://workbuddy.fenyai.com/blog/sales-script-assistant-20260721"
      }
     ]
    },
@@ -1171,23 +1196,23 @@ window.WB_DATA={
     "name": "跨境物流",
     "items": [
      {
-      "title": "货代企业接连拖欠大额运费，清关行/拆柜公司扣货引发跨境物流停滞，年底资金链风险集中暴露",
-      "url": "https://www.cifnews.com/news/b54b90a74bf9"
+      "title": "全球电商周报：MSC、达飞上调亚洲至北欧 FAK 报价至 7000 美元/40 尺柜，SCFI 连涨四周美线涨约 6%",
+      "url": "https://www.amz123.com/t/LHJ50Q6S"
      },
      {
-      "title": "胡塞武装警告打击沙特红海全境港口，吉达港待泊船舶减少四成，航运保险成本跳升",
-      "url": "https://www.cifnews.com/news/e0c411f6da19"
+      "title": "中欧电商货运路向何方：欧盟取消 150 欧元免税后低值包裹锐减，履约模式从直邮空运转向海外仓备货",
+      "url": "http://www.caacnews.com.cn/1/tbtj_/202612/t20261223_1399161.html"
      },
      {
-      "title": "中国—东盟自贸区 3.0 版 12 月 1 日生效，聚焦数字、绿色、供应链与智慧海关通关便利（非普遍降税）",
-      "url": "https://www.cifnews.com/news/e0b0b67eb7f0"
+      "title": "苏伊士航线 12 月重启：马士基与赫伯罗特分批回归致欧洲大港堵船，运价不降反涨，早春节补货需分批锁舱",
+      "url": "https://m.eservicesgroup.com.cn/news/188987"
      }
     ]
    }
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-26 10:30",
+  "fetchedAt": "2026-12-26 11:02",
   "today": "2026-12-26",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
