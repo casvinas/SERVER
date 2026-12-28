@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-28 08:57",
+ "fetchedAt": "2026-12-28 09:01",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -96,6 +96,12 @@ window.WB_DATA={
    "due": "2026-12-28",
    "dueTime": "19:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=d1f59641-eed6-4845-afd9-cc465e2cc662"
+  },
+  {
+   "summary": "哈萨克正清物流跟进",
+   "due": "2026-12-28",
+   "dueTime": "22:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=df41a9c5-30d2-4118-a344-7dedaac56960"
   }
  ],
  "tasksSoon": [
@@ -142,7 +148,120 @@ window.WB_DATA={
    "url": "https://applink.feishu.cn/client/todo/detail?guid=ee282643-c19d-43c0-9feb-de0511dbb794"
   }
  ],
- "worklog": [],
+ "worklog": [
+  {
+   "seq": 1,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "备用金台账更新",
+   "done": ""
+  },
+  {
+   "seq": 2,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "巴西宠物/哈萨克正清报价",
+   "done": ""
+  },
+  {
+   "seq": 3,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "WB/MIMO-拓展更多的检查",
+   "done": ""
+  },
+  {
+   "seq": 4,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "哈萨克化毛膏鹰路正清-等待兽医证",
+   "done": ""
+  },
+  {
+   "seq": 5,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "跟进马来正报报关单及合同文件-第二批正出灰入",
+   "done": ""
+  },
+  {
+   "seq": 6,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "万国一件代发检查异常、充值及仓租情况",
+   "done": ""
+  },
+  {
+   "seq": 7,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "检查马来在途库存更新进电子表",
+   "done": ""
+  },
+  {
+   "seq": 8,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "新顺顺-轩翔余额检查",
+   "done": ""
+  },
+  {
+   "seq": 9,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "墨西哥俏贝丽揽收情况及费用",
+   "done": ""
+  },
+  {
+   "seq": 10,
+   "level": "重-紧",
+   "when": "每周一",
+   "content": "上周工作汇总",
+   "done": ""
+  },
+  {
+   "seq": 11,
+   "level": "重-紧",
+   "when": "每周一",
+   "content": "每周一更新在途时间和数据-各项目",
+   "done": ""
+  },
+  {
+   "seq": 12,
+   "level": "重-紧",
+   "when": "每周一",
+   "content": "上周物流情况汇总",
+   "done": ""
+  },
+  {
+   "seq": 13,
+   "level": "重-紧",
+   "when": "每周一",
+   "content": "管理层会议",
+   "done": ""
+  },
+  {
+   "seq": 14,
+   "level": "重-紧",
+   "when": "每周一",
+   "content": "采购建议",
+   "done": ""
+  },
+  {
+   "seq": 15,
+   "level": "重-紧",
+   "when": "每周一",
+   "content": "俏贝丽采购对接会议",
+   "done": ""
+  },
+  {
+   "seq": 16,
+   "level": "重-紧",
+   "when": "每周一",
+   "content": "AI会议",
+   "done": ""
+  }
+ ],
  "planLast": [
   {
    "project": "马来",
@@ -166,7 +285,7 @@ window.WB_DATA={
    "project": "俏贝丽-泰国",
    "amount": 65301.2,
    "date": "12-21",
-   "done": false
+   "done": true
   },
   {
    "project": "俏贝丽-马来",
@@ -184,15 +303,13 @@ window.WB_DATA={
    "project": "俏贝丽-越南",
    "amount": 21298.06,
    "date": "12-21",
-   "done": false
+   "done": true
   }
  ],
  "planThis": [],
  "planOpen": {
   "last": [
-   "俏贝丽-泰国",
    "俏贝丽-菲律宾",
-   "俏贝丽-越南",
    "墨西哥 (俏贝丽)",
    "马来"
   ],
@@ -923,7 +1040,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-25",
-  "generatedAt": "2026-12-26 16:32",
+  "generatedAt": "2026-12-28 08:59",
   "counts": {
    "type4": 20,
    "type1": 5,
@@ -1134,23 +1251,23 @@ window.WB_DATA={
   "total": 33
  },
  "news": {
-  "date": "2026-12-26",
-  "generatedAt": "2026-12-26 11:01",
+  "date": "2026-12-28",
+  "generatedAt": "2026-12-28 09:00",
   "sections": [
    {
     "name": "AI 资讯",
     "items": [
      {
-      "title": "世界人工智能合作组织正式投入实体化运行，理事会全体会议在上海举行，300 余名创始成员国及国际组织代表与会",
-      "url": "https://world.people.com.cn/n1/2026/1226/c1002-40858215.html"
+      "title": "大模型巨头竞逐“物理AI”：IDC预计2026年全球人形机器人出货量约7万台，较2025年增长289%",
+      "url": "https://www.163.com/dy/article/LF6Q2F2N0512B07B.html"
      },
      {
-      "title": "2026 年成为中国“词元出海”元年：国产大模型经 API 向境外输出推理服务，已在全国超 20 个城市布局，OpenRouter 上中国模型周词元调用量连续 30 余周超美国",
-      "url": "https://news.gmw.cn/2026-12/26/content_39176108.htm"
+      "title": "中央经济工作会议提出深入推进“人工智能+”行动，光明日报刊发评论：让AI发展潜能转化为经济社会实效",
+      "url": "https://news.gmw.cn/2026-12/28/content_39177210.htm"
      },
      {
-      "title": "“AI 数学家”袭来：AI 合作证明黎曼猜想引发数学界关注，丘成桐称“数学进入了一个新的纪元”",
-      "url": "https://finance.people.com.cn/n1/2026/1226/c1004-40858229.html"
+      "title": "停用Claude背后：科研AI进入“数据主权”校验期，数据边界与模型可审计性被推上前台",
+      "url": "https://news.qq.com/rain/a/20261228A03Z0T00"
      }
     ]
    },
@@ -1158,16 +1275,16 @@ window.WB_DATA={
     "name": "飞书多维表技巧",
     "items": [
      {
-      "title": "多维表格 AI 字段捷径：把分类、翻译、信息提取、总结等高频 AI 能力封装进字段，自动更新、每月有免费额度",
-      "url": "https://www.feishu.cn/hc/zh-CN/articles/464880997049-%E4%BD%BF%E7%94%A8%E5%A4%9A%E7%BB%B4%E8%A1%A8%E6%A0%BC-ai-%E5%AD%97%E6%AE%B5%E6%8D%B7%E5%BE%84"
-     },
-     {
-      "title": "智能搭建多维表格工作流：在“工作流 > 通过 AI 创建”里用一句话描述需求即可生成自动化流程，也可对单个节点智能填充",
+      "title": "技巧：用“AI 创建”智能搭建多维表格工作流，支持描述需求自动生成流程与节点智能填充",
       "url": "https://www.feishu.cn/hc/zh-CN/articles/317606642838-%E6%99%BA%E8%83%BD%E6%90%AD%E5%BB%BA%E5%A4%9A%E7%BB%B4%E8%A1%A8%E6%A0%BC%E5%B7%A5%E4%BD%9C%E6%B5%81"
      },
      {
-      "title": "多维表格填色功能：按条件对单元格/整行/整列填色，支持 AI 智能配色，单视图最多 50 个填色条件",
-      "url": "https://www.feishu.net/hc/zh-CN/articles/790479013597"
+      "title": "技巧：多维表格归档表支持100万行，可归档已关单订单/已结束项目，只读但支持筛选与仪表盘统计",
+      "url": "http://helpdesk.feishu.cn/hc/zh-CN/articles/899737788817"
+     },
+     {
+      "title": "技巧：用“查询页面”让他人按条件查询数据而无需进入表格，支持模糊搜索与结果页直接新增/编辑",
+      "url": "https://www.feishu.cn/hc/zh-CN/articles/401851310424-%E4%BD%BF%E7%94%A8%E5%A4%9A%E7%BB%B4%E8%A1%A8%E6%A0%BC%E6%9F%A5%E8%AF%A2%E9%A1%B5%E9%9D%A2"
      }
     ]
    },
@@ -1175,16 +1292,16 @@ window.WB_DATA={
     "name": "WorkBuddy",
     "items": [
      {
-      "title": "Buddy One 全家桶实测：WorkBuddy 打通腾讯会议、群消息与 ima 知识库，会后自动抽待办落腾讯文档",
-      "url": "https://cloud.tencent.com/developer/article/2813128?policyId=1004"
+      "title": "WorkBuddy桌宠上线：实验室开启“桌面 Buddy”后可将 Buddy 猫一键添加到桌面（Beta）",
+      "url": "http://baijiahao.baidu.com/s?id=1885765946467474784&wfr=spider&for=pc"
      },
      {
-      "title": "WorkBuddy“电脑操控”(Computer Use) 上线：无需接口即可识别界面完成点击输入，客户端 5.11.0+ 可开启",
-      "url": "http://workbuuddy.cn/news/workbuddy-computer-use-20261123"
+      "title": "技巧：WorkBuddy自动化功能保姆级教程——链式调用、记忆注入与错误兜底写法",
+      "url": "https://cloud.tencent.com/developer/article/2699172"
      },
      {
-      "title": "教程：用 WorkBuddy 知识库把销售话术 SOP 变成随问随答的 AI 助手，培训周期从 2 周压到 3 天",
-      "url": "https://workbuddy.fenyai.com/blog/sales-script-assistant-20260721"
+      "title": "技巧：WorkBuddy 个人工作台一键生成 app 的模板与制作流程",
+      "url": "https://cloud.tencent.com/developer/article/2720607"
      }
     ]
    },
@@ -1192,23 +1309,23 @@ window.WB_DATA={
     "name": "跨境物流",
     "items": [
      {
-      "title": "全球电商周报：MSC、达飞上调亚洲至北欧 FAK 报价至 7000 美元/40 尺柜，SCFI 连涨四周美线涨约 6%",
-      "url": "https://www.amz123.com/t/LHJ50Q6S"
+      "title": "MSC、达飞宣布涨价：北欧航线涨25%（40尺柜5600→7000美元），地中海方向最高至10500美元",
+      "url": "http://baijiahao.baidu.com/s?id=1884803937353190175&wfr=spider&for=pc"
      },
      {
-      "title": "中欧电商货运路向何方：欧盟取消 150 欧元免税后低值包裹锐减，履约模式从直邮空运转向海外仓备货",
-      "url": "http://www.caacnews.com.cn/1/tbtj_/202612/t20261223_1399161.html"
+      "title": "集运市场超预期强势：12月18日SCFI报3812.91点，周涨2.6%，欧线即期订舱价继续上行",
+      "url": "http://baijiahao.baidu.com/s?id=1885141817213124386&wfr=spider&for=pc"
      },
      {
-      "title": "苏伊士航线 12 月重启：马士基与赫伯罗特分批回归致欧洲大港堵船，运价不降反涨，早春节补货需分批锁舱",
-      "url": "https://m.eservicesgroup.com.cn/news/188987"
+      "title": "12月海运运价分化：欧线涨约三成、美线反而在跌，12月中旬调价窗口开启",
+      "url": "https://baijiahao.baidu.com/s?id=1884898293325179963&wfr=spider&for=pc"
      }
     ]
    }
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-28 08:57",
+  "fetchedAt": "2026-12-28 09:00",
   "today": "2026-12-28",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
@@ -1863,7 +1980,7 @@ window.WB_DATA={
    ],
    "cycle": "出账单即结",
    "batches": "60",
-   "freight": "346559.37"
+   "freight": "349534.03"
   },
   {
    "short": "超时代",
@@ -1874,7 +1991,7 @@ window.WB_DATA={
     "泰国"
    ],
    "cycle": "月结",
-   "batches": "75",
+   "batches": "76",
    "freight": "179661.58"
   },
   {
