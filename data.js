@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-31 10:30",
+ "fetchedAt": "2026-12-31 11:02",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -38,7 +38,7 @@ window.WB_DATA={
   },
   {
    "label": "每周下单金额",
-   "value": 173476.3,
+   "value": 229277.21,
    "note": "当周下单 12.28-01.03 · 每周下单金额表"
   }
  ],
@@ -48,6 +48,12 @@ window.WB_DATA={
    "due": "2026-12-31",
    "dueTime": "12:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=4b7f2444-522f-47aa-9623-cc2b561c587d"
+  },
+  {
+   "summary": "马来正清物流跟进",
+   "due": "2026-12-31",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=97e68e66-5890-45b8-82df-957a358e2fe8"
   },
   {
    "summary": "延误的物流每天跟进反馈",
@@ -68,10 +74,22 @@ window.WB_DATA={
    "url": "https://applink.feishu.cn/client/todo/detail?guid=ee282643-c19d-43c0-9feb-de0511dbb794"
   },
   {
+   "summary": "检查昨日供应商和物流商数据登记",
+   "due": "2026-12-31",
+   "dueTime": "18:30",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=d3bd9193-8e6c-4c47-ad81-5c1d9b7e50a8"
+  },
+  {
    "summary": "出口退税项目跟进-附了总结文档，大家跟进情况可以更新到文档里面",
    "due": "2026-12-31",
    "dueTime": "21:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=e77e3a03-0e34-4828-80c9-2ba5d6bc53cb"
+  },
+  {
+   "summary": "哈萨克正清物流跟进",
+   "due": "2026-12-31",
+   "dueTime": "22:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=7710d19e-b8d0-4b3b-b359-c503fb1bd95e"
   },
   {
    "summary": "巴西进出口跟进",
@@ -172,7 +190,78 @@ window.WB_DATA={
    "url": "https://applink.feishu.cn/client/todo/detail?guid=4a252742-4202-4ee8-85fa-cd8d77b3651a"
   }
  ],
- "worklog": [],
+ "worklog": [
+  {
+   "seq": 1,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "备用金台账更新",
+   "done": ""
+  },
+  {
+   "seq": 2,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "巴西宠物/哈萨克正清报价",
+   "done": ""
+  },
+  {
+   "seq": 3,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "WB/MIMO-拓展更多的检查",
+   "done": ""
+  },
+  {
+   "seq": 4,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "哈萨克化毛膏鹰路正清-等待兽医证",
+   "done": ""
+  },
+  {
+   "seq": 5,
+   "level": "重-紧",
+   "when": "长期",
+   "content": "跟进马来正报报关单及合同文件",
+   "done": ""
+  },
+  {
+   "seq": 6,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "万国一件代发检查异常、充值及仓租情况",
+   "done": ""
+  },
+  {
+   "seq": 7,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "检查马来在途库存更新进电子表",
+   "done": ""
+  },
+  {
+   "seq": 8,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "新顺顺-轩翔余额检查",
+   "done": ""
+  },
+  {
+   "seq": 9,
+   "level": "重-紧",
+   "when": "每天早上",
+   "content": "墨西哥俏贝丽揽收情况及费用",
+   "done": ""
+  },
+  {
+   "seq": 10,
+   "level": "重-紧",
+   "when": "今天内",
+   "content": "巴西陈煌发邮件",
+   "done": ""
+  }
+ ],
  "planLast": [
   {
    "project": "马来",
@@ -190,7 +279,7 @@ window.WB_DATA={
    "project": "墨西哥 (俏贝丽)",
    "amount": 20846.32,
    "date": "12-21",
-   "done": false
+   "done": true
   },
   {
    "project": "俏贝丽-泰国",
@@ -208,7 +297,7 @@ window.WB_DATA={
    "project": "俏贝丽-菲律宾",
    "amount": 13899.32,
    "date": "12-21",
-   "done": false
+   "done": true
   },
   {
    "project": "俏贝丽-越南",
@@ -223,15 +312,48 @@ window.WB_DATA={
    "amount": 173476.3,
    "date": "12-28",
    "done": true
+  },
+  {
+   "project": "马来",
+   "amount": 45000.0,
+   "date": "12-28",
+   "done": false
+  },
+  {
+   "project": "俏贝丽-泰国",
+   "amount": 333.45,
+   "date": "12-28",
+   "done": false
+  },
+  {
+   "project": "俏贝丽-马来",
+   "amount": 1431.78,
+   "date": "12-28",
+   "done": true
+  },
+  {
+   "project": "俏贝丽-菲律宾",
+   "amount": 7466.08,
+   "date": "12-28",
+   "done": false
+  },
+  {
+   "project": "俏贝丽-越南",
+   "amount": 1569.6,
+   "date": "12-28",
+   "done": false
   }
  ],
  "planOpen": {
   "last": [
-   "俏贝丽-菲律宾",
-   "墨西哥 (俏贝丽)",
    "马来"
   ],
-  "this": []
+  "this": [
+   "俏贝丽-泰国",
+   "俏贝丽-菲律宾",
+   "俏贝丽-越南",
+   "马来"
+  ]
  },
  "anomalies": [
   {
@@ -584,8 +706,8 @@ window.WB_DATA={
  "settle": [
   {
    "project": "墨西哥",
-   "amount": 172256.35,
-   "count": 34
+   "amount": 148886.35,
+   "count": 30
   },
   {
    "project": "俏贝丽-越南",
@@ -623,7 +745,7 @@ window.WB_DATA={
    "count": 929
   }
  ],
- "settleTotal": 388459.12,
+ "settleTotal": 365089.12,
  "suppliers": [
   {
    "name": "恩平市声顿电子科技有限公司",
@@ -1048,7 +1170,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2026-12-31",
-  "generatedAt": "2026-12-31 09:05",
+  "generatedAt": "2026-12-31 11:02",
   "counts": {
    "type4": 4,
    "type1": 3,
@@ -1259,27 +1381,27 @@ window.WB_DATA={
   "total": 33
  },
  "news": {
-  "date": "2026-12-30",
-  "generatedAt": "2026-12-30 11:00",
+  "date": "2026-12-31",
+  "generatedAt": "2026-12-31 11:01",
   "sections": [
    {
     "name": "AI 资讯",
     "items": [
      {
-      "title": "谷歌测试环境遭入侵，Gemini 4 Hydrogen 与 Gemini 4 Carbon 两款模型代码副本外泄，无证据显示训练数据或未发布模型受影响",
-      "url": "https://news.qq.com/rain/a/20261230A04NVM00"
+      "title": "数智早参：纬钛发布全球首款视触觉数采手套；亚马逊AI支出激增至债务2719亿美元居美企首位；网易LobsterAI报告称办公Agent四季度算力消耗达一季度397倍",
+      "url": "https://news.qq.com/rain/a/20261231A03CS500"
      },
      {
-      "title": "路透：谷歌预计 2027 年 AI 芯片产量将追平英伟达，Meta 已敲定租用谷歌 TPU 大部分算力",
-      "url": "https://tech.ifeng.com/c/8zGe8eigk2N"
+      "title": "全球科技早参：Anthropic挫败多起类似谷歌的网络攻击；五巨头2027年资本开支预计1.2万亿美元，超标普500其余公司总和",
+      "url": "https://news.qq.com/rain/a/20261231A03MRS00"
      },
      {
-      "title": "美国五大 AI 巨头 CEO 首次同台，马斯克、Altman、Amodei、Pichai、扎克伯格已同意 2 月 9 日出席国会 AI 听证会",
-      "url": "https://www.163.com/dy/article/LFCLAMKO05198NMR.html"
+      "title": "视频大模型12月密集迭代：阿里HappyWan、快手Kling4.5、爱诗PixVerse V7、字节Seedance2.6集中上新，45秒生成成行业标配",
+      "url": "https://www.163.com/dy/article/LFF854IH053469RG.html"
      },
      {
-      "title": "英伟达预训练研究员：总参数约 2 万亿的 Nemotron 模型开发中，预计 2027 年发布",
-      "url": "https://www.163.com/dy/article/LFCLAMKO05198NMR.html"
+      "title": "微软AI负责人苏莱曼发布2027年15项预测：或发生重大AI失控事件，AI诊断有望超越顶尖医生",
+      "url": "https://finance.sina.com.cn/stock/usstock/c/2026-12-31/doc-inkfynvn8992398.shtml"
      }
     ]
    },
@@ -1287,20 +1409,20 @@ window.WB_DATA={
     "name": "飞书多维表技巧",
     "items": [
      {
-      "title": "使用多维表格双向关联字段：两表互相追溯、标签系统与跨表查看整行数据的玩法",
-      "url": "https://www.feishu.cn/hc/zh-CN/zh-CN/articles/653027931590"
-     },
-     {
-      "title": "智能搭建多维表格工作流：用 AI 对话自动生成/修改工作流，支持智能填充节点",
+      "title": "多维表格AI智能搭建工作流：用自然语言描述触发条件与任务，AI自动配置节点并可对话修改",
       "url": "https://www.feishu.cn/hc/zh-CN/articles/317606642838-%E6%99%BA%E8%83%BD%E6%90%AD%E5%BB%BA%E5%A4%9A%E7%BB%B4%E8%A1%A8%E6%A0%BC%E5%B7%A5%E4%BD%9C%E6%B5%81"
      },
      {
-      "title": "使用工作流的循环功能：对数组数据依次处理，实现待办定向推送等批量操作",
-      "url": "https://www.feishu.cn/hc/zh-CN/articles/998420967277-%E4%BD%BF%E7%94%A8%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%9A%84%E5%BE%AA%E7%8E%AF%E5%8A%9F%E8%83%BD"
+      "title": "多维表格「工作流」保姆级教学：用“接收到飞书消息时”触发，关键词命中自动入表/回复统计",
+      "url": "https://larkenterprise.com/content/article/7595146589556788441"
      },
      {
-      "title": "使用多维表格查询页面：无需进表即可按条件查询记录，可分享给他人查询/编辑",
-      "url": "https://www.larkenterprise.com/hc/zh-CN/articles/401851310424"
+      "title": "字段捷径技巧：新建字段选“字段捷径”，AI分类、智能打标、信息提取、翻译总结免公式即配即用",
+      "url": "https://gofarlic.com/techArticleDetail?noticeId=441476"
+     },
+     {
+      "title": "视图分层替代多Sheet堆砌：同一批数据按角色建视图，配合自动化规则让状态变更自动发通知",
+      "url": "https://larkenterprise.com/content/article/7591434423036300489"
      }
     ]
    },
@@ -1308,16 +1430,20 @@ window.WB_DATA={
     "name": "WorkBuddy",
     "items": [
      {
-      "title": "WorkBuddy 5.14.2 版本发布（2026-12-29，灰度中）：优化联网搜索与网页读取速度、表格处理支持导出 JSON/CSV、桌面 Buddy 快捷输入体验",
-      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog"
+      "title": "WorkBuddy获评“年度最佳AI投研助手”：250多家金融机构落地，11月多端访问量达1.94亿次",
+      "url": "http://workbuuddy.cn/news/workbuddy-finance-research-20261226"
      },
      {
-      "title": "WorkBuddy 5.14.1 版本发布（2026-12-25）：优化定时任务列表加载、修复连接器首次连接卡住等问题",
-      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog?utm_source=aiidelist.com"
+      "title": "桌面AI Agent实战：批量读PDF文献、会议纪要转复盘看板、CSV清洗出交互图表；新人2000积分活动12月31日截止",
+      "url": "https://cloud.tencent.com/developer/article/2821212"
      },
      {
-      "title": "WorkBuddy 5.14.0 版本发布（2026-12-23）：新增资料库思维导图/流程图、任务产物自动同步、多设备同时登录与远程设备管理",
-      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog-5.14.0"
+      "title": "WorkBuddy鸿蒙PC端解析：8万+技能适配应用沙箱，用AI开发AI缩短研发周期",
+      "url": "https://developer.cloud.tencent.com/article/2822490"
+     },
+     {
+      "title": "12月29日广州举办WorkBuddy企业组织提效实战培训会：Agent编排、Skill沉淀与FDE现场交付",
+      "url": "https://www.sohu.com/a/1121833709_531054"
      }
     ]
    },
@@ -1325,27 +1451,27 @@ window.WB_DATA={
     "name": "跨境物流",
     "items": [
      {
-      "title": "苏伊士航线复航近七成：欧洲大港集中靠泊拥堵，2027 年亚欧运价或下行约三成",
-      "url": "https://eservicesgroup.com.cn/news/189676.html"
+      "title": "地中海航运印巴红海线开启宁波口岸首航，周班运营全程约42天，预计每月带来约1.6万标箱增量",
+      "url": "http://ningbo.customs.gov.cn/ningbo_customs/2026-12/28/article_2026122817292935877.html"
      },
      {
-      "title": "2026 年末全球跨境物流附加费盘点：马士基 PSS 一个月三轮上调至 40 尺柜 2000 美元",
-      "url": "https://label.sfcservice.com/message-9952.html"
+      "title": "预警：俄线舱位告急，中国至圣彼得堡40尺柜报价达8500-8900美元，2027年1月上半月舱位几乎订满",
+      "url": "https://www.ccpitzj.gov.cn/col/col1229557691/art/2026/art_9cf48023751b449a901554d42dd145dd.html"
      },
      {
-      "title": "马士基 12 月大柜加收 1500 美元、地中海 2000 美元，欧盟严查货描与 6 位 HS 编码",
-      "url": "https://m.eservicesgroup.com.cn/news/189732"
+      "title": "多艘集装箱船跳港上海/宁波/天津/青岛/厦门，拉美线部分货物改在釜山卸船",
+      "url": "https://www.ccpitzj.gov.cn/col/col1229557691/art/2026/art_401d687365904e22be1d98f21bf81304.html"
      },
      {
-      "title": "以星 ZX3 美西电商快线首航厦门港：福建唯一直航洛杉矶，最快 15.5 天提柜",
-      "url": "https://news.qq.com/rain/a/20261206A06GNL00"
+      "title": "加纳12月1日起清关与船公司放货分离，“无单放货”风险陡增，MSC、马士基、达飞接连预警",
+      "url": "https://www.ccpitzj.gov.cn/col/col1229557691/art/2026/art_e3a1d4eeaa054b7d828562a447c0b26a.html"
      }
     ]
    }
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-31 10:30",
+  "fetchedAt": "2026-12-31 11:02",
   "today": "2026-12-31",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
@@ -1965,8 +2091,8 @@ window.WB_DATA={
     "马来"
    ],
    "cycle": "月结",
-   "batches": "106",
-   "freight": "354125.77"
+   "batches": "108",
+   "freight": "366194.81"
   },
   {
    "short": "天帆",
@@ -1977,8 +2103,8 @@ window.WB_DATA={
     "马来"
    ],
    "cycle": "到货结款后派送",
-   "batches": "12",
-   "freight": "39125"
+   "batches": "13",
+   "freight": "48938.6"
   },
   {
    "short": "顺百通",
