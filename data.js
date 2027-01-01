@@ -1,40 +1,40 @@
 window.WB_DATA={
- "fetchedAt": "2026-12-31 11:02",
+ "fetchedAt": "2027-01-01 11:42",
  "kpis": [
   {
    "label": "当月下单金额",
    "value": 1065420.43,
-   "note": "各项目2026年当月下单金额 · 2026-12"
+   "note": "各项目2026年当月下单金额 · 2027-01"
   },
   {
    "label": "当月未交货金额",
    "value": 596463.62,
-   "note": "各项目2026年当月未交货金额 · 2026-12"
+   "note": "各项目2026年当月未交货金额 · 2027-01"
   },
   {
    "label": "当月海外仓收货金额",
    "value": 207915.22,
-   "note": "各项目2026年当月海外仓收货 · 2026-12"
+   "note": "各项目2026年当月海外仓收货 · 2027-01"
   },
   {
    "label": "当月海外在途金额",
    "value": 430111.53,
-   "note": "各项目2026年当月海外在途 · 2026-12"
+   "note": "各项目2026年当月海外在途 · 2027-01"
   },
   {
    "label": "2026累计欠款总额",
    "value": 4073653.87,
-   "note": "各项目2026年累计欠款总额 · 2026-12"
+   "note": "各项目2026年累计欠款总额 · 2027-01"
   },
   {
    "label": "当月实际应付",
    "value": 391121.58,
-   "note": "各项目2026年当月实际应付 · 2026-12"
+   "note": "各项目2026年当月实际应付 · 2027-01"
   },
   {
    "label": "当月付货款金额",
    "value": 697161.8,
-   "note": "各项目2026年当月付货款 · 2026-12"
+   "note": "各项目2026年当月付货款 · 2027-01"
   },
   {
    "label": "每周下单金额",
@@ -43,62 +43,6 @@ window.WB_DATA={
   }
  ],
  "tasksToday": [
-  {
-   "summary": "马来库存表每天更新在途库存",
-   "due": "2026-12-31",
-   "dueTime": "12:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=4b7f2444-522f-47aa-9623-cc2b561c587d"
-  },
-  {
-   "summary": "马来正清物流跟进",
-   "due": "2026-12-31",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=97e68e66-5890-45b8-82df-957a358e2fe8"
-  },
-  {
-   "summary": "延误的物流每天跟进反馈",
-   "due": "2026-12-31",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=82199f20-a53a-4cd0-9832-6f8021e5f153"
-  },
-  {
-   "summary": "每天早上检查万国一件代发群订单情况",
-   "due": "2026-12-31",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=d9d494ee-cd84-4df8-9047-26cfc69310ed"
-  },
-  {
-   "summary": "完成上周五-本周四的下单检查",
-   "due": "2026-12-31",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=ee282643-c19d-43c0-9feb-de0511dbb794"
-  },
-  {
-   "summary": "检查昨日供应商和物流商数据登记",
-   "due": "2026-12-31",
-   "dueTime": "18:30",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=d3bd9193-8e6c-4c47-ad81-5c1d9b7e50a8"
-  },
-  {
-   "summary": "出口退税项目跟进-附了总结文档，大家跟进情况可以更新到文档里面",
-   "due": "2026-12-31",
-   "dueTime": "21:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=e77e3a03-0e34-4828-80c9-2ba5d6bc53cb"
-  },
-  {
-   "summary": "哈萨克正清物流跟进",
-   "due": "2026-12-31",
-   "dueTime": "22:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=7710d19e-b8d0-4b3b-b359-c503fb1bd95e"
-  },
-  {
-   "summary": "巴西进出口跟进",
-   "due": "2026-12-31",
-   "dueTime": "23:30",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=8de8a1d9-417c-40f2-bdef-65aff489a3eb"
-  }
- ],
- "tasksSoon": [
   {
    "summary": "墨西哥俏贝丽-万国仓库存清单导出",
    "due": "2027-01-01",
@@ -188,80 +132,77 @@ window.WB_DATA={
    "due": "2027-01-01",
    "dueTime": "18:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=4a252742-4202-4ee8-85fa-cd8d77b3651a"
+  },
+  {
+   "summary": "供应链-上月仓库库存导出",
+   "due": "2027-01-01",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=7f8825cc-bcae-49b9-afaf-0dadbf903fbc"
+  },
+  {
+   "summary": "部门AI进度汇报",
+   "due": "2027-01-01",
+   "dueTime": "22:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=9528fd95-a2c1-4afc-abc3-afa98866a8b6"
   }
  ],
- "worklog": [
+ "tasksSoon": [
   {
-   "seq": 1,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "备用金台账更新",
-   "done": ""
+   "summary": "俏贝丽更新上月成本表（各国）",
+   "due": "2027-01-02",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=9e1bd8b1-291e-4d94-a3af-473d0a4a8dd6"
   },
   {
-   "seq": 2,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "巴西宠物/哈萨克正清报价",
-   "done": ""
+   "summary": "墨西哥俏贝丽-导万国云仓账单",
+   "due": "2027-01-03",
+   "dueTime": "23:30",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=03cd6199-9909-4f7c-a3be-785b6dc7bbbf"
   },
   {
-   "seq": 3,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "WB/MIMO-拓展更多的检查",
-   "done": ""
+   "summary": "产品&采购部https://blcl2026.feishu.cn/sheets/Z0p9skwKLhnBLUt17iacACi6nbc?sheet=0lWkdC，https://blcl2026.feishu.cn/sheets/C8Kts8sQKhWjmVtIq4zcStPbnU2",
+   "due": "2027-01-04",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=a981b6ab-a5a5-4dc2-98d4-0d68dd8cdc57"
   },
   {
-   "seq": 4,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "哈萨克化毛膏鹰路正清-等待兽医证",
-   "done": ""
+   "summary": "每周各项目发货成本及问题汇总",
+   "due": "2027-01-04",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=fc91a39e-7cd1-400e-a204-7509a3157d73"
   },
   {
-   "seq": 5,
-   "level": "重-紧",
-   "when": "长期",
-   "content": "跟进马来正报报关单及合同文件",
-   "done": ""
+   "summary": "巴西下单计划下单",
+   "due": "2027-01-04",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=3cfdcc98-72d6-4fbe-a23d-59c29490584b"
   },
   {
-   "seq": 6,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "万国一件代发检查异常、充值及仓租情况",
-   "done": ""
+   "summary": "巴西进出口跟进",
+   "due": "2027-01-04",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=b59f2d4d-524f-4fa1-af5c-9f13ce02acce"
   },
   {
-   "seq": 7,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "检查马来在途库存更新进电子表",
-   "done": ""
+   "summary": "月度复盘https://blcl2026.feishu.cn/docx/NHaDdmuWKoymWhxILU6cbjUUnwd",
+   "due": "2027-01-04",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=d5b67983-069f-49be-9bd5-9f3518300f1c"
   },
   {
-   "seq": 8,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "新顺顺-轩翔余额检查",
-   "done": ""
+   "summary": "已入库未有账单的批次跟进账单",
+   "due": "2027-01-04",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=33463d4f-5a56-4fc5-a751-1e7083c7a68d"
   },
   {
-   "seq": 9,
-   "level": "重-紧",
-   "when": "每天早上",
-   "content": "墨西哥俏贝丽揽收情况及费用",
-   "done": ""
-  },
-  {
-   "seq": 10,
-   "level": "重-紧",
-   "when": "今天内",
-   "content": "巴西陈煌发邮件",
-   "done": ""
+   "summary": "每周物流进度汇总",
+   "due": "2027-01-04",
+   "dueTime": "19:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=47cfa477-76c5-4c26-9273-7fa93c76243a"
   }
  ],
+ "worklog": [],
  "planLast": [
   {
    "project": "马来",
@@ -367,7 +308,7 @@ window.WB_DATA={
    "value": 190787,
    "ship": "2026-02-05",
    "eta": "2026-05-16",
-   "days": 228,
+   "days": 229,
    "unloaded": false,
    "note": "261130最新进度：已赔付，继续跟进清关情况"
   },
@@ -382,7 +323,7 @@ window.WB_DATA={
    "value": 34133,
    "ship": "2026-12-03",
    "eta": "2026-12-11",
-   "days": 19,
+   "days": 20,
    "unloaded": false,
    "note": ""
   },
@@ -397,24 +338,9 @@ window.WB_DATA={
    "value": 3400,
    "ship": "2026-12-03",
    "eta": "2026-12-11",
-   "days": 19,
+   "days": 20,
    "unloaded": false,
    "note": ""
-  },
-  {
-   "project": "越南俏贝丽",
-   "batch": "VNQP104",
-   "country": "越南",
-   "mode": "陆运",
-   "logi": "百世跨境",
-   "boxes": 24,
-   "volume": 1.485,
-   "value": 5610.5,
-   "ship": "2026-12-03",
-   "eta": "2026-12-17",
-   "days": 13,
-   "unloaded": false,
-   "note": "12.9被查验，退场重装了"
   },
   {
    "project": "哈萨克",
@@ -427,7 +353,7 @@ window.WB_DATA={
    "value": 713,
    "ship": "2026-12-10",
    "eta": "2026-12-18",
-   "days": 12,
+   "days": 13,
    "unloaded": false,
    "note": ""
   },
@@ -442,7 +368,7 @@ window.WB_DATA={
    "value": 2168,
    "ship": "2026-11-29",
    "eta": "2026-12-21",
-   "days": 9,
+   "days": 10,
    "unloaded": false,
    "note": ""
   },
@@ -457,7 +383,7 @@ window.WB_DATA={
    "value": 4976,
    "ship": "2026-12-03",
    "eta": "2026-12-23",
-   "days": 7,
+   "days": 8,
    "unloaded": false,
    "note": "12.8海关查验，预计1.3派仓"
   },
@@ -472,7 +398,7 @@ window.WB_DATA={
    "value": 9888.48,
    "ship": "2026-10-06",
    "eta": "2026-12-25",
-   "days": 5,
+   "days": 6,
    "unloaded": false,
    "note": "MBKK-M147"
   },
@@ -487,7 +413,7 @@ window.WB_DATA={
    "value": 17057.64,
    "ship": "2026-12-03",
    "eta": "2026-12-25",
-   "days": 5,
+   "days": 6,
    "unloaded": false,
    "note": ""
   },
@@ -502,7 +428,7 @@ window.WB_DATA={
    "value": 22497.68,
    "ship": "2026-12-05",
    "eta": "2026-12-25",
-   "days": 5,
+   "days": 6,
    "unloaded": false,
    "note": "12.14大船超重，不能顺利开船，柜子换船预计23号到港,30号左右派仓；"
   },
@@ -517,7 +443,7 @@ window.WB_DATA={
    "value": 18361.78,
    "ship": "2026-12-12",
    "eta": "2026-12-26",
-   "days": 4,
+   "days": 5,
    "unloaded": false,
    "note": "12.26查验退场等待重新申报中"
   },
@@ -532,7 +458,7 @@ window.WB_DATA={
    "value": 2460,
    "ship": "2026-12-18",
    "eta": "2026-12-26",
-   "days": 4,
+   "days": 5,
    "unloaded": false,
    "note": ""
   },
@@ -547,7 +473,7 @@ window.WB_DATA={
    "value": 45000,
    "ship": "2026-12-09",
    "eta": "2026-12-29",
-   "days": 1,
+   "days": 2,
    "unloaded": false,
    "note": "正出灰入第一批，预计1.4到港，1.11左右派仓"
   },
@@ -562,7 +488,7 @@ window.WB_DATA={
    "value": 60117,
    "ship": "2026-12-21",
    "eta": "2026-12-29",
-   "days": 1,
+   "days": 2,
    "unloaded": false,
    "note": ""
   },
@@ -577,7 +503,7 @@ window.WB_DATA={
    "value": 8200.42,
    "ship": "2026-12-21",
    "eta": "2026-12-29",
-   "days": 1,
+   "days": 2,
    "unloaded": false,
    "note": ""
   },
@@ -592,7 +518,7 @@ window.WB_DATA={
    "value": 60000,
    "ship": "2026-12-10",
    "eta": "2026-12-30",
-   "days": 0,
+   "days": 1,
    "unloaded": false,
    "note": ""
   },
@@ -702,7 +628,7 @@ window.WB_DATA={
    "note": ""
   }
  ],
- "reportGen": "2026-12-30 17:17",
+ "reportGen": "2026-12-31 17:21",
  "settle": [
   {
    "project": "墨西哥",
@@ -1471,19 +1397,19 @@ window.WB_DATA={
   ]
  },
  "logi": {
-  "fetchedAt": "2026-12-31 11:02",
-  "today": "2026-12-31",
+  "fetchedAt": "2027-01-01 11:42",
+  "today": "2027-01-01",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
    {
     "country": "马来西亚",
     "flag": "🇲🇾",
-    "date": "2026-12-31",
-    "time": "10:07",
+    "date": "2027-01-01",
+    "time": "10:15",
     "stats": {
      "transit": 3,
      "signed": 0,
-     "changed": 2,
+     "changed": 0,
      "manual": null
     },
     "batches": [
@@ -1510,17 +1436,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/AYC6btPhsa1eIusXjg1c1nxLnRA",
-    "messageId": "om_x100b7c6fc1ce4ca0c2b07d17c3ec159"
+    "messageId": "om_x100b7c448ae004acb0566925e4560be"
    },
    {
     "country": "越南",
     "flag": "🇻🇳",
-    "date": "2026-12-31",
-    "time": "10:07",
+    "date": "2027-01-01",
+    "time": "10:15",
     "stats": {
      "transit": 4,
      "signed": 1,
-     "changed": 0,
+     "changed": 1,
      "manual": 1
     },
     "batches": [
@@ -1550,7 +1476,7 @@ window.WB_DATA={
       "id": "VNQP107",
       "boxes": "45箱",
       "mode": "🚛 陆运",
-      "status": "12.31 运输中"
+      "status": "01.04 预计派送中"
      },
      {
       "section": "manual",
@@ -1561,17 +1487,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/Ae1xbxO7RaMtQasyVhycmmR1nzc",
-    "messageId": "om_x100b7c6fc131f4acc0d0e626c2fa494"
+    "messageId": "om_x100b7c448b07d8a0b49c1b2fbf23722"
    },
    {
     "country": "泰国",
     "flag": "🇹🇭",
-    "date": "2026-12-31",
-    "time": "10:09",
+    "date": "2027-01-01",
+    "time": "10:17",
     "stats": {
      "transit": 4,
      "signed": 72,
-     "changed": 1,
+     "changed": 0,
      "manual": 2
     },
     "batches": [
@@ -1619,17 +1545,17 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/PQqobPmaRabkXTsKjO2c1UU9nrh",
-    "messageId": "om_x100b7c6fdb23947cdc3101100093b95"
+    "messageId": "om_x100b7c44859688a0b30028334656388"
    },
    {
     "country": "菲律宾",
     "flag": "🇵🇭",
-    "date": "2026-12-31",
-    "time": "10:10",
+    "date": "2027-01-01",
+    "time": "10:17",
     "stats": {
      "transit": 5,
      "signed": 38,
-     "changed": 1,
+     "changed": 0,
      "manual": null
     },
     "batches": [
@@ -1677,7 +1603,7 @@ window.WB_DATA={
      }
     ],
     "table": "https://bytedance.feishu.cn/base/LPCmbsIqra7iWnsqsy8c44O6nmy",
-    "messageId": "om_x100b7c6fd92160b8c11bdbd893b99af"
+    "messageId": "om_x100b7c44839adcb0b19b6f2d4d0b99f"
    }
   ],
   "reminder": {
