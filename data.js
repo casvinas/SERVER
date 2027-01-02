@@ -1,5 +1,5 @@
 window.WB_DATA={
- "fetchedAt": "2027-01-02 10:30",
+ "fetchedAt": "2027-01-02 11:03",
  "kpis": [
   {
    "label": "当月下单金额",
@@ -42,32 +42,31 @@ window.WB_DATA={
    "note": "当周下单 12.28-01.03 · 每周下单金额表"
   }
  ],
- "tasksToday": [
-  {
-   "summary": "俏贝丽更新上月成本表（各国）",
-   "due": "2027-01-02",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=9e1bd8b1-291e-4d94-a3af-473d0a4a8dd6"
-  },
-  {
-   "summary": "各项目结存数量导表",
-   "due": "2027-01-02",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=4a252742-4202-4ee8-85fa-cd8d77b3651a"
-  },
-  {
-   "summary": "出口退税项目跟进-附了总结文档，大家跟进情况可以更新到文档里面",
-   "due": "2027-01-02",
-   "dueTime": "21:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=53561369-0632-4442-97e2-555015d2f37b"
-  }
- ],
+ "tasksToday": [],
  "tasksSoon": [
   {
-   "summary": "墨西哥俏贝丽-导万国云仓账单",
-   "due": "2027-01-03",
-   "dueTime": "23:30",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=03cd6199-9909-4f7c-a3be-785b6dc7bbbf"
+   "summary": "马来库存表每天更新在途库存",
+   "due": "2027-01-04",
+   "dueTime": "12:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=d7e17cb7-d753-4604-95a0-0dc18af06cb1"
+  },
+  {
+   "summary": "延误的物流每天跟进反馈",
+   "due": "2027-01-04",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=f8040b92-10da-40ff-8abb-05a346a59329"
+  },
+  {
+   "summary": "马来正清物流跟进",
+   "due": "2027-01-04",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=c9785b2d-4b4c-4a7b-a596-87ab8775b5e4"
+  },
+  {
+   "summary": "每天早上检查万国一件代发群订单情况",
+   "due": "2027-01-04",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=78152d35-b035-43ea-ad3d-68c82fba01a8"
   },
   {
    "summary": "产品&采购部https://blcl2026.feishu.cn/sheets/Z0p9skwKLhnBLUt17iacACi6nbc?sheet=0lWkdC，https://blcl2026.feishu.cn/sheets/C8Kts8sQKhWjmVtIq4zcStPbnU2",
@@ -106,40 +105,34 @@ window.WB_DATA={
    "url": "https://applink.feishu.cn/client/todo/detail?guid=33463d4f-5a56-4fc5-a751-1e7083c7a68d"
   },
   {
+   "summary": "各项目结存数量导表",
+   "due": "2027-01-04",
+   "dueTime": "18:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=4a252742-4202-4ee8-85fa-cd8d77b3651a"
+  },
+  {
+   "summary": "检查昨日供应商和物流商数据登记",
+   "due": "2027-01-04",
+   "dueTime": "18:30",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=ff33e6ec-b519-434a-b09e-00522392fe76"
+  },
+  {
    "summary": "每周物流进度汇总",
    "due": "2027-01-04",
    "dueTime": "19:00",
    "url": "https://applink.feishu.cn/client/todo/detail?guid=47cfa477-76c5-4c26-9273-7fa93c76243a"
   },
   {
-   "summary": "采购对接会",
-   "due": "2027-01-05",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=c00e4a33-4ad0-4422-ab54-2b62e4f4ce00"
+   "summary": "出口退税项目跟进-附了总结文档，大家跟进情况可以更新到文档里面",
+   "due": "2027-01-04",
+   "dueTime": "21:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=a394cbcf-582b-4c8b-8c00-09ceba2b0fce"
   },
   {
-   "summary": "采购建议",
-   "due": "2027-01-05",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=3550aad1-8353-4edc-ac3a-b4837d6f9510"
-  },
-  {
-   "summary": "月末确认各项目当月采购入库数量",
-   "due": "2027-01-05",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=2ec988d4-405c-4950-8922-034a7f27febf"
-  },
-  {
-   "summary": "更新新顺顺每月成本表",
-   "due": "2027-01-05",
-   "dueTime": "18:00",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=11aac8a5-72f9-43f2-80e9-f5a1f9d81a02"
-  },
-  {
-   "summary": "俄罗斯-核对采购下单表和货物成本表对应批次金额是否一致",
-   "due": "2027-01-05",
-   "dueTime": "23:30",
-   "url": "https://applink.feishu.cn/client/todo/detail?guid=3201e630-2397-4d02-a9b1-bd2e75d168b5"
+   "summary": "哈萨克正清物流跟进",
+   "due": "2027-01-04",
+   "dueTime": "22:00",
+   "url": "https://applink.feishu.cn/client/todo/detail?guid=f9f3952f-6825-4f7d-a62a-736b312ff9de"
   }
  ],
  "worklog": [],
@@ -951,7 +944,7 @@ window.WB_DATA={
  ],
  "approval": {
   "date": "2027-01-01",
-  "generatedAt": "2027-01-01 11:44",
+  "generatedAt": "2027-01-02 11:02",
   "counts": {
    "type4": 5,
    "type1": 2,
@@ -1084,27 +1077,27 @@ window.WB_DATA={
   "total": 20
  },
  "news": {
-  "date": "2027-01-01",
-  "generatedAt": "2027-01-01 11:43",
+  "date": "2027-01-02",
+  "generatedAt": "2027-01-02 11:01",
   "sections": [
    {
     "name": "AI 资讯",
     "items": [
      {
-      "title": "黄仁勋宣布 NVIDIA 进军顶尖 AI 大模型研发，新一代开放模型 Nemotron 4 Super 预计 2027 年初推出",
-      "url": "https://news.aibase.cn/"
+      "title": "阿里发布 Qwen4 系列首款开放权重模型 Qwen4-35B-A3B，支持百万 Token 上下文（Apache 2.0 许可）",
+      "url": "https://aidailybrief.cn/en/archives/2027-01-02"
      },
      {
-      "title": "DeepSeek 开放图片搜索 API，支持以文搜图与以图搜图，定价每千次 5 元",
-      "url": "https://news.aibase.cn/flash/959491376617231478"
+      "title": "River AI 发布 2.66 万亿参数开放权重模型 River-1-Base，4 人团队约 60 天、750 万美元完成训练",
+      "url": "https://aitopnews.wiki/zh-Hans/daily"
      },
      {
-      "title": "国产大模型估值狂奔一年：头部企业冲刺 IPO，DeepSeek B 轮融资后估值达 1.67 万亿元",
-      "url": "https://news.aibase.cn/flash/16003391656724055"
+      "title": "Anthropic 确认曾误向第三方反欺诈服务商 Sift 共享 Claude 用户聊天标题等数据，跨度两年半",
+      "url": "https://www.yourtrace.online/brief/2027-01-02"
      },
      {
-      "title": "AI 2026 年度盘点：我国日均词元调用量超 1200 万亿，国内智能算力规模同比增长 146%",
-      "url": "https://news.qq.com/rain/a/20261230A058AY00"
+      "title": "OpenAI 回应 Codex 桌面端本地代码上传事件：系更新引入的 Bug，已禁用并承诺删除数据",
+      "url": "https://recodex.ai/meme"
      }
     ]
    },
@@ -1112,20 +1105,16 @@ window.WB_DATA={
     "name": "飞书多维表技巧",
     "items": [
      {
-      "title": "快速上手多维表格：导入导出、高级权限数据隔离、公式计算与自动化流程一文通",
-      "url": "https://www.feishu.cn/hc/zh-CN/articles/697278684206-%E5%BF%AB%E9%80%9F%E4%B8%8A%E6%89%8B%E5%A4%9A%E7%BB%B4%E8%A1%A8%E6%A0%BC"
+      "title": "多维表格工作流「循环」功能：对数组数据依次处理每条记录，实现待办定向推送、面试记录数据隔离",
+      "url": "https://www.feishu.cn/hc/zh-CN/articles/998420967277-%E4%BD%BF%E7%94%A8%E5%B7%A5%E4%BD%9C%E6%B5%81%E7%9A%84%E5%BE%AA%E7%8E%AF%E5%8A%9F%E8%83%BD"
      },
      {
-      "title": "多维表格 6 种视图快速上手：表格/看板/日历/甘特/画册/表单按需切换",
-      "url": "https://base.feishu.cn/hera/quick"
+      "title": "AI 同事自动化任务管理：多维表记录变更、审批状态变更、收到消息/邮件等事件均可触发任务",
+      "url": "https://www.feishu.cn/hc/zh-CN/articles/686845548469"
      },
      {
-      "title": "用多维表格搭建低成本团队目标管理系统：关联字段+甘特/看板视图跟踪进度",
-      "url": "https://larkenterprise.com/content/article/7574713887522639055"
-     },
-     {
-      "title": "视图分层替代多 Sheet 堆叠：同一批数据按角色分视图，配合自动化规则减少重复工作",
-      "url": "https://larkenterprise.com/content/article/7591434423036300489"
+      "title": "飞书 AI 同事更新（2026.12.10）：新增个人助理类型，支持私聊安排任务与每日总结提醒",
+      "url": "https://www.feishu.cn/hc/zh-CN/articles/742029600499"
      }
     ]
    },
@@ -1133,20 +1122,16 @@ window.WB_DATA={
     "name": "WorkBuddy",
     "items": [
      {
-      "title": "WorkBuddy 5.14.2 更新（2026-12-29 灰度）：表格处理支持直接操作本地表格并导出 JSON/CSV，优化联网搜索与网页读取速度",
-      "url": "https://www.codebuddy.cn/docs/workbuddy/Changelog"
+      "title": "腾讯入选证券之星 2026 年度「未来力量」AI 应用创新榜，WorkBuddy 多端月访问量 1.94 亿次居首",
+      "url": "https://news.qq.com/rain/a/20270101A04YU200"
      },
      {
-      "title": "Buddy One 全家桶实测：把腾讯会议、群消息和 ima 知识库串成一条线，会后纪要与待办自动生成",
-      "url": "https://cloud.tencent.com/developer/article/2813128?policyId=1003"
+      "title": "WorkBuddy 官方更新日志：持续修复与优化表格处理、自动化任务调度、连接器稳定性等能力",
+      "url": "https://www.workbuddy.cn/docs/workbuddy/Changelog"
      },
      {
-      "title": "WorkBuddy 8 个提效技巧：多 Agent 并行、模型分档省积分、定时任务外包重复工作",
-      "url": "https://cloud.tencent.com/developer/article/2700062"
-     },
-     {
-      "title": "AI 日报：WorkBuddy 上线 DeepSeek 与智谱 Flash 新模型",
-      "url": "https://news.qq.com/rain/a/20261231A0C7VF00"
+      "title": "WorkBuddy 企业控制台更新：新增可观测控制台、导航菜单配置中心与敏感数据检测配置",
+      "url": "https://cloud.tencent.com/document/product/1831/134327"
      }
     ]
    },
@@ -1154,27 +1139,27 @@ window.WB_DATA={
     "name": "跨境物流",
     "items": [
      {
-      "title": "SCFI 五连涨至 3881.2 点，欧洲线破 5000 美元，集运公司打响新年涨价第一枪",
-      "url": "https://m.10jqka.com.cn/20261228/c683324889.shtml"
+      "title": "SCFI 收官大涨 4.3% 至 4047.99 点，连涨六周突破 4000 点，全年涨幅 1.44 倍",
+      "url": "https://www.ctee.com.tw/news/20270101700120-439901"
      },
      {
-      "title": "Xeneta 2027 海运展望：供给转松，全年即期均价料降 30%，红海过境运力已恢复至危机前 74%",
-      "url": "https://5688.com.cn/news/detail-54811.html"
+      "title": "船司元旦连发涨价函，欧美航线每 40 呎柜喊涨约 1000 美元，业者估 1 月中或现拐点",
+      "url": "https://www.ctee.com.tw/news/20261231700110-439901"
      },
      {
-      "title": "俄罗斯 2027-01-01 起取消 200 欧元以下跨境小包增值税豁免，统一按 22% 由平台代扣",
-      "url": "https://www.amz123.com/t/GZs1r5qN"
+      "title": "SCFI 五连涨，集运公司打响新年涨价「第一枪」，1 月 1 日起多家船司上调欧线运价",
+      "url": "https://news.sol.com.cn/html/2026-12-29/A246CB7E9A8CF3E1B.shtml"
      },
      {
-      "title": "中美关税休战延长半年至 2027-07-10，年底空运涨价三成五，海空运价差拉大",
-      "url": "https://eservicesgroup.com.cn/news/190293.html"
+      "title": "2027 年一季度运价研判：1 月 1 日起 MSC 北欧大柜提至 7000 美元，涨幅 25%",
+      "url": "http://www.zjmade.cn/ecloud/plat/site/detail.html?newsId=70F9DFE72658457CB6B6BA023B9E60C9"
      }
     ]
    }
   ]
  },
  "logi": {
-  "fetchedAt": "2027-01-02 10:30",
+  "fetchedAt": "2027-01-02 11:02",
   "today": "2027-01-02",
   "chatId": "oc_9aaf5ff7eb9a098f81431eefadb1e393",
   "countries": [
